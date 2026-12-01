@@ -34,6 +34,9 @@ python check_text.py         # text past the screen edge, out of its box, or int
 
 ## Rules
 
+- **The presenter's briefing** ([BRIEFING.md](BRIEFING.md), `python _src/briefing.py` writes `briefing.html`,
+  served on the site) coaches whoever presents: keep it in step when screens, the pitch or what exists changes.
+  It is public on the site, so no Letshego or New Wave in it.
 - **Brand:** SalesCore's own (salescoresuite.com, from Eisah, 1 Dec 2026): blue `#044994` (BRAND), orange `#F18514`
   (the accent, still named YELLOW in the code so every screen follows; ORANGE is the same), "Sales" blue and "Core"
   orange. The mark (`triangle()` in `_src/kit.py`, `favicon.svg`) redraws their logo as vectors; never paste their

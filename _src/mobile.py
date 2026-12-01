@@ -988,7 +988,7 @@ def hero_card(s, y, label, big, of, sub, frac, foot_l, foot_r, bars, bars_label,
         s.text(PAD + 20, y + 150, foot_l, 12, 700, HI)
         s.text(MW - PAD - 20, y + 150, foot_r, 12, 700, HI, anchor="end")
 
-def home_top(s, ini, name, col=YELLOW):
+def home_top(s, ini, name, col=YELLOW, tool="calculator", tool_link="m24"):
     s.raw('<defs><linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">'
           '<stop offset="0" stop-color="#2C68B0"/><stop offset="1" stop-color="#044994"/></linearGradient></defs>')
     with s.g("top"):
@@ -997,12 +997,12 @@ def home_top(s, ini, name, col=YELLOW):
         s.text(PAD + 54, 63, "Good morning", 12.5, 400, MUTED)
         s.text(PAD + 54, 84, name, 19, 700, INK)
         # The calculator where search was (the user, 10 Nov 2026: agents show the instalment while recruiting).
-        for i, ic in enumerate(["calculator", "bell"]):
+        for i, ic in enumerate([tool, "bell"]):
             cx = MW - PAD - 20 - i * 48
             s.circle(cx, 70, 20, fill=CARD, shadow=True)
             s.icon(ic, cx - 10, 60, 20, INK, 2)
         s.circle(MW - PAD - 60, 60, 4.5, fill=RED)
-        s.link(MW - PAD - 40, 50, 40, 40, "m24")
+        s.link(MW - PAD - 40, 50, 40, 40, tool_link)
 
 def stat_links(s, y, targets):
     """Each stat card opens its own list."""

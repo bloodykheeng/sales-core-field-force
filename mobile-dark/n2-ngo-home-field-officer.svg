@@ -20,17 +20,9 @@
 <text id="Good-morning" x="70.0" y="63.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Good morning</text>
 <text id="Grace-Nakato" x="70.0" y="84.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#CBCCE7">Grace Nakato</text>
 <circle cx="324.0" cy="70.0" r="20.0" fill="#1D1E27" filter="url(#soft)"/>
-<g id="icon-calculator" transform="translate(314.0 60.0) scale(0.8333)">
-<path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 6h8" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 10.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 10.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 10.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 14.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 14.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 14.5v4" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 18.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 18.5h.01" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="icon-search" transform="translate(314.0 60.0) scale(0.8333)">
+<path d="M11 3a8 8 0 1 0 0 16 8 8 0 1 0 0-16z" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21 21l-4.3-4.3" fill="none" stroke="#CBCCE7" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <circle cx="276.0" cy="70.0" r="20.0" fill="#1D1E27" filter="url(#soft)"/>
 <g id="icon-bell" transform="translate(266.0 60.0) scale(0.8333)">

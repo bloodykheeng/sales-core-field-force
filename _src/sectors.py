@@ -236,7 +236,8 @@ def home(k):
     c = SECTORS[k]
     NAV_ITEMS[c["nav_role"]] = c["tabs"]
     s = phone(f"{k.upper()}2 {c['name']}: home ({c['field_role'].lower()})")
-    home_top(s, c["rep"][1], c["rep"][0])
+    # Search, not the loan calculator: a distributor or an NGO has no loans (1 Dec 2026).
+    home_top(s, c["rep"][1], c["rep"][0], tool="search", tool_link=c["tabs"][1][2])
     hero_card(s, 108, *c["hero"])
     s.text(PAD, 300, "This week", 15, 700, INK)
     stat_cards(s, 312, c["stats"])

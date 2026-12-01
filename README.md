@@ -5,6 +5,9 @@ The pitch prototype of **SalesCore**, the field force platform Nexa AI sells to 
 managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
 - **Live:** https://sales-core-field-force.vercel.app (Vercel, static, no build step; redeploys on every push). `vercel.json` serves `prototype.html` at `/` (no redirect, no flash); there is no `index.html` because Vercel serves an existing file before a rewrite.
+- **Presenter's briefing** (for whoever presents SalesCore, not for clients): [BRIEFING.md](BRIEFING.md), web
+  version at https://sales-core-field-force.vercel.app/briefing.html (the pitch, driving the prototype, a
+  walkthrough script, what you can promise, questions to ask, likely questions).
 - **Screens:** 83: lending, the full worked example (23 web, 40 Android), plus Distribution and NGO (10 each: overview,
   people, records and orders / surveys tables on the web; home, record, form, two tab lists and Me on the phone).
   Locations, users, reports, targets, plans and the field map are shared by every sector (`CORE_KEYS`). Sector switches
@@ -31,6 +34,7 @@ cd _src
 python build.py            # every screen (light + dark) and prototype.html
 python build.py --png 01   # also PNG previews (headless Chrome) of screens whose function name contains "01"
 python combine.py          # all-screens.svg, every screen on one canvas for one XD import
+python briefing.py         # briefing.html from BRIEFING.md
 ```
 
 The filter matches the **function name** (`m01_splash`, `w05_pipeline`), not the file name. A filtered build does not
@@ -48,6 +52,7 @@ rewrite `prototype.html`: run the full build before committing.
 | `_src/check_text.py` | Measures every text on every screen: past the edge, out of its box, or into another text. `build.py` runs it |
 | `_src/build.py` | Builds every screen and `prototype.html` (its `PROTO` template holds the viewer) |
 | `_src/og.html` | Source of `og-image.png`, the link preview (1200 x 630) |
+| `BRIEFING.md`, `_src/briefing.py` | The presenter's briefing (hand-written); `briefing.html` is **generated** from it |
 | `web/`, `mobile/`, `web-dark/`, `mobile-dark/`, `prototype.html` | **Generated**: never edit by hand |
 | `docs/` | Brainstorm, decisions, review of the Nexa AI material |
 
