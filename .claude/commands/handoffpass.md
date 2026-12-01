@@ -15,7 +15,7 @@ Resume work from a handoff note written by `/handoff`. Selector: $ARGUMENTS
 >
 > `Resuming: <specific topic from the note> · <status>`
 >
-> e.g. `Resuming: Letshego field sales mockups · client record hub done`.
+> e.g. `Resuming: SalesCore prototype · industry switch done`.
 > Do NOT lead with "Handoff pass", "picking up the baton", or similar boilerplate.
 
 ## Steps

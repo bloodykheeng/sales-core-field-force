@@ -6,7 +6,7 @@ allowed-tools: Read, Glob, Grep, Bash(git status:*), Bash(git diff:*), Bash(git 
 
 # /handoff
 
-Produce a **handoff note** for the work done this session on the Letshego mockups, so a fresh
+Produce a **handoff note** for the work done this session on the SalesCore prototype, so a fresh
 session (or another developer) can pick up exactly where things stand. Title hint: $ARGUMENTS
 
 > ⚠️ **Make this session identifiable.** Sessions are auto-titled from your first reply, so
@@ -20,7 +20,7 @@ session (or another developer) can pick up exactly where things stand. Title hin
 > "Handoff note" boilerplate.
 
 ## Gather state
-This folder (`letshego/mockups`) is **one git repo** (remote `bloodykheeng/letshego`, deployed to
+This folder (`sales core field force/sales-core-field-force`) is **one git repo** (remote `bloodykheeng/sales-core-field-force`, deployed to
 Vercel on every push to `main`). Collect:
 
 - Current branch: `git branch --show-current`
@@ -74,7 +74,7 @@ _Date: <YYYY-MM-DD HH:mm> · Author: Claude_
 
 ## Where the record lives
 - Docs written or updated: <README.md, BRIEFING.md, …: the next session reads those before the note>
-- Live prototype: https://letshego.vercel.app (if the Vercel project is renamed, see README §8)
+- Live prototype: https://sales-core-field-force.vercel.app (once the repo is connected to Vercel)
 - Session transcript: `~/.claude/projects/<slug>/<session-id>.jsonl` (~NN MB).
   **Grep it, never read it whole.** Last resort only, for something this note failed to capture.
 
