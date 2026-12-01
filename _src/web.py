@@ -365,6 +365,15 @@ def w00_sign_in():
         s.text(cx + 62, cy + ch + 54, "In the field? Use the Android app", 14, 600, INK)
         s.text(cx + cw - 20, cy + ch + 54, "Open →", 13, 700, BRAND, anchor="end")
         s.link(cx, cy + ch + 20, cw, 56, "m02")
+    with s.g("demo sector switch"):
+        y = cy + ch + 96
+        s.text(cx + cw / 2, y + 4, "DEMO · SECTOR", 10.5, 700, FAINT, anchor="middle", spacing=0.8)
+        w = (cw - 16) / 3
+        for i, (nm, tgt) in enumerate([("Lending", "w01"), ("Distribution", "d01"), ("NGO", "n01")]):
+            x = cx + i * (w + 8)
+            s.rect(x, y + 16, w, 36, fill=BRAND if i == 0 else CARD, rx=18, stroke=None if i == 0 else LINE)
+            s.text(x + w / 2, y + 39, nm, 13, 600, "#FFFFFF" if i == 0 else INK2, anchor="middle")
+            s.link(x, y + 16, w, 36, tgt)
     s.text(W / 2, H - 28, "SalesCore by Nexa AI · client data protected under the Data Protection and "
                          "Privacy Act, 2019", 12, 400, MUTED, anchor="middle")
     return s

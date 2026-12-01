@@ -165,17 +165,9 @@ def _chip_status(s, x, y, label, anchor_end=True):
 # ------------------------------------------------------------------ web: the manager's overview
 def overview(k):
     c = SECTORS[k]
-    targets = {"Overview": f"{k}01"}
-    s = shell(f"{k.upper()}1 {c['name']}: overview", "Overview", [c["name"], "Overview"], user=c["manager"],
-              nav=c["nav"], nav_target=targets, badges=c["badges"], search=c["search"], app_who=c["field_roles"],
-              app_link=f"{k}02", home_target=f"{k}01")
+    s = sector_shell(k, f"{k.upper()}1 {c['name']}: overview", "Overview", [c["name"], "Overview"])
     page_head(s, *c["page"])
-    with s.g("sector note"):
-        label = f"Sector: {c['name']} · {c['org']}"
-        w = tw(label, 12.5, 600) + 44
-        s.rect(X1 - w, Y0 + 10, w, 32, fill=tint(TEAL, 0.1), rx=16, name="sector pill")
-        s.icon("layers", X1 - w + 14, Y0 + 17, 16, TEAL, 2)
-        s.text(X1 - w + 36, Y0 + 31, label, 12.5, 600, TEAL)
+    sector_switch_web(s, X1, Y0 + 10, k)
     # KPI row
     n = len(c["kpis"])
     gap = 16
@@ -202,6 +194,8 @@ def overview(k):
         s.text(ax + 24, ry + 14, t, 14, 600, INK, maxw=aw - 200)
         s.text(ax + 24, ry + 33, sub, 12.5, 400, MUTED, maxw=aw - 200)
         _chip_status(s, ax + aw - 24, ry + 6, st)
+        s.link(ax, ry - 8, aw, 52, f"{k}09" if st == "Silent" else f"{k}10")
+    s.link(X0, y, fw, 300, f"{k}10")
     # table
     y += 300 + 20
     th = 1080 - 24 - y
@@ -233,6 +227,7 @@ def overview(k):
             col = (GREEN if i < 3 else RED) if last else INK
             s.text(cx + w - 16, ry + rh / 2 + 5, v, 13.5, 700 if last else 400, col, anchor="end")
             cx += w
+        s.link(X0, ry, X1 - X0, rh, f"{k}09")
     return s
 
 
@@ -294,6 +289,7 @@ def record(k):
         s.rect(MW - PAD - 92, y + 6, 92, 40, fill=tint(GREEN, 0.12), rx=12)
         s.icon("pin", MW - PAD - 84, y + 16, 18, GREEN_D, 2)
         s.text(MW - PAD - 62, y + 31, "Check in", 12.5, 700, GREEN_D)
+        s.link(MW - PAD - 92, y + 6, 92, 40, f"{k}04")
     with s.g("facts"):
         y = 170
         s.rect(PAD, y, MW - 2 * PAD, 4 * 40 + 8, fill=CARD, rx=18, stroke=LINE)
@@ -414,6 +410,338 @@ def n04_form():
     return form("n")
 
 
-WEB_SCREENS = [d01_overview, n01_overview]
-MOBILE_SCREENS = [d02_home, d03_record, d04_form, n02_home, n03_record, n04_form]
+# ================================================================== more of each sector (1 Dec 2026, evening)
+# The user: "Distribution Me isn't working, same to NGO... I can't log out... on the dashboard many pages not
+# clicking". Every tab, menu item and button now opens a screen: the sector's own lists, people and Me, or the shared
+# platform screens (locations, users, reports, targets, plans, field map), which are the same for every sector.
+CORE = {"Visit targets": "w10", "Visit plans": "w10d", "Route plans": "w10d", "Field map": "w04", "Locations": "w11",
+        "Users": "w12", "Reports & audit": "w13"}
+
+MORE = {
+    "d": dict(
+        people="Sales reps", records="Outlets", trans="Orders", rec_icon="store", trans_icon="listcheck",
+        nav=[("SALES", [("Overview", "grid")]),
+             ("PLANNING", [("Visit targets", "target"), ("Route plans", "route")]),
+             ("FIELD", [("Sales reps", "users"), ("Field map", "map"), ("Outlets", "store")]),
+             ("ORDERS", [("Orders", "listcheck")]),
+             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Reports & audit", "history")])],
+        people_rows=[("Brenda Akello", "BA", "Ntinda depot", "612", "301", "118.4M", "49%"),
+                     ("Moses Kato", "MK", "Nakawa depot", "588", "276", "102.7M", "47%"),
+                     ("David Okello", "DO", "Kireka depot", "540", "233", "91.2M", "43%"),
+                     ("Ruth Nantege", "RN", "Ntinda depot", "497", "201", "77.5M", "40%"),
+                     ("Peter Ssemanda", "PS", "Wakiso depot", "455", "172", "61.0M", "38%"),
+                     ("Esther Nabirye", "EN", "Mukono depot", "301", "71", "22.6M", "24%"),
+                     ("Joseph Wasswa", "JW", "Wakiso depot", "188", "29", "8.9M", "15%")],
+        rec_cols=[("OUTLET", 300, "start"), ("ROUTE", 220, "start"), ("LAST VISIT", 160, "start"),
+                  ("ORDERS (Q3)", 140, "end"), ("VALUE (UGX)", 150, "end"), ("STATUS", 150, "end")],
+        rec_rows=[("Kato Supermarket", "KS", "Ntinda", "Kireka market route", "Today 9:40 am", "11", "6.2M", "Visited"),
+                  ("Mama Rose Shop", "MR", "Kireka", "Kireka market route", "9 days ago", "6", "2.1M", "Due today"),
+                  ("Nsimbi Wholesale", "NW", "Kireka", "Kireka market route", "12 days ago", "4", "3.8M", "Overdue"),
+                  ("Bweyogerere Mart", "BM", "Bweyogerere", "Namboole route", "Yesterday", "9", "4.4M", "Visited"),
+                  ("Sseguku Traders", "ST", "Kira", "Kira road route", "3 days ago", "7", "2.9M", "Planned"),
+                  ("Kyaliwajjala Stores", "KY", "Kira", "Kira road route", "Today 11:05 am", "5", "1.7M", "Visited")],
+        trans_cols=[("ORDER", 260, "start"), ("OUTLET", 260, "start"), ("SALES REP", 200, "start"),
+                    ("ITEMS", 110, "end"), ("VALUE (UGX)", 150, "end"), ("STATUS", 150, "end")],
+        trans_rows=[("Order 1 Dec, 9:52 am", "OR", "today", "Kato Supermarket", "David Okello", "14", "640,000", "Submitted"),
+                    ("Order 1 Dec, 9:10 am", "OR", "today", "Kyaliwajjala Stores", "Brenda Akello", "8", "312,000", "Submitted"),
+                    ("Order 30 Nov, 4:20 pm", "OR", "yesterday", "Bweyogerere Mart", "Moses Kato", "12", "488,500", "Completed"),
+                    ("Order 30 Nov, 11:45 am", "OR", "yesterday", "Sseguku Traders", "Ruth Nantege", "6", "201,000", "Completed"),
+                    ("Order 29 Nov, 3:05 pm", "OR", "2 days ago", "Mama Rose Shop", "David Okello", "9", "298,500", "Completed")],
+        list1=("Outlets", "Kireka market route · 14 outlets", [
+            ("Kato Supermarket", "Visited today · ordered UGX 640,000", "Visited"),
+            ("Mama Rose Shop", "Last order 9 days ago · 0.4 km", "Due today"),
+            ("Nsimbi Wholesale", "Not visited in 12 days · 1.1 km", "Overdue"),
+            ("Kireka Corner Shop", "Planned · 1.6 km", "Planned"),
+            ("Bukasa Mini Mart", "Planned · 2.0 km", "Planned")]),
+        list2=("Orders", "This week · UGX 5.7M · 15 orders", [
+            ("Kato Supermarket", "Today 9:52 am · 14 items · UGX 640,000", "Submitted"),
+            ("Kyaliwajjala Stores", "Yesterday · 8 items · UGX 312,000", "Completed"),
+            ("Bweyogerere Mart", "Mon · 12 items · UGX 488,500", "Completed"),
+            ("Mama Rose Shop", "Last week · 9 items · UGX 298,500", "Completed")]),
+        list2_add="New order",
+        me=dict(role="Sales rep · Kireka depot", month=[("Visits", "148"), ("Orders", "61"), ("Value (UGX)", "23.1M")],
+                place=[("Depot", "Kireka"), ("Routes", "Kireka market, Namboole"), ("Manager", "Grace Atim")]),
+    ),
+    "n": dict(
+        people="Field officers", records="Households", trans="Surveys", rec_icon="home", trans_icon="listcheck",
+        nav=[("PROGRAMME", [("Overview", "grid")]),
+             ("PLANNING", [("Visit targets", "target"), ("Visit plans", "route")]),
+             ("FIELD", [("Field officers", "users"), ("Field map", "map"), ("Households", "home")]),
+             ("DATA", [("Surveys", "listcheck")]),
+             ("ADMIN", [("Locations", "layers"), ("Users", "user"), ("Reports & audit", "history")])],
+        people_rows=[("Grace Nakato", "GN", "Mityana", "402", "361", "288", "99%"),
+                     ("Peter Ochieng", "PO", "Mubende", "388", "340", "251", "98%"),
+                     ("Sarah Auma", "SA", "Kassanda", "351", "297", "214", "97%"),
+                     ("Denis Mugerwa", "DM", "Mityana", "322", "270", "190", "96%"),
+                     ("Joan Akiror", "JA", "Mubende", "301", "246", "171", "95%"),
+                     ("Isaac Mugisha", "IM", "Mityana", "190", "121", "70", "91%"),
+                     ("Annet Kyomuhendo", "AK", "Mubende", "142", "88", "41", "84%")],
+        rec_cols=[("HOUSEHOLD", 300, "start"), ("PARISH", 220, "start"), ("LAST VISIT", 160, "start"),
+                  ("MEMBERS", 140, "end"), ("SURVEYS", 150, "end"), ("STATUS", 150, "end")],
+        rec_rows=[("Namusoke household", "NH", "Mityana", "Mityana parish 2", "22 Sep", "6", "3 of 4", "Due today"),
+                  ("Kizza household", "KH", "Mityana", "Mityana parish 2", "Today 10:15 am", "5", "4 of 4", "Visited"),
+                  ("Ssali household", "SH", "Mityana", "Mityana parish 1", "New", "7", "0 of 4", "Planned"),
+                  ("Achieng household", "AH", "Mubende", "Mubende parish 4", "3 days ago", "4", "2 of 4", "Visited"),
+                  ("Okello household", "OH", "Kassanda", "Kassanda parish 3", "19 days ago", "8", "1 of 4", "Overdue"),
+                  ("Nabukenya household", "NB", "Kassanda", "Kassanda parish 3", "Yesterday", "3", "3 of 4", "Visited")],
+        trans_cols=[("SURVEY", 260, "start"), ("HOUSEHOLD", 260, "start"), ("FIELD OFFICER", 200, "start"),
+                    ("PHOTOS", 110, "end"), ("GPS", 150, "end"), ("STATUS", 150, "end")],
+        trans_rows=[("Follow-up 3 of 4", "SV", "today", "Kizza household", "Grace Nakato", "2", "8 m", "Submitted"),
+                    ("Baseline survey", "SV", "today", "Nabukenya household", "Sarah Auma", "3", "14 m", "Submitted"),
+                    ("Follow-up 2 of 4", "SV", "yesterday", "Achieng household", "Peter Ochieng", "2", "6 m", "Completed"),
+                    ("Follow-up 3 of 4", "SV", "yesterday", "Namusoke household", "Grace Nakato", "2", "11 m", "Completed"),
+                    ("Baseline survey", "SV", "2 days ago", "Okello household", "Annet Kyomuhendo", "0", "41 m", "At risk")],
+        list1=("Households", "Mityana parish 2 · 38 households", [
+            ("Kizza household", "Surveyed today · enrolled", "Visited"),
+            ("Namusoke household", "Follow-up due · 0.7 km", "Due today"),
+            ("Ssali household", "New · baseline survey · 1.3 km", "Planned"),
+            ("Okello household", "Follow-up 19 days late · 2.2 km", "Overdue"),
+            ("Nabukenya household", "Surveyed yesterday", "Visited")]),
+        list2=("Surveys", "This week · 21 completed · 4 due", [
+            ("Kizza household", "Today 10:15 am · follow-up 3 of 4", "Submitted"),
+            ("Nabukenya household", "Yesterday · baseline · consent signed", "Completed"),
+            ("Achieng household", "Mon · follow-up 2 of 4", "Completed"),
+            ("Namusoke household", "Due today · follow-up 4 of 4", "Due today")]),
+        list2_add="New survey",
+        me=dict(role="Field officer · Mityana", month=[("Visits", "112"), ("Surveys", "96"), ("Enrolled", "31")],
+                place=[("District", "Mityana"), ("Parishes", "Mityana 1, Mityana 2"), ("Manager", "Ruth Achieng")]),
+    ),
+}
+
+STATUS_COLOR.update({"Submitted": BLUE})
+
+for _k, _m in MORE.items():
+    _c = SECTORS[_k]
+    _c["nav"] = _m["nav"]
+    _c["targets"] = {"Overview": f"{_k}01", _m["people"]: f"{_k}09", _m["records"]: f"{_k}10",
+                     _m["trans"]: f"{_k}11", **CORE}
+    _c["tabs"] = [("Home", "home", f"{_k}02"), (_m["records"], _m["rec_icon"], f"{_k}05"),
+                  (_m["trans"], _m["trans_icon"], f"{_k}06"), ("Me", "user", f"{_k}07")]
+    _c["actions"] = [(_c["actions"][0][0], _c["actions"][0][1], f"{_k}04"),
+                     (_c["actions"][1][0], _c["actions"][1][1], f"{_k}03" if _k == "d" else f"{_k}04")]
+    NAV_ITEMS[_c["nav_role"]] = _c["tabs"]
+
+SWITCH = [("Lending", "w01", "m03"), ("Distribution", "d01", "d02"), ("NGO", "n01", "n02")]
+_ACTIVE = {"w": "Lending", "m": "Lending", "d": "Distribution", "n": "NGO"}
+
+
+def sector_switch_web(s, x_right, y, k):
+    """Lending | Distribution | NGO, right-aligned at x_right: each opens that sector's overview."""
+    widths = [tw(n, 13, 600) + 28 for n, _, _ in SWITCH]
+    total = sum(widths) + 8
+    x = x_right - total
+    s.text(x - 12, y + 21, "Sector", 12.5, 600, MUTED, anchor="end")
+    s.rect(x, y, total, 34, fill=CARD, rx=17, stroke=LINE, name="sector switch")
+    cx = x + 4
+    for (n, web_key, _), w in zip(SWITCH, widths):
+        on = n == _ACTIVE.get(k)
+        if on:
+            s.rect(cx, y + 4, w, 26, fill=BRAND, rx=13, name=f"sector {n}")
+        s.text(cx + w / 2, y + 21.5, n, 13, 600, "#FFFFFF" if on else INK2, anchor="middle")
+        s.link(cx, y + 2, w, 30, web_key)
+        cx += w
+
+
+def sector_switch_phone(s, y, k, label="Switch sector (demo)"):
+    """A card with Lending, Distribution, NGO: each opens that sector's field home."""
+    s.text(PAD, y, label, 15, 700, INK)
+    y += 12
+    s.rect(PAD, y, MW - 2 * PAD, 52, fill=CARD, rx=16, stroke=LINE)
+    w = (MW - 2 * PAD - 16) / 3
+    for i, (n, _, phone_key) in enumerate(SWITCH):
+        x = PAD + 8 + i * w
+        on = n == _ACTIVE.get(k)
+        if on:
+            s.rect(x, y + 8, w, 36, fill=BRAND, rx=12)
+        s.text(x + w / 2, y + 31, n, 12.5, 600, "#FFFFFF" if on else INK2, anchor="middle")
+        s.link(x, y + 6, w, 40, phone_key)
+
+
+def sector_shell(k, title, active, crumbs):
+    c = SECTORS[k]
+    return shell(title, active, crumbs, user=c["manager"], nav=c["nav"], nav_target=c["targets"], badges=c["badges"],
+                 search=c["search"], app_who=c["field_roles"], app_link=f"{k}02", home_target=f"{k}01")
+
+
+def _web_table(s, k, y, cols, rows, status_last=False, link=None):
+    """A full-width table card: rows are (name, initials, sub, *values)."""
+    th = 1080 - 24 - y
+    s.rect(X0, y, X1 - X0, th, fill=CARD, rx=12, stroke=LINE, name="table card")
+    tot = sum(w for _, w, _ in cols)
+    scale = (X1 - X0 - 48) / tot
+    hy = y + 16
+    s.rect(X0 + 1, hy, X1 - X0 - 2, 34, fill="#F7F8FB", name="table head")
+    cx = X0 + 24
+    for lab, w, al in cols:
+        w *= scale
+        s.text(cx + (w - 16 if al == "end" else 0), hy + 22, lab, 11, 600, MUTED,
+               anchor="end" if al == "end" else "start", spacing=0.6)
+        cx += w
+    rh = min(72, (th - 16 - 34 - 10) / len(rows))
+    palette = [GREEN, TEAL, BLUE, AMBER, RED, VIOLET, BRAND]
+    for i, (nm, ini, sub, *vals) in enumerate(rows):
+        ry = hy + 34 + i * rh
+        if i:
+            s.line(X0 + 24, ry, X1 - 24, ry, LINE)
+        cx = X0 + 24
+        avatar(s, cx + 16, ry + rh / 2, 15, ini, palette[i % len(palette)])
+        s.text(cx + 42, ry + rh / 2 - 2, nm, 13.5, 600, INK, maxw=cols[0][1] * scale - 50)
+        s.text(cx + 42, ry + rh / 2 + 15, sub, 11.5, 400, MUTED, maxw=cols[0][1] * scale - 50)
+        cx += cols[0][1] * scale
+        for j, v in enumerate(vals):
+            w = cols[j + 1][1] * scale
+            last = j == len(vals) - 1
+            al = cols[j + 1][2]
+            if last and status_last:
+                _chip_status(s, cx + w - 16, ry + rh / 2 - 11, v)
+            elif al == "end":
+                col = (GREEN if i < len(rows) - 2 else RED) if last else INK
+                s.text(cx + w - 16, ry + rh / 2 + 5, v, 13.5, 700 if last else 400, col, anchor="end")
+            else:
+                s.text(cx, ry + rh / 2 + 5, v, 13.5, 400, INK2, maxw=w - 16)
+            cx += w
+        if link:
+            s.link(X0, ry, X1 - X0, rh, link)
+
+
+def people(k):
+    c, m = SECTORS[k], MORE[k]
+    s = sector_shell(k, f"{k.upper()}9 {c['name']}: {m['people'].lower()}", m["people"], [c["name"], m["people"]])
+    page_head(s, m["people"], f"{len(m['people_rows'])} of {c['page'][1].split(' · ')[1]} shown · Q3 2026 · "
+                              "best first · sample data")
+    sector_switch_web(s, X1, Y0 + 10, k)
+    _web_table(s, k, Y0 + 84, c["table_cols"], m["people_rows"], link=f"{k}10")
+    return s
+
+
+def records_web(k, which):
+    c, m = SECTORS[k], MORE[k]
+    if which == "records":
+        title, cols, rows, key, sub = m["records"], m["rec_cols"], m["rec_rows"], f"{k}10", "every visit verified by GPS"
+    else:
+        title, cols, rows, key, sub = m["trans"], m["trans_cols"], m["trans_rows"], f"{k}11", "newest first"
+    s = sector_shell(k, f"{k.upper()}{key[1:]} {c['name']}: {title.lower()}", title, [c["name"], title])
+    page_head(s, title, f"{c['org']} · {sub} · sample data")
+    sector_switch_web(s, X1, Y0 + 10, k)
+    _web_table(s, k, Y0 + 84, cols, rows, status_last=True, link=f"{k}09" if which == "trans" else None)
+    return s
+
+
+def phone_list(k, which):
+    c, m = SECTORS[k], MORE[k]
+    NAV_ITEMS[c["nav_role"]] = c["tabs"]
+    title, sub, rows = m["list1"] if which == 1 else m["list2"]
+    s = phone(f"{k.upper()}{4 + which} {c['name']}: {title.lower()}")
+    app_bar(s, title, sub=sub, right="search")
+    y = 96
+    for t, d, st in rows:
+        s.rect(PAD, y, MW - 2 * PAD, 62, fill=CARD, rx=16, stroke=LINE)
+        s.rect(PAD + 12, y + 13, 36, 36, fill=tint(BRAND, 0.08), rx=11)
+        s.icon(m["rec_icon"] if which == 1 else m["trans_icon"], PAD + 20, y + 21, 20, BRAND, 2)
+        s.text(PAD + 60, y + 27, t, 13.5, 700, INK, maxw=150)
+        s.text(PAD + 60, y + 45, d, 11, 400, MUTED, maxw=MW - 2 * PAD - 80)
+        _chip_status(s, MW - PAD - 12, y + 10, st)
+        s.link(PAD, y, MW - 2 * PAD, 62, f"{k}03")
+        y += 70
+    if which == 2:
+        button(s, PAD, MH - 150, m["list2_add"], "primary", icon="plus", w=MW - 2 * PAD, h=46)
+        s.link(PAD, MH - 150, MW - 2 * PAD, 46, f"{k}04")
+    bottom_nav(s, title, role=c["nav_role"])
+    return s
+
+
+def me(k):
+    c, m = SECTORS[k], MORE[k]
+    NAV_ITEMS[c["nav_role"]] = c["tabs"]
+    s = phone(f"{k.upper()}7 {c['name']}: me ({c['field_role'].lower()})")
+    name, ini = c["rep"]
+    avatar(s, MW / 2, 92, 34, ini, GREEN)
+    s.text(MW / 2, 148, name, 18, 700, INK, anchor="middle")
+    s.text(MW / 2, 168, m["me"]["role"], 12.5, 400, MUTED, anchor="middle")
+    y = 196
+    s.text(PAD, y, "December 2026", 15, 700, INK)
+    y += 12
+    w = (MW - 2 * PAD - 16) / 3
+    for i, (lab, val) in enumerate(m["me"]["month"]):
+        x = PAD + i * (w + 8)
+        s.rect(x, y, w, 66, fill=CARD, rx=16, stroke=LINE)
+        s.text(x + 14, y + 30, val, 19, 700, INK, maxw=w - 20)
+        s.text(x + 14, y + 50, lab, 11, 600, MUTED)
+    y += 96
+    s.text(PAD, y, "Where you work", 15, 700, INK)
+    y += 12
+    s.rect(PAD, y, MW - 2 * PAD, 3 * 38 + 8, fill=CARD, rx=16, stroke=LINE)
+    for i, (lab, val) in enumerate(m["me"]["place"]):
+        ry = y + 4 + i * 38
+        if i:
+            s.line(PAD + 14, ry, MW - PAD - 14, ry, LINE)
+        s.text(PAD + 14, ry + 24, lab, 12, 400, MUTED)
+        s.text(MW - PAD - 14, ry + 24, val, 12.5, 600, INK, anchor="end", maxw=200)
+    y += 3 * 38 + 36
+    sector_switch_phone(s, y, k)
+    y += 92
+    with s.g("row Sign out"):
+        s.rect(PAD, y, MW - 2 * PAD, 48, fill=CARD, rx=14, stroke=LINE)
+        s.icon("logout", PAD + 14, y + 13, 22, RED, 2)
+        s.text(PAD + 48, y + 21, "Sign out", 13.5, 600, RED)
+        s.text(PAD + 48, y + 38, "All sent · sign back in offline with your PIN", 11.5, 400, MUTED)
+    s.link(PAD, y, MW - 2 * PAD, 48, "m02")
+    bottom_nav(s, "Me", role=c["nav_role"])
+    return s
+
+
+def d05_outlets():
+    return phone_list("d", 1)
+
+
+def d06_orders():
+    return phone_list("d", 2)
+
+
+def d07_me():
+    return me("d")
+
+
+def d09_people():
+    return people("d")
+
+
+def d10_outlets():
+    return records_web("d", "records")
+
+
+def d11_orders():
+    return records_web("d", "trans")
+
+
+def n05_households():
+    return phone_list("n", 1)
+
+
+def n06_surveys():
+    return phone_list("n", 2)
+
+
+def n07_me():
+    return me("n")
+
+
+def n09_people():
+    return people("n")
+
+
+def n10_households():
+    return records_web("n", "records")
+
+
+def n11_surveys():
+    return records_web("n", "trans")
+
+
+WEB_SCREENS = [d01_overview, d09_people, d10_outlets, d11_orders, n01_overview, n09_people, n10_households, n11_surveys]
+MOBILE_SCREENS = [d02_home, d03_record, d04_form, d05_outlets, d06_orders, d07_me,
+                  n02_home, n03_record, n04_form, n05_households, n06_surveys, n07_me]
 SCREENS = WEB_SCREENS + MOBILE_SCREENS
+
+# Shared platform screens (the same for every sector): the viewer keeps the chosen sector while on them.
+CORE_KEYS = ["w04", "w10", "w10b", "w10c", "w10d", "w10e", "w10f", "w11", "w11b", "w12", "w12b", "w12c", "w13"]

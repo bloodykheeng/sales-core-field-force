@@ -112,9 +112,11 @@ let sector = null;
 function setSector(sec) {
   if (sec === sector) return;
   sector = sec; document.getElementById('sector').value = sec;
-  order = SCREENS.filter(s => s.sector === sec).map(s => s.key);
+  // Shared platform screens (locations, users, reports, targets, plans, field map) belong to every sector.
+  const mine = SCREENS.filter(s => s.sector === sec || s.sector === 'core');
+  order = mine.map(s => s.key);
   pick.innerHTML = '';
-  SCREENS.filter(s => s.sector === sec).forEach(s => { const o = document.createElement('option');
+  mine.forEach(s => { const o = document.createElement('option');
     o.value = s.key; o.textContent = s.title; pick.appendChild(o); });
 }
 const byKey = Object.fromEntries(SCREENS.map(s => [s.key, s]));
@@ -150,7 +152,8 @@ const hist = [];   // screens visited, so app back arrows return to where you ca
 function back(fallback) { const prev = hist.pop(); go(prev && byKey[prev] ? prev : fallback, true, false); }
 function go(key, push = true, record = true) {
   if (!byKey[key]) key = order[0] || 'w00';
-  setSector(byKey[key].sector);
+  const sec = byKey[key].sector;
+  setSector(sec === 'core' ? (sector || 'lending') : sec);
   if (record && cur && cur !== key) { hist.push(cur); if (hist.length > 60) hist.shift(); }
   cur = key; const s = byKey[key];
   frame.className = s.mobile ? 'mobile' : ''; if (showAll) frame.classList.add('show');
@@ -221,7 +224,7 @@ def write_prototype(built):
     import json
     sector_of = {"d": "distribution", "n": "ngo"}
     data = [{"key": key, "title": title, "src": f"{folder}/{name}.svg", "w": w, "h": h, "mobile": folder == "mobile",
-             "sector": sector_of.get(key[0], "lending"), "links": links}
+             "sector": "core" if key in sectors.CORE_KEYS else sector_of.get(key[0], "lending"), "links": links}
             for folder, name, w, h, path, key, title, links in built]
     with open(os.path.join(OUT, "prototype.html"), "w", encoding="utf-8") as f:
         f.write(PROTO.replace("__DATA__", json.dumps(data)))
