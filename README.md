@@ -4,7 +4,7 @@ The pitch prototype of **SalesCore**, the field force platform Nexa AI sells to 
 (lenders, banks and SACCOs, insurers, distributors, NGOs). An Android app for field teams and a web console for
 managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
-- **Live:** connect this repo to Vercel (static site, no build step). `index.html` redirects to `prototype.html`.
+- **Live:** https://sales-core-field-force.vercel.app (Vercel, static, no build step; redeploys on every push). `vercel.json` serves `prototype.html` at `/` (no redirect flash); `index.html` is a same-colour fallback.
 - **Screens:** 23 web (1920 x 1080) and 40 Android (360 x 800), light and dark mode, with clickable hotspots.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
