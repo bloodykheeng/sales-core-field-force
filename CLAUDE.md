@@ -1,0 +1,54 @@
+# SalesCore Field Force: prototype (agent notes)
+
+**Start every session here, then the newest note in `.claude/handoffs/` (`/handoffpass`), then
+[docs/decisions.md](docs/decisions.md).** `/handoff` writes a new note when a session ends.
+
+## What this is
+
+- **SalesCore** is **Nexa AI's** field force product, sold to organisations with staff in the field (lenders, banks and
+  SACCOs, insurers, distributors, NGOs). **New Wave Technologies builds it behind the scenes and is paid by Nexa AI**:
+  nothing New Wave appears in the product, the prototype or the pitch (1 Dec 2026).
+- This repo is the **clickable pitch prototype** (GitHub `bloodykheeng/sales-core-field-force`, branch `main`, live on
+  Vercel at https://sales-core-field-force.vercel.app/prototype.html, redeployed on every push).
+- It was copied from the **Letshego Field Sales** prototype (`D:\coding\new wave\letshego\mockups`) and rebranded. The
+  real system behind it is Letshego's (`D:\coding\new wave\letshego\letshego-workspace`: Laravel API, Next.js
+  dashboard, Flutter app); SalesCore deliveries will be built on that code.
+- Nexa AI's own material (their deck and a fields sheet) is in `D:\coding\new wave\sales core field force\resources`;
+  what we think of it: [docs/review-of-nexa-deck.md](docs/review-of-nexa-deck.md).
+
+## How the prototype is made
+
+Python writes every screen as SVG (`_src/`), and `build.py` writes `prototype.html` (the viewer with clickable
+hotspots). Details and file map: [README.md](README.md).
+
+```
+cd _src
+python build.py              # every screen (light + dark), prototype.html, then the text check
+python build.py --png m20    # PNG previews (headless Chrome) of screens whose FUNCTION name contains "m20"
+python check_text.py         # text past the screen edge, out of its box, or into another text
+```
+
+- A filtered build does not rewrite `prototype.html`: **always run the full build before committing**.
+- **Look at what you changed**: render the PNG and read it before saying a screen is done.
+- **The text check must say "no problems"** before a commit (the user saw words overflowing, 1 Dec 2026).
+
+## Rules
+
+- **Brand:** SalesCore in Nexa AI's colours: navy `#1B2A4A` (BRAND), green `#2DBE6C` (the accent, still named YELLOW
+  in the code so every screen follows), teal `#13827F`, Nexa blue `#3A7BD5` (the old VIOLET role). Stages: Prospect
+  blue, Lead teal, KYC completed green. Dark mode is derived in `_src/theme.py`; brand colours are kept there in KEEP.
+- **No Letshego or New Wave anywhere** in what is built (`grep -i letshego` over the built files must find nothing;
+  comments in `_src` may say where code came from).
+- **Show only what can be built in weeks on the Letshego base.** Features not built (AI insights, e-signatures, face
+  check, mobile money / ERP integrations, incentive rules) are sold as "available on request after assessment"; never
+  draw them as existing. Tracking means GPS-verified visits and a map of where each person worked, not live tracking.
+- Copy short and plain; no em dashes; 12-hour clock; whole UGX; sample data only (no real people or companies).
+- **Record every decision** in [docs/decisions.md](docs/decisions.md) with the user's reason in their words; brainstorms
+  and reviews go in `docs/`. The user is **bloodykheeng** (never call them Farouk).
+- Commit and push only when the user asks; this repo deploys on push.
+
+## Where things stand
+
+See the newest `.claude/handoffs/` note. In short (1 Dec 2026): rebranded and live; next the **industry switch**
+(Distribution and NGO versions of key screens, a Sector selector in the viewer), then a **new deck** for Nexa AI
+built from the prototype's screens ([docs/brainstorm.md](docs/brainstorm.md) §5).

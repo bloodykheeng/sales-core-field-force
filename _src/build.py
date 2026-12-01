@@ -232,6 +232,10 @@ def main():
             print(f"{folder}/{name}.svg  {os.path.getsize(path) // 1024} KB")
     if not only:
         write_prototype(built)
+        # Every full build measures every text: past the screen's edge, out of its box, or into another text.
+        import check_text
+        problems = check_text.check(check_text.all_screens())
+        print("\n".join(problems) if problems else "Text check: no problems.")
     if png:
         prev = os.path.join(OUT, "_previews")
         os.makedirs(prev, exist_ok=True)

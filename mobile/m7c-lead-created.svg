@@ -12,8 +12,8 @@
 <rect id="signal-bar-4" x="307.0" y="7.4" width="3.0" height="9.6" rx="0.8" fill="#1B1C3A" fill-opacity="0.3"/>
 <text id="network" x="270.5" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B1C3A">4G</text>
 </g>
-<circle cx="180.0" cy="210.0" r="62.0" fill="#E2EBFA"/>
-<circle cx="180.0" cy="210.0" r="44.0" fill="#2F6FDB"/>
+<circle cx="180.0" cy="210.0" r="62.0" fill="#E2E9F3"/>
+<circle cx="180.0" cy="210.0" r="44.0" fill="#2E5FA8"/>
 <g id="icon-flag" transform="translate(158.0 188.0) scale(1.8333)">
 <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#FFFFFF" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M4 22v-7" fill="none" stroke="#FFFFFF" stroke-width="1.42" stroke-linecap="round" stroke-linejoin="round"/>

@@ -333,19 +333,19 @@
 <text id="Kampala-Central" x="352.0" y="426.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Kampala Central</text>
 <text id="Wandegeya-Maker" x="572.0" y="416.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Wandegeya · Maker…</text>
 <g id="weekly-activity">
-<rect x="722.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.9358260869565216"/>
-<rect x="741.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7326086956521738"/>
-<rect x="760.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5329565217391304"/>
-<rect x="779.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4830434782608695"/>
-<rect x="798.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4580869565217391"/>
-<rect x="817.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.508"/>
-<rect x="836.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5329565217391304"/>
-<rect x="855.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5828695652173912"/>
-<rect x="874.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6327826086956522"/>
-<rect x="893.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6826956521739129"/>
-<rect x="912.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7326086956521738"/>
-<rect x="931.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8110434782608695"/>
-<rect x="950.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7825217391304347"/>
+<rect x="722.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.9358260869565216"/>
+<rect x="741.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7326086956521738"/>
+<rect x="760.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5329565217391304"/>
+<rect x="779.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4830434782608695"/>
+<rect x="798.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4580869565217391"/>
+<rect x="817.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.508"/>
+<rect x="836.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5329565217391304"/>
+<rect x="855.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5828695652173912"/>
+<rect x="874.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6327826086956522"/>
+<rect x="893.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6826956521739129"/>
+<rect x="912.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7326086956521738"/>
+<rect x="931.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8110434782608695"/>
+<rect x="950.0" y="403.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7825217391304347"/>
 </g>
 <text id="1-702" x="1029.1" y="416.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,702</text>
 <g id="progress-5">
@@ -374,19 +374,19 @@
 <text id="Mbarara" x="352.0" y="478.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Mbarara</text>
 <text id="Mbarara-town-Kak" x="572.0" y="468.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Mbarara town · Kak…</text>
 <g id="weekly-activity-2">
-<rect x="722.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.9358260869565216"/>
-<rect x="741.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7504347826086957"/>
-<rect x="760.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5222608695652173"/>
-<rect x="779.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4652173913043478"/>
-<rect x="798.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5222608695652173"/>
-<rect x="817.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.49373913043478257"/>
-<rect x="836.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5507826086956522"/>
-<rect x="855.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5222608695652173"/>
-<rect x="874.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5793043478260869"/>
-<rect x="893.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6078260869565217"/>
-<rect x="912.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6648695652173913"/>
-<rect x="931.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6933913043478261"/>
-<rect x="950.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6933913043478261"/>
+<rect x="722.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.9358260869565216"/>
+<rect x="741.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7504347826086957"/>
+<rect x="760.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5222608695652173"/>
+<rect x="779.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4652173913043478"/>
+<rect x="798.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5222608695652173"/>
+<rect x="817.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.49373913043478257"/>
+<rect x="836.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5507826086956522"/>
+<rect x="855.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5222608695652173"/>
+<rect x="874.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5793043478260869"/>
+<rect x="893.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6078260869565217"/>
+<rect x="912.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6648695652173913"/>
+<rect x="931.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6933913043478261"/>
+<rect x="950.0" y="455.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6933913043478261"/>
 </g>
 <text id="1-588" x="1029.1" y="468.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,588</text>
 <g id="progress-6">
@@ -416,19 +416,19 @@
 <text id="Kampala-East" x="352.0" y="530.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Kampala East</text>
 <text id="Ntinda-Kiwatule" x="572.0" y="520.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Ntinda · Kiwatule</text>
 <g id="weekly-activity-3">
-<rect x="722.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7290434782608695"/>
-<rect x="741.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6256521739130434"/>
-<rect x="760.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5507826086956522"/>
-<rect x="779.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5258260869565217"/>
-<rect x="798.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
-<rect x="817.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5507826086956522"/>
-<rect x="836.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6006956521739131"/>
-<rect x="855.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5258260869565217"/>
-<rect x="874.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
-<rect x="893.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6006956521739131"/>
-<rect x="912.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
-<rect x="931.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6256521739130434"/>
-<rect x="950.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
+<rect x="722.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7290434782608695"/>
+<rect x="741.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6256521739130434"/>
+<rect x="760.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5507826086956522"/>
+<rect x="779.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5258260869565217"/>
+<rect x="798.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
+<rect x="817.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5507826086956522"/>
+<rect x="836.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6006956521739131"/>
+<rect x="855.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5258260869565217"/>
+<rect x="874.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
+<rect x="893.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6006956521739131"/>
+<rect x="912.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
+<rect x="931.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6256521739130434"/>
+<rect x="950.0" y="507.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
 </g>
 <text id="1-486" x="1029.1" y="520.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,486</text>
 <g id="progress-7">
@@ -457,19 +457,19 @@
 <text id="Jinja" x="352.0" y="582.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Jinja</text>
 <text id="Jinja-town-Walukuba" x="572.0" y="571.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Jinja town · Walukuba</text>
 <g id="weekly-activity-4">
-<rect x="722.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8894782608695653"/>
-<rect x="741.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6826956521739129"/>
-<rect x="760.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.37965217391304346"/>
-<rect x="779.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.30478260869565216"/>
-<rect x="798.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
-<rect x="817.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
-<rect x="836.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.30478260869565216"/>
-<rect x="855.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3297391304347826"/>
-<rect x="874.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.354695652173913"/>
-<rect x="893.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4295652173913044"/>
-<rect x="912.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5828695652173912"/>
-<rect x="931.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6327826086956522"/>
-<rect x="950.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6826956521739129"/>
+<rect x="722.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8894782608695653"/>
+<rect x="741.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6826956521739129"/>
+<rect x="760.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.37965217391304346"/>
+<rect x="779.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.30478260869565216"/>
+<rect x="798.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
+<rect x="817.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
+<rect x="836.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.30478260869565216"/>
+<rect x="855.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3297391304347826"/>
+<rect x="874.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.354695652173913"/>
+<rect x="893.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4295652173913044"/>
+<rect x="912.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5828695652173912"/>
+<rect x="931.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6327826086956522"/>
+<rect x="950.0" y="559.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6826956521739129"/>
 </g>
 <text id="1-064" x="1029.1" y="571.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,064</text>
 <g id="progress-8">
@@ -498,19 +498,19 @@
 <text id="Kampala-East-2" x="352.0" y="634.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Kampala East</text>
 <text id="Kireka-Bweyogerere" x="572.0" y="623.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Kireka · Bweyogerere</text>
 <g id="weekly-activity-5">
-<rect x="722.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.9215652173913043"/>
-<rect x="741.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7718260869565217"/>
-<rect x="760.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3261739130434782"/>
-<rect x="779.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
-<rect x="798.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2548695652173913"/>
-<rect x="817.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.30478260869565216"/>
-<rect x="836.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
-<rect x="855.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3261739130434782"/>
-<rect x="874.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3760869565217391"/>
-<rect x="893.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.47591304347826086"/>
-<rect x="912.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6220869565217391"/>
-<rect x="931.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6719999999999999"/>
-<rect x="950.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7219130434782608"/>
+<rect x="722.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.9215652173913043"/>
+<rect x="741.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7718260869565217"/>
+<rect x="760.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3261739130434782"/>
+<rect x="779.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
+<rect x="798.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2548695652173913"/>
+<rect x="817.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.30478260869565216"/>
+<rect x="836.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
+<rect x="855.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3261739130434782"/>
+<rect x="874.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3760869565217391"/>
+<rect x="893.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.47591304347826086"/>
+<rect x="912.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6220869565217391"/>
+<rect x="931.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6719999999999999"/>
+<rect x="950.0" y="611.2" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7219130434782608"/>
 </g>
 <text id="1-120" x="1029.1" y="623.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,120</text>
 <g id="progress-9">
@@ -539,19 +539,19 @@
 <text id="Kampala-East-3" x="352.0" y="686.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Kampala East</text>
 <text id="Naalya-Kira" x="572.0" y="675.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Naalya · Kira</text>
 <g id="weekly-activity-6">
-<rect x="722.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="1.0"/>
-<rect x="741.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8859130434782609"/>
-<rect x="760.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.32260869565217387"/>
-<rect x="779.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.23704347826086955"/>
+<rect x="722.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="1.0"/>
+<rect x="741.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8859130434782609"/>
+<rect x="760.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.32260869565217387"/>
+<rect x="779.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.23704347826086955"/>
 <rect x="798.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
-<rect x="836.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.23704347826086955"/>
-<rect x="855.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.26556521739130434"/>
-<rect x="874.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2940869565217391"/>
-<rect x="893.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.40460869565217383"/>
-<rect x="912.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
-<rect x="931.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6292173913043477"/>
-<rect x="950.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6862608695652173"/>
+<rect x="836.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.23704347826086955"/>
+<rect x="855.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.26556521739130434"/>
+<rect x="874.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2940869565217391"/>
+<rect x="893.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.40460869565217383"/>
+<rect x="912.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
+<rect x="931.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6292173913043477"/>
+<rect x="950.0" y="663.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6862608695652173"/>
 </g>
 <text id="1-012" x="1029.1" y="675.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1,012</text>
 <g id="progress-10">
@@ -580,19 +580,19 @@
 <text id="Lira" x="352.0" y="737.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Lira</text>
 <text id="Lira-town-Adyel" x="572.0" y="727.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Lira town · Adyel</text>
 <g id="weekly-activity-7">
-<rect x="722.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8324347826086955"/>
-<rect x="741.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7076521739130435"/>
-<rect x="760.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.354695652173913"/>
-<rect x="779.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2548695652173913"/>
-<rect x="798.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.22991304347826086"/>
-<rect x="817.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2548695652173913"/>
-<rect x="836.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
-<rect x="855.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.30478260869565216"/>
-<rect x="874.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3297391304347826"/>
-<rect x="893.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.40460869565217383"/>
-<rect x="912.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5579130434782609"/>
-<rect x="931.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6327826086956522"/>
-<rect x="950.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6826956521739129"/>
+<rect x="722.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8324347826086955"/>
+<rect x="741.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7076521739130435"/>
+<rect x="760.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.354695652173913"/>
+<rect x="779.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2548695652173913"/>
+<rect x="798.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.22991304347826086"/>
+<rect x="817.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2548695652173913"/>
+<rect x="836.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
+<rect x="855.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.30478260869565216"/>
+<rect x="874.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3297391304347826"/>
+<rect x="893.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.40460869565217383"/>
+<rect x="912.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5579130434782609"/>
+<rect x="931.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6327826086956522"/>
+<rect x="950.0" y="714.9" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6826956521739129"/>
 </g>
 <text id="978" x="1039.0" y="727.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">978</text>
 <g id="progress-11">
@@ -621,19 +621,19 @@
 <text id="Mbale" x="352.0" y="789.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Mbale</text>
 <text id="Mbale-town-Nama" x="572.0" y="779.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Mbale town · Nama…</text>
 <g id="weekly-activity-8">
-<rect x="722.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="1.0"/>
-<rect x="741.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8039130434782609"/>
-<rect x="760.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2940869565217391"/>
+<rect x="722.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="1.0"/>
+<rect x="741.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8039130434782609"/>
+<rect x="760.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2940869565217391"/>
 <rect x="779.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="798.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="836.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
-<rect x="855.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.23704347826086955"/>
-<rect x="874.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.26556521739130434"/>
-<rect x="893.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.32260869565217387"/>
-<rect x="912.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4652173913043478"/>
-<rect x="931.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5222608695652173"/>
-<rect x="950.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5757391304347825"/>
+<rect x="855.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.23704347826086955"/>
+<rect x="874.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.26556521739130434"/>
+<rect x="893.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.32260869565217387"/>
+<rect x="912.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4652173913043478"/>
+<rect x="931.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5222608695652173"/>
+<rect x="950.0" y="766.8" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5757391304347825"/>
 </g>
 <text id="812" x="1039.0" y="779.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">812</text>
 <g id="progress-12">
@@ -662,19 +662,19 @@
 <text id="Gulu" x="352.0" y="841.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Gulu</text>
 <text id="Gulu-town-Layibi" x="572.0" y="831.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Gulu town · Layibi</text>
 <g id="weekly-activity-9">
-<rect x="722.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8573913043478261"/>
-<rect x="741.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8074782608695652"/>
-<rect x="760.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3368695652173913"/>
-<rect x="779.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2334782608695652"/>
+<rect x="722.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8573913043478261"/>
+<rect x="741.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8074782608695652"/>
+<rect x="760.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3368695652173913"/>
+<rect x="779.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2334782608695652"/>
 <rect x="798.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="836.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="855.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
-<rect x="874.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2334782608695652"/>
-<rect x="893.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.28339130434782606"/>
-<rect x="912.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.41530434782608694"/>
-<rect x="931.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.4687826086956522"/>
-<rect x="950.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.49373913043478257"/>
+<rect x="874.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2334782608695652"/>
+<rect x="893.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.28339130434782606"/>
+<rect x="912.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.41530434782608694"/>
+<rect x="931.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.4687826086956522"/>
+<rect x="950.0" y="818.6" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.49373913043478257"/>
 </g>
 <text id="704" x="1039.0" y="831.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">704</text>
 <g id="progress-13">
@@ -703,19 +703,19 @@
 <text id="Kampala-East-4" x="352.0" y="893.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Kampala East</text>
 <text id="Banda-Kyambogo" x="572.0" y="882.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Banda · Kyambogo</text>
 <g id="weekly-activity-10">
-<rect x="722.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.8253043478260869"/>
-<rect x="741.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7183478260869565"/>
-<rect x="760.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3154782608695652"/>
+<rect x="722.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.8253043478260869"/>
+<rect x="741.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7183478260869565"/>
+<rect x="760.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3154782608695652"/>
 <rect x="779.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="798.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="836.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="855.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="874.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
-<rect x="893.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.262"/>
-<rect x="912.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3689565217391304"/>
-<rect x="931.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3689565217391304"/>
-<rect x="950.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.3974782608695652"/>
+<rect x="893.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.262"/>
+<rect x="912.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3689565217391304"/>
+<rect x="931.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3689565217391304"/>
+<rect x="950.0" y="870.4" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.3974782608695652"/>
 </g>
 <text id="560" x="1039.0" y="882.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">560</text>
 <g id="progress-14">
@@ -744,9 +744,9 @@
 <text id="Soroti" x="352.0" y="945.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Soroti</text>
 <text id="Soroti-town" x="572.0" y="934.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Soroti town</text>
 <g id="weekly-activity-11">
-<rect x="722.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.7575652173913043"/>
-<rect x="741.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5721739130434782"/>
-<rect x="760.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2334782608695652"/>
+<rect x="722.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.7575652173913043"/>
+<rect x="741.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5721739130434782"/>
+<rect x="760.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2334782608695652"/>
 <rect x="779.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="798.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
@@ -755,7 +755,7 @@
 <rect x="874.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="893.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="912.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
-<rect x="931.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2334782608695652"/>
+<rect x="931.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2334782608695652"/>
 <rect x="950.0" y="922.3" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 </g>
 <text id="302" x="1039.0" y="934.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">302</text>
@@ -785,9 +785,9 @@
 <text id="Arua" x="352.0" y="997.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Arua</text>
 <text id="Arua-town-Oli" x="572.0" y="986.6" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Arua town · Oli</text>
 <g id="weekly-activity-12">
-<rect x="722.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.6826956521739129"/>
-<rect x="741.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.5329565217391304"/>
-<rect x="760.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#7056D6" fill-opacity="0.2798260869565217"/>
+<rect x="722.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.6826956521739129"/>
+<rect x="741.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.5329565217391304"/>
+<rect x="760.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#3A7BD5" fill-opacity="0.2798260869565217"/>
 <rect x="779.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="798.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>
 <rect x="817.0" y="974.1" width="15.0" height="16.0" rx="3" fill="#FDECEC" stroke="#F3B4B4" stroke-width="1"/>

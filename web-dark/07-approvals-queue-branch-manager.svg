@@ -340,8 +340,8 @@
 <text id="Christine-Apio" x="762.0" y="548.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">Christine Apio</text>
 <text id="Relationship-Officer-2" x="762.0" y="565.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">Relationship Officer</text>
 <g id="chip-School-Fees-Loan">
-<rect x="928.0" y="539.5" width="105.6" height="22.0" rx="11.0" fill="#1F1B2F"/>
-<text id="School-Fees-Loan" x="938.0" y="554.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#8A79CD">School Fees Loan</text>
+<rect x="928.0" y="539.5" width="105.6" height="22.0" rx="11.0" fill="#1B2532"/>
+<text id="School-Fees-Loan" x="938.0" y="554.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7BA3DB">School Fees Loan</text>
 </g>
 <text id="UGX-1-800-000" x="1186.5" y="555.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBCCE7">UGX 1,800,000</text>
 <g id="icon-check-3" transform="translate(1302.0 542.5) scale(0.6667)">
@@ -524,8 +524,8 @@
 <text id="Joel-Byaruhanga-4" x="762.0" y="974.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">Joel Byaruhanga</text>
 <text id="Relationship-Officer-8" x="762.0" y="991.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">Relationship Officer</text>
 <g id="chip-School-Fees-Loan-2">
-<rect x="928.0" y="965.5" width="105.6" height="22.0" rx="11.0" fill="#1F1B2F"/>
-<text id="School-Fees-Loan-2" x="938.0" y="980.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#8A79CD">School Fees Loan</text>
+<rect x="928.0" y="965.5" width="105.6" height="22.0" rx="11.0" fill="#1B2532"/>
+<text id="School-Fees-Loan-2" x="938.0" y="980.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7BA3DB">School Fees Loan</text>
 </g>
 <text id="UGX-1-500-000" x="1186.5" y="981.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBCCE7">UGX 1,500,000</text>
 <g id="icon-check-7" transform="translate(1302.0 968.5) scale(0.6667)">

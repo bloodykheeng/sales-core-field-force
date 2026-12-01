@@ -29,14 +29,14 @@
 <g id="client-header">
 <rect x="16.0" y="92.0" width="328.0" height="84.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
 <g id="avatar-FN">
-<circle cx="50.0" cy="134.0" r="22.0" fill="#1E2838"/>
-<text id="FN" x="38.9" y="141.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17.6" font-weight="600" fill="#749DE1">FN</text>
+<circle cx="50.0" cy="134.0" r="22.0" fill="#262C37"/>
+<text id="FN" x="38.9" y="141.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17.6" font-weight="600" fill="#90B1E1">FN</text>
 </g>
 <text id="Nambi-Tailoring-Fabrics" x="82.0" y="124.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Nambi Tailoring &amp; Fabrics</text>
 <g id="chip-Lead">
-<rect x="82.0" y="136.0" width="57.6" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="96.0" cy="147.0" r="4.0" fill="#2F6FDB"/>
-<text id="Lead" x="106.0" y="151.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Lead</text>
+<rect x="82.0" y="136.0" width="57.6" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="96.0" cy="147.0" r="4.0" fill="#2E5FA8"/>
+<text id="Lead" x="106.0" y="151.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Lead</text>
 </g>
 <g id="chip-UGX-6M">
 <rect x="145.6" y="136.0" width="61.6" height="22.0" rx="11.0" fill="#2D2E32"/>
@@ -66,10 +66,10 @@
 <rect x="16.0" y="292.0" width="328.0" height="72.0" rx="16" fill="#1D1E27" filter="url(#soft)"/>
 <text id="CLIENT-JOURNEY" x="30.0" y="314.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9396AA" letter-spacing="0.8">CLIENT JOURNEY</text>
 <line x1="44.0" y1="334.0" x2="316.0" y2="334.0" stroke="#282932" stroke-width="2"/>
-<line x1="44.0" y1="334.0" x2="112.0" y2="334.0" stroke="#6192E4" stroke-width="2"/>
-<circle cx="44.0" cy="334.0" r="6.5" fill="#2F6FDB"/>
+<line x1="44.0" y1="334.0" x2="112.0" y2="334.0" stroke="#86A9DE" stroke-width="2"/>
+<circle cx="44.0" cy="334.0" r="6.5" fill="#2E5FA8"/>
 <text id="Prospect" x="24.8" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#B0B1C7">Prospect</text>
-<circle cx="112.0" cy="334.0" r="6.5" fill="#2F6FDB"/>
+<circle cx="112.0" cy="334.0" r="6.5" fill="#2E5FA8"/>
 <text id="Lead-2" x="101.5" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#B0B1C7">Lead</text>
 <circle cx="180.0" cy="334.0" r="7.5" fill="#1D1E27" stroke="#C0CDE8" stroke-width="2.5"/>
 <text id="Visit" x="169.7" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#C0CDE8">Visit</text>
@@ -85,8 +85,8 @@
 <g id="lead-details">
 <rect x="16.0" y="442.0" width="328.0" height="118.0" rx="14" fill="#1D1E27" filter="url(#soft)"/>
 <g id="icon-flag" transform="translate(30.0 454.0) scale(0.6667)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#6192E4" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#6192E4" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#86A9DE" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#86A9DE" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="LEAD-DETAILS-FROM-SARAH" x="54.0" y="467.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#9396AA" letter-spacing="0.6">LEAD DETAILS FROM SARAH</text>
 <text id="NIN" x="30.0" y="492.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">NIN</text>

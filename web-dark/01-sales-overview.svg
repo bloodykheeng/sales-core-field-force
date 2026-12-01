@@ -231,27 +231,27 @@
 </g>
 <g id="kpi-Prospects">
 <rect id="bg" x="296.0" y="180.0" width="252.0" height="150.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect id="icon-bg" x="316.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#1F1B30"/>
+<rect id="icon-bg" x="316.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#1B2633"/>
 <g id="icon-userplus" transform="translate(325.0 209.0) scale(0.8333)">
-<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M19 8v6" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 11h-6" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 8v6" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 11h-6" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Prospects" x="366.0" y="216.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Prospects</text>
 <text id="value" x="316.0" y="278.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">48,260</text>
 <text id="sub" x="316.0" y="300.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">of 61,400 planned · 79%</text>
 <g id="progress">
 <rect x="316.0" y="316.0" width="212.0" height="6.0" rx="3.0" fill="#202129"/>
-<rect x="316.0" y="316.0" width="166.6" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="316.0" y="316.0" width="166.6" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 </g>
 <g id="kpi-Leads-generated">
 <rect id="bg-2" x="564.0" y="180.0" width="252.0" height="150.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect id="icon-bg-2" x="584.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#1C2534"/>
+<rect id="icon-bg-2" x="584.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#283534"/>
 <g id="icon-flag" transform="translate(593.0 209.0) scale(0.8333)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Leads-generated" x="634.0" y="216.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Leads generated</text>
 <text id="value-2" x="584.0" y="278.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">8,412</text>
@@ -325,7 +325,7 @@
 <text id="title" x="320.0" y="384.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#CBCCE7">Quarter rhythm: prospects and KYC completed by week</text>
 <text id="subtitle" x="320.0" y="406.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Busy in week 1, quiet mid-quarter, a rush at the end: daily prospect targets even it out</text>
 <g id="legend">
-<rect x="976.0" y="374.0" width="14.0" height="12.0" rx="2" fill="#352E51"/>
+<rect x="976.0" y="374.0" width="14.0" height="12.0" rx="2" fill="#314159"/>
 <text id="Prospects-2" x="996.0" y="385.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#B0B1C7">Prospects</text>
 <line x1="1076.0" y1="380.0" x2="1096.0" y2="380.0" stroke="#91EFC5" stroke-width="3"/>
 <text id="KYC-completed-2" x="1102.0" y="385.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#B0B1C7">KYC completed</text>
@@ -354,37 +354,37 @@
 <text id="KYC" x="1256.0" y="424.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#91EFC5">KYC</text>
 </g>
 <g id="prospect-bars">
-<rect x="379.5" y="493.5" width="40.6" height="162.5" rx="3" fill="#352E51"/>
+<rect x="379.5" y="493.5" width="40.6" height="162.5" rx="3" fill="#314159"/>
 <text id="W1" x="392.3" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W1</text>
 <text id="1-Jul" x="389.5" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">1 Jul</text>
-<rect x="447.2" y="545.7" width="40.6" height="110.3" rx="3" fill="#352E51"/>
+<rect x="447.2" y="545.7" width="40.6" height="110.3" rx="3" fill="#314159"/>
 <text id="W2" x="459.2" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W2</text>
-<rect x="514.9" y="602.6" width="40.6" height="53.4" rx="3" fill="#352E51"/>
+<rect x="514.9" y="602.6" width="40.6" height="53.4" rx="3" fill="#314159"/>
 <text id="W3" x="526.9" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W3</text>
 <text id="15-Jul" x="522.0" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">15 Jul</text>
-<rect x="582.6" y="620.0" width="40.6" height="36.0" rx="3" fill="#352E51"/>
+<rect x="582.6" y="620.0" width="40.6" height="36.0" rx="3" fill="#314159"/>
 <text id="W4" x="594.4" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W4</text>
-<rect x="650.3" y="624.7" width="40.6" height="31.3" rx="3" fill="#352E51"/>
+<rect x="650.3" y="624.7" width="40.6" height="31.3" rx="3" fill="#314159"/>
 <text id="W5" x="662.3" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W5</text>
 <text id="29-Jul" x="657.4" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">29 Jul</text>
-<rect x="718.0" y="627.0" width="40.6" height="29.0" rx="3" fill="#352E51"/>
+<rect x="718.0" y="627.0" width="40.6" height="29.0" rx="3" fill="#314159"/>
 <text id="W6" x="729.9" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W6</text>
-<rect x="785.7" y="623.5" width="40.6" height="32.5" rx="3" fill="#352E51"/>
+<rect x="785.7" y="623.5" width="40.6" height="32.5" rx="3" fill="#314159"/>
 <text id="W7" x="797.7" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W7</text>
 <text id="12-Aug" x="789.5" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">12 Aug</text>
-<rect x="853.4" y="621.2" width="40.6" height="34.8" rx="3" fill="#352E51"/>
+<rect x="853.4" y="621.2" width="40.6" height="34.8" rx="3" fill="#314159"/>
 <text id="W8" x="865.3" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W8</text>
-<rect x="921.1" y="611.9" width="40.6" height="44.1" rx="3" fill="#352E51"/>
+<rect x="921.1" y="611.9" width="40.6" height="44.1" rx="3" fill="#314159"/>
 <text id="W9" x="933.0" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W9</text>
 <text id="26-Aug" x="924.8" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">26 Aug</text>
-<rect x="988.8" y="591.0" width="40.6" height="65.0" rx="3" fill="#352E51"/>
+<rect x="988.8" y="591.0" width="40.6" height="65.0" rx="3" fill="#314159"/>
 <text id="W10" x="998.5" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W10</text>
-<rect x="1056.5" y="534.1" width="40.6" height="121.9" rx="3" fill="#352E51"/>
+<rect x="1056.5" y="534.1" width="40.6" height="121.9" rx="3" fill="#314159"/>
 <text id="W11" x="1067.0" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W11</text>
 <text id="9-Sep" x="1063.9" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">9 Sep</text>
-<rect x="1124.2" y="479.6" width="40.6" height="176.4" rx="3" fill="#352E51"/>
+<rect x="1124.2" y="479.6" width="40.6" height="176.4" rx="3" fill="#314159"/>
 <text id="W12" x="1133.9" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W12</text>
-<rect x="1191.8" y="427.3" width="40.6" height="228.7" rx="3" fill="#352E51"/>
+<rect x="1191.8" y="427.3" width="40.6" height="228.7" rx="3" fill="#314159"/>
 <text id="W13" x="1201.6" y="674.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#B0B1C7">W13</text>
 <text id="23-Sep" x="1196.4" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">23 Sep</text>
 </g>
@@ -414,13 +414,13 @@
 <text id="card-action" x="1802.2" y="384.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#C0CDE8">Pipeline →</text>
 <g id="funnel">
 <text id="stage" x="1350.0" y="465.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#B0B1C7">Prospects</text>
-<rect id="bar-Prospects" x="1480.0" y="436.0" width="264.0" height="48.0" rx="8" fill="#7056D6"/>
+<rect id="bar-Prospects" x="1480.0" y="436.0" width="264.0" height="48.0" rx="8" fill="#3A7BD5"/>
 <text id="value-7" x="1588.4" y="465.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">48,260</text>
 <text id="of-visits" x="1827.7" y="461.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">100%</text>
 <text id="of-label" x="1806.7" y="477.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">of prospects</text>
 <text id="stage-2" x="1350.0" y="539.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#B0B1C7">Leads generated</text>
-<rect id="bar-Leads-generated" x="1589.0" y="510.0" width="46.0" height="48.0" rx="8" fill="#2F6FDB"/>
-<text id="value-8" x="1643.0" y="539.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#81A6E4">8,412</text>
+<rect id="bar-Leads-generated" x="1589.0" y="510.0" width="46.0" height="48.0" rx="8" fill="#13827F"/>
+<text id="value-8" x="1643.0" y="539.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#AAF3F1">8,412</text>
 <text id="of-visits-2" x="1835.8" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">17%</text>
 <text id="of-label-2" x="1806.7" y="551.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">of prospects</text>
 <text id="step-conversion" x="1647.0" y="509.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">↓ 17%</text>
@@ -525,7 +525,7 @@
 <g id="plan-kept">
 <g id="progress-ring">
 <circle cx="986.0" cy="856.0" r="39.0" fill="none" stroke="#202129" stroke-width="10"/>
-<path d="M986.00 817.00 A39.0 39.0 0 1 1 947.99 847.25" fill="none" stroke="#735AD7" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M986.00 817.00 A39.0 39.0 0 1 1 947.99 847.25" fill="none" stroke="#6497DE" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <text id="79" x="966.8" y="863.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#CBCCE7">79%</text>
 <text id="Prospect-targets-met" x="1048.0" y="848.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Prospect targets met</text>
@@ -542,13 +542,13 @@
 <text id="48-260" x="1271.1" y="960.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">48,260</text>
 <g id="progress-4">
 <rect x="940.0" y="969.0" width="372.0" height="6.0" rx="3.0" fill="#202129"/>
-<rect x="940.0" y="969.0" width="292.4" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="940.0" y="969.0" width="292.4" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 <text id="Leads-put-on-lead-journey-pl" x="940.0" y="992.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#B0B1C7">Leads put on lead journey plans</text>
 <text id="3-410" x="1278.6" y="992.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">3,410</text>
 <g id="progress-5">
 <rect x="940.0" y="1001.0" width="372.0" height="6.0" rx="3.0" fill="#202129"/>
-<rect x="940.0" y="1001.0" width="150.8" height="6.0" rx="3.0" fill="#2F6FDB"/>
+<rect x="940.0" y="1001.0" width="150.8" height="6.0" rx="3.0" fill="#13827F"/>
 </g>
 <text id="Leads-visited-by-officers" x="940.0" y="1024.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#B0B1C7">Leads visited by officers</text>
 <text id="2-964" x="1278.6" y="1024.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">2,964</text>

@@ -246,9 +246,9 @@
 </g>
 <g id="column-Prospects">
 <rect id="column-bg" x="296.0" y="224.0" width="307.2" height="828.0" rx="12" fill="#22232C"/>
-<rect x="296.0" y="224.0" width="307.2" height="4.0" rx="2" fill="#7056D6"/>
+<rect x="296.0" y="224.0" width="307.2" height="4.0" rx="2" fill="#3A7BD5"/>
 <text id="Prospects" x="312.0" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Prospects</text>
-<text id="912" x="564.8" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#735AD7">912</text>
+<text id="912" x="564.8" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#6497DE">912</text>
 <text id="not-yet-leads" x="312.0" y="276.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">not yet leads</text>
 <g id="card-Joseph-Kiggundu">
 <rect x="306.0" y="292.0" width="287.2" height="128.0" rx="10" fill="#1D1E27" filter="url(#soft)"/>
@@ -308,9 +308,9 @@
 </g>
 <g id="column-Leads-waiting-for-a-plan">
 <rect id="column-bg-2" x="617.2" y="224.0" width="307.2" height="828.0" rx="12" fill="#22232C"/>
-<rect x="617.2" y="224.0" width="307.2" height="4.0" rx="2" fill="#2F6FDB"/>
+<rect x="617.2" y="224.0" width="307.2" height="4.0" rx="2" fill="#13827F"/>
 <text id="Leads-waiting-for-a-plan" x="633.2" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Leads waiting for a plan</text>
-<text id="64" x="893.4" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#6192E4">64</text>
+<text id="64" x="893.4" y="256.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#13827F">64</text>
 <text id="UGX-0-3B-asked" x="633.2" y="276.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">UGX 0.3B asked</text>
 <g id="card-Aisha-Nalubega">
 <rect x="627.2" y="292.0" width="287.2" height="128.0" rx="10" fill="#1D1E27" filter="url(#soft)"/>

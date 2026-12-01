@@ -359,14 +359,14 @@
 </g>
 <g id="row-4">
 <line x1="296.0" y1="619.5" x2="1888.0" y2="619.5" stroke="#EFF0F6" stroke-width="1"/>
-<rect x="312.0" y="646.8" width="8.0" height="24.0" rx="3" fill="#7056D6" fill-opacity="0.8"/>
+<rect x="312.0" y="646.8" width="8.0" height="24.0" rx="3" fill="#3A7BD5" fill-opacity="0.8"/>
 <text id="Naalya-Kira" x="332.0" y="663.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Naalya · Kira</text>
 <text id="Kampala-East-5" x="672.0" y="663.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Kampala East</text>
 <text id="5-2" x="913.0" y="663.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">5</text>
 <text id="176" x="999.0" y="663.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">176</text>
 <g id="avatar-RA">
-<circle cx="1066.0" cy="658.8" r="16.0" fill="#E8E4F8"/>
-<text id="RA" x="1057.8" y="664.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#654DC1">RA</text>
+<circle cx="1066.0" cy="658.8" r="16.0" fill="#DFEAF8"/>
+<text id="RA" x="1057.8" y="664.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#346FC0">RA</text>
 </g>
 <text id="Ruth-Achieng" x="1092.0" y="656.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1B1C3A">Ruth Achieng</text>
 <text id="Sales-Agent-4" x="1092.0" y="673.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Sales Agent</text>
@@ -381,14 +381,14 @@
 </g>
 <g id="row-5">
 <line x1="296.0" y1="698.0" x2="1888.0" y2="698.0" stroke="#EFF0F6" stroke-width="1"/>
-<rect x="312.0" y="725.2" width="8.0" height="24.0" rx="3" fill="#2F6FDB" fill-opacity="0.8"/>
+<rect x="312.0" y="725.2" width="8.0" height="24.0" rx="3" fill="#2E5FA8" fill-opacity="0.8"/>
 <text id="Nakawa-Mbuya" x="332.0" y="742.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Nakawa · Mbuya</text>
 <text id="Kampala-East-6" x="672.0" y="741.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Kampala East</text>
 <text id="3" x="913.0" y="741.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">3</text>
 <text id="120" x="999.0" y="741.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">120</text>
 <g id="avatar-JA">
-<circle cx="1066.0" cy="737.2" r="16.0" fill="#DEE8F9"/>
-<text id="JA" x="1059.3" y="743.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#2A64C5">JA</text>
+<circle cx="1066.0" cy="737.2" r="16.0" fill="#DEE5F1"/>
+<text id="JA" x="1059.3" y="743.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#295697">JA</text>
 </g>
 <text id="Joan-Auma" x="1092.0" y="735.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1B1C3A">Joan Auma</text>
 <text id="Sales-Agent-5" x="1092.0" y="752.2" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Sales Agent</text>

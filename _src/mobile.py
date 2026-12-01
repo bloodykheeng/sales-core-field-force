@@ -212,7 +212,7 @@ def m02_sign_in():
         s.text(MW / 2 - 70, y + 30, "G", 18, 700, "#4285F4", anchor="middle")
         s.text(MW / 2 + 10, y + 29, "Continue with Google", 14, 600, INK, anchor="middle")
         s.link(PAD, y, MW - 2 * PAD, 46, "m03")
-    s.text(MW / 2, y + 66, "Google works only for an account your organisation already made for you.", 11.5, 400, MUTED, anchor="middle")
+    s.text(MW / 2, y + 66, "Google works only for accounts your organisation made.", 11.5, 400, MUTED, anchor="middle")
     with s.g("demo role switch"):
         y = 650
         s.text(MW / 2, y, "DEMO · SIGN IN AS", 10.5, 700, FAINT, anchor="middle", spacing=0.8)
@@ -952,7 +952,7 @@ NAV_ITEMS = {
 }
 
 def hero_card(s, y, label, big, of, sub, frac, foot_l, foot_r, bars, bars_label, bars_note):
-    HI, HM = "#231F0F", "#6B5A1E"
+    HI, HM = "#0B2A1A", "#14532D"   # dark greens on the green hero card
     with s.g("hero"):
         s.rect(PAD, y, MW - 2 * PAD, 164, fill="url(#heroGrad)", rx=24, name="hero bg")
         s.poly([(MW - PAD - 128, y + 164), (MW - PAD, y + 36), (MW - PAD, y + 140), (MW - PAD - 24, y + 164)],
@@ -971,7 +971,7 @@ def hero_card(s, y, label, big, of, sub, frac, foot_l, foot_r, bars, bars_label,
                 h_ = 44 * v / mx
                 b = min(bw - 6, 16)
                 s.rect(x0 + i * bw + (bw - b) / 2, base - h_, b, h_, fill=HI, rx=2.5, op=1 if i == n - 1 else 0.22)
-            s.text(x0, y + 104, bars_note, 10.5, 700, "#0D5A34")
+            s.text(x0, y + 104, bars_note, 10.5, 700, "#0B2A1A")
         s.rect(PAD + 20, y + 122, MW - 2 * PAD - 40, 6, fill="#FFFFFF", rx=3, op=0.55)
         s.rect(PAD + 20, y + 122, (MW - 2 * PAD - 40) * frac, 6, fill=HI, rx=3)
         s.text(PAD + 20, y + 150, foot_l, 12, 700, HI)

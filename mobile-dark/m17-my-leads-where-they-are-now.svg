@@ -31,12 +31,12 @@
 </g>
 <g id="lead-Aisha-Nalubega">
 <rect x="16.0" y="140.0" width="328.0" height="80.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect x="16.0" y="152.0" width="4.0" height="56.0" rx="2" fill="#2F6FDB"/>
+<rect x="16.0" y="152.0" width="4.0" height="56.0" rx="2" fill="#13827F"/>
 <text id="Aisha-Nalubega" x="34.0" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Aisha Nalubega</text>
 <g id="chip-Lead">
-<rect x="274.4" y="152.0" width="57.6" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="288.4" cy="163.0" r="4.0" fill="#2F6FDB"/>
-<text id="Lead" x="298.4" y="167.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Lead</text>
+<rect x="274.4" y="152.0" width="57.6" height="22.0" rx="11.0" fill="#273333"/>
+<circle cx="288.4" cy="163.0" r="4.0" fill="#13827F"/>
+<text id="Lead" x="298.4" y="167.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#A4F1F0">Lead</text>
 </g>
 <text id="UGX-2-000-000" x="34.0" y="186.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#B0B1C7">UGX 2,000,000</text>
 <g id="icon-clock" transform="translate(34.0 195.0) scale(0.5833)">
@@ -111,12 +111,12 @@
 </g>
 <g id="lead-Kenneth-Lubega">
 <rect x="16.0" y="580.0" width="328.0" height="80.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect x="16.0" y="592.0" width="4.0" height="56.0" rx="2" fill="#2F6FDB"/>
+<rect x="16.0" y="592.0" width="4.0" height="56.0" rx="2" fill="#2E5FA8"/>
 <text id="Kenneth-Lubega" x="34.0" y="606.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Kenneth Lubega</text>
 <g id="chip-Follow-up">
-<rect x="247.8" y="592.0" width="84.2" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="261.8" cy="603.0" r="4.0" fill="#2F6FDB"/>
-<text id="Follow-up" x="271.8" y="607.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Follow-up</text>
+<rect x="247.8" y="592.0" width="84.2" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="261.8" cy="603.0" r="4.0" fill="#2E5FA8"/>
+<text id="Follow-up" x="271.8" y="607.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Follow-up</text>
 </g>
 <text id="UGX-4-000-000" x="34.0" y="626.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#B0B1C7">UGX 4,000,000</text>
 <g id="icon-clock-6" transform="translate(34.0 635.0) scale(0.5833)">

@@ -26,14 +26,14 @@
 <g id="prospect-header">
 <rect x="16.0" y="92.0" width="328.0" height="84.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
 <g id="avatar-AN">
-<circle cx="50.0" cy="134.0" r="22.0" fill="#221E34"/>
-<text id="AN" x="37.4" y="141.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17.6" font-weight="600" fill="#8774CF">AN</text>
+<circle cx="50.0" cy="134.0" r="22.0" fill="#1F2A37"/>
+<text id="AN" x="37.4" y="141.9" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17.6" font-weight="600" fill="#78A1DA">AN</text>
 </g>
 <text id="Aisha-Nalubega-2" x="82.0" y="126.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#CBCCE7">Aisha Nalubega</text>
 <g id="chip-Prospect">
-<rect x="82.0" y="138.0" width="77.3" height="22.0" rx="11.0" fill="#1F1B2F"/>
-<circle cx="96.0" cy="149.0" r="4.0" fill="#7056D6"/>
-<text id="Prospect" x="106.0" y="153.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#8A79CD">Prospect</text>
+<rect x="82.0" y="138.0" width="77.3" height="22.0" rx="11.0" fill="#1B2532"/>
+<circle cx="96.0" cy="149.0" r="4.0" fill="#3A7BD5"/>
+<text id="Prospect" x="106.0" y="153.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#7BA3DB">Prospect</text>
 </g>
 <g id="chip-Dropped">
 <rect x="165.3" y="138.0" width="78.2" height="22.0" rx="11.0" fill="#311C1C"/>

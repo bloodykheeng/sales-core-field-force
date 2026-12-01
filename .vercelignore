@@ -1,4 +1,7 @@
-# Internal working files: kept in git, never deployed to the public prototype
+# Internal working files: kept in git, never deployed to the public prototype.
+# Only the prototype itself (prototype.html, index.html, the screens, icons and share image) is public.
 .claude
 _src
 _previews
+docs
+*.md

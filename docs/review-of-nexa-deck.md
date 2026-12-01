@@ -23,7 +23,7 @@ Two files from Eisah, in `D:\coding\new wave\sales core field force\resources` (
 | 10 | Controls and integrations | Yes | Integrations: on request, per client |
 | 11 | Live in about 8 weeks, POC first | Yes | Discovery, configure, UAT, train, go-live matches how Letshego went |
 | 12 | Pricing USD 5 to 20 per active user per month | Yes | Add a setup fee for tailoring and integrations |
-| 13 | Why Nexa AI | Mostly | "Global OEM technology": it is New Wave's own software; settle the wording with Eisah |
+| 13 | Why Nexa AI | Yes | SalesCore is Nexa AI's platform (New Wave builds it behind the scenes: decisions.md, 1 Dec 2026); keep "global OEM technology" out unless Eisah means a partner |
 | 14 | Next steps | Yes | |
 
 ## 2. What it undersells (we have these, the deck does not say them)

@@ -51,7 +51,7 @@
 <text id="4-routes-Ntinda-Kiwatule" x="30.0" y="208.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">4 routes · Ntinda · Kiwatule</text>
 <g id="progress">
 <rect x="30.0" y="222.0" width="300.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="30.0" y="222.0" width="170.9" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="30.0" y="222.0" width="170.9" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 <text id="131-of-230-prospects-3-of" x="30.0" y="246.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#4B4D6B">131 of 230 prospects · 3 of 5 days</text>
 </g>
@@ -59,9 +59,9 @@
 <rect x="16.0" y="268.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Week-41" x="30.0" y="294.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Week 41</text>
 <g id="chip-Scheduled">
-<rect x="244.2" y="280.0" width="85.8" height="22.0" rx="11.0" fill="#E6EEFB"/>
-<circle cx="258.2" cy="291.0" r="4.0" fill="#2F6FDB"/>
-<text id="Scheduled" x="268.2" y="295.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#2962C1">Scheduled</text>
+<rect x="244.2" y="280.0" width="85.8" height="22.0" rx="11.0" fill="#E6ECF5"/>
+<circle cx="258.2" cy="291.0" r="4.0" fill="#2E5FA8"/>
+<text id="Scheduled" x="268.2" y="295.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#285494">Scheduled</text>
 </g>
 <g id="icon-calendar-2" transform="translate(30.0 304.0) scale(0.5833)">
 <path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#4B4D6B" stroke-width="3.43" stroke-linecap="round" stroke-linejoin="round"/>

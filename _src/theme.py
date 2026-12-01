@@ -13,7 +13,7 @@ KEEP = {
     "#FFFFFF",                                       # white text on coloured buttons
     "#111B33",                                       # BRAND_D: text and icons on green
     "#2DBE6C", "#13827F", "#157A43",                 # SalesCore greens and teal (Nexa AI)
-    "#231F0F", "#6B5A1E", "#0D5A34",                 # ink colours used on the yellow hero card
+    "#0B2A1A", "#14532D",                            # ink colours used on the green hero card
 }
 SURFACE = {
     "#FFFFFE": "#1D1E27",   # CARD: cards sit a step above the page

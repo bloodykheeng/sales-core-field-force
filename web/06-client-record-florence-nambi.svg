@@ -416,15 +416,15 @@
 <text id="title-3" x="1390.0" y="262.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#1B1C3A">Client journey</text>
 <text id="subtitle-3" x="1390.0" y="284.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#7D8099">Every step with who, when and where</text>
 <g id="step-Prospect">
-<line x1="1404.0" y1="326.0" x2="1404.0" y2="370.0" stroke="#2F6FDB" stroke-width="2"/>
-<circle cx="1404.0" cy="312.0" r="14.0" fill="#7056D6" stroke="#7056D6" stroke-width="2"/>
+<line x1="1404.0" y1="326.0" x2="1404.0" y2="370.0" stroke="#13827F" stroke-width="2"/>
+<circle cx="1404.0" cy="312.0" r="14.0" fill="#3A7BD5" stroke="#3A7BD5" stroke-width="2"/>
 <text id="1" x="1400.5" y="316.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
 <text id="Prospect" x="1430.0" y="310.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Prospect</text>
 <text id="Sarah-Namuli-Tue-22-Sep-10" x="1430.0" y="328.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Sarah Namuli · Tue 22 Sep 10:18 · Kiwatule market · GPS ±6 m</text>
 </g>
 <g id="step-Lead">
 <line x1="1404.0" y1="384.0" x2="1404.0" y2="428.0" stroke="#13827F" stroke-width="2"/>
-<circle cx="1404.0" cy="370.0" r="14.0" fill="#2F6FDB" stroke="#2F6FDB" stroke-width="2"/>
+<circle cx="1404.0" cy="370.0" r="14.0" fill="#13827F" stroke="#13827F" stroke-width="2"/>
 <text id="2" x="1400.5" y="374.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
 <text id="Lead" x="1430.0" y="368.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Lead</text>
 <text id="Sarah-Wed-23-Sep-14-05-wa" x="1430.0" y="386.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Sarah, Wed 23 Sep 14:05 · wants UGX 6M · NIN and location</text>

@@ -2,8 +2,7 @@
 
 The pitch prototype of **SalesCore**, the field force platform Nexa AI sells to organisations with staff in the field
 (lenders, banks and SACCOs, insurers, distributors, NGOs). An Android app for field teams and a web console for
-managers, built by New Wave Technologies on the architecture of **Letshego Field Sales**, which runs in production-ready
-form for Letshego Uganda.
+managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
 - **Live:** connect this repo to Vercel (static site, no build step). `index.html` redirects to `prototype.html`.
 - **Screens:** 23 web (1920 x 1080) and 40 Android (360 x 800), light and dark mode, with clickable hotspots.

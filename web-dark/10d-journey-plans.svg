@@ -223,10 +223,10 @@
 </g>
 <g id="kpi-Lead-journey-plans">
 <rect id="bg" x="296.0" y="180.0" width="386.0" height="140.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect id="icon-bg" x="316.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#1C2534"/>
+<rect id="icon-bg" x="316.0" y="200.0" width="38.0" height="38.0" rx="9" fill="#283534"/>
 <g id="icon-flag" transform="translate(325.0 209.0) scale(0.8333)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Lead-journey-plans" x="366.0" y="216.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Lead journey plans</text>
 <text id="value" x="316.0" y="278.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">3</text>
@@ -358,9 +358,9 @@
 <text id="0-of-8" x="1384.0" y="577.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">0 of 8</text>
 <text id="0" x="1573.0" y="576.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#CBCCE7">0</text>
 <g id="chip-Scheduled">
-<rect x="1608.0" y="561.0" width="85.8" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="1622.0" cy="572.0" r="4.0" fill="#2F6FDB"/>
-<text id="Scheduled" x="1632.0" y="576.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Scheduled</text>
+<rect x="1608.0" y="561.0" width="85.8" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="1622.0" cy="572.0" r="4.0" fill="#2E5FA8"/>
+<text id="Scheduled" x="1632.0" y="576.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Scheduled</text>
 </g>
 <g id="button-Open-3">
 <rect x="1813.1" y="557.0" width="62.9" height="30.0" rx="12" fill="#2A2B2E"/>
@@ -369,10 +369,10 @@
 </g>
 </g>
 <g id="waiting-leads">
-<rect x="296.0" y="634.0" width="1592.0" height="60.0" rx="12" fill="#18202C" stroke="#28364D" stroke-width="1"/>
+<rect x="296.0" y="634.0" width="1592.0" height="60.0" rx="12" fill="#1C222A" stroke="#353F4E" stroke-width="1"/>
 <g id="icon-flag-2" transform="translate(316.0 653.0) scale(0.9167)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#6192E4" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#6192E4" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#86A9DE" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#86A9DE" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="14-new-leads-wait-for-a-jour" x="352.0" y="660.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">14 new leads wait for a journey plan</text>
 <text id="Made-by-sales-agents-since-M" x="352.0" y="679.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Made by sales agents since Mon 28 Sep · put them on an officer's plan</text>

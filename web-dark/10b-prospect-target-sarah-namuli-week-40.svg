@@ -240,27 +240,27 @@
 </g>
 <g id="kpi-Prospects">
 <rect id="bg" x="296.0" y="236.0" width="305.6" height="140.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect id="icon-bg" x="316.0" y="256.0" width="38.0" height="38.0" rx="9" fill="#1F1B30"/>
+<rect id="icon-bg" x="316.0" y="256.0" width="38.0" height="38.0" rx="9" fill="#1B2633"/>
 <g id="icon-userplus" transform="translate(325.0 265.0) scale(0.8333)">
-<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M19 8v6" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 11h-6" fill="none" stroke="#8774CF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 8v6" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 11h-6" fill="none" stroke="#78A1DA" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Prospects" x="366.0" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Prospects</text>
 <text id="value" x="316.0" y="334.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">131 / 230</text>
 <text id="sub" x="316.0" y="356.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">57% · on day 3 of 5</text>
 <g id="progress">
 <rect x="316.0" y="362.0" width="265.6" height="6.0" rx="3.0" fill="#202129"/>
-<rect x="316.0" y="362.0" width="151.3" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="316.0" y="362.0" width="151.3" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 </g>
 <g id="kpi-Leads">
 <rect id="bg-2" x="617.6" y="236.0" width="305.6" height="140.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect id="icon-bg-2" x="637.6" y="256.0" width="38.0" height="38.0" rx="9" fill="#1C2534"/>
+<rect id="icon-bg-2" x="637.6" y="256.0" width="38.0" height="38.0" rx="9" fill="#283534"/>
 <g id="icon-flag" transform="translate(646.6 265.0) scale(0.8333)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#749DE1" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#A3F2EF" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Leads" x="687.6" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Leads</text>
 <text id="value-2" x="637.6" y="334.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#CBCCE7">15</text>
@@ -339,7 +339,7 @@
 <text id="50-2" x="736.4" y="597.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#CBCCE7">50</text>
 <g id="progress-3">
 <rect x="783.0" y="590.0" width="120.0" height="7.0" rx="3.5" fill="#202129"/>
-<rect x="783.0" y="590.0" width="112.8" height="7.0" rx="3.5" fill="#7056D6"/>
+<rect x="783.0" y="590.0" width="112.8" height="7.0" rx="3.5" fill="#3A7BD5"/>
 </g>
 <text id="47-50" x="915.0" y="598.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#B0B1C7">47 / 50</text>
 <text id="6-2" x="1043.7" y="597.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#CBCCE7">6</text>
@@ -358,7 +358,7 @@
 <text id="50-3" x="736.4" y="659.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#CBCCE7">50</text>
 <g id="progress-4">
 <rect x="783.0" y="652.0" width="120.0" height="7.0" rx="3.5" fill="#202129"/>
-<rect x="783.0" y="652.0" width="76.8" height="7.0" rx="3.5" fill="#7056D6"/>
+<rect x="783.0" y="652.0" width="76.8" height="7.0" rx="3.5" fill="#3A7BD5"/>
 </g>
 <text id="32-50" x="915.0" y="660.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#B0B1C7">32 / 50</text>
 <text id="3" x="1043.7" y="659.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#CBCCE7">3</text>
@@ -504,38 +504,38 @@
 <text id="Kigoowa-estates" x="1449.0" y="802.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#B0B1C7">Kigoowa estates</text>
 <rect x="1653.2" y="828.6" width="101.7" height="22.0" rx="11" fill="#1D1E27" stroke="#898CA5" stroke-width="1"/>
 <text id="Ntinda-schools" x="1662.2" y="844.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#B0B1C7">Ntinda schools</text>
-<circle cx="1735.8" cy="653.8" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1610.2" cy="650.1" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1634.2" cy="686.0" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1564.7" cy="710.6" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1769.0" cy="745.8" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1589.6" cy="659.2" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1688.1" cy="704.2" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1659.8" cy="714.0" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1794.4" cy="754.1" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1595.4" cy="694.4" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1670.5" cy="709.6" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1630.6" cy="714.4" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1680.7" cy="771.7" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1699.8" cy="712.8" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1757.7" cy="693.7" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1657.7" cy="740.6" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1566.7" cy="661.9" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1578.7" cy="716.1" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1789.5" cy="740.7" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1791.7" cy="746.4" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1609.5" cy="674.3" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1827.9" cy="757.3" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1710.8" cy="718.8" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1805.5" cy="757.0" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1670.0" cy="732.6" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1783.3" cy="769.3" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1739.1" cy="681.0" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1741.0" cy="686.4" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1598.1" cy="704.5" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1753.2" cy="681.5" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1585.5" cy="697.2" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
-<circle cx="1667.5" cy="694.2" r="4.0" fill="#7056D6" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1735.8" cy="653.8" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1610.2" cy="650.1" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1634.2" cy="686.0" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1564.7" cy="710.6" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1769.0" cy="745.8" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1589.6" cy="659.2" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1688.1" cy="704.2" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1659.8" cy="714.0" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1794.4" cy="754.1" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1595.4" cy="694.4" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1670.5" cy="709.6" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1630.6" cy="714.4" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1680.7" cy="771.7" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1699.8" cy="712.8" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1757.7" cy="693.7" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1657.7" cy="740.6" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1566.7" cy="661.9" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1578.7" cy="716.1" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1789.5" cy="740.7" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1791.7" cy="746.4" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1609.5" cy="674.3" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1827.9" cy="757.3" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1710.8" cy="718.8" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1805.5" cy="757.0" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1670.0" cy="732.6" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1783.3" cy="769.3" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1739.1" cy="681.0" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1741.0" cy="686.4" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1598.1" cy="704.5" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1753.2" cy="681.5" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1585.5" cy="697.2" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="1667.5" cy="694.2" r="4.0" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1"/>
 <g id="agent">
 <circle cx="1670.4" cy="711.6" r="20.0" fill="#15925A" fill-opacity="0.15"/>
 <circle cx="1670.4" cy="711.6" r="14.0" fill="#15925A" stroke="#FFFFFF" stroke-width="2.5"/>
@@ -546,7 +546,7 @@
 <text id="Today-s-route" x="1338.0" y="1016.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">Today's route</text>
 <circle cx="1435.5" cy="1012.0" r="6.0" fill="#8A8DA6"/>
 <text id="Other-days" x="1447.5" y="1016.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">Other days</text>
-<circle cx="1531.7" cy="1012.0" r="6.0" fill="#7056D6"/>
+<circle cx="1531.7" cy="1012.0" r="6.0" fill="#3A7BD5"/>
 <text id="Prospect-saved-GPS" x="1543.7" y="1016.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B0B1C7">Prospect (saved GPS)</text>
 </g>
 </svg>

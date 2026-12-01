@@ -61,4 +61,4 @@ delivered in about a month. This note records the reasoning and what we settled.
 
 1. The prototype: rebranded (done 1 Dec), then the industry switch with distribution and NGO versions of the key screens.
 2. A new deck built from the prototype's screens, claims kept to what we have plus "on request" items.
-3. With Eisah: who owns and licenses SalesCore, and the first prospect to pitch.
+3. With Eisah: the first prospect to pitch. (Settled 1 Dec: SalesCore is Nexa AI's product; New Wave builds it behind the scenes.)

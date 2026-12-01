@@ -71,8 +71,8 @@ GREEN_D = "#0E6B41"
 AMBER = "#E39A0B"
 AMBER_D = "#9A6300"
 RED = "#D14343"
-BLUE = "#2F6FDB"
-VIOLET = "#7056D6"
+BLUE = "#2E5FA8"       # a deeper blue, apart from the Nexa blue
+VIOLET = "#3A7BD5"     # Nexa blue (the prototype's violet role)
 TEAL = "#13827F"       # Nexa teal
 
 # Client journey funnel, as Letshego described it after the first demo (2 Oct 2026). Order matters.
@@ -83,7 +83,7 @@ TEAL = "#13827F"       # Nexa teal
 # has a loan (the user, 10 Nov 2026).
 STAGES = [
     ("Prospect", VIOLET),
-    ("Lead", BLUE),
+    ("Lead", TEAL),
     ("KYC completed", GREEN),
 ]
 STAGE = dict(STAGES)

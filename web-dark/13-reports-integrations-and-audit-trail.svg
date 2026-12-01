@@ -269,45 +269,45 @@
 <rect id="Connections-bg" x="936.0" y="180.0" width="952.0" height="420.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
 <text id="title-2" x="960.0" y="218.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#CBCCE7">Connections</text>
 <text id="subtitle-2" x="960.0" y="240.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#9396AA">Agreed at kickoff; each has a manual fallback so the rollout doesn't wait</text>
-<rect x="960.0" y="268.0" width="40.0" height="40.0" rx="10" fill="#1A2330"/>
+<rect x="960.0" y="268.0" width="40.0" height="40.0" rx="10" fill="#20262E"/>
 <g id="icon-database" transform="translate(970.0 278.0) scale(0.8333)">
-<path d="M12 2c5 0 9 1.34 9 3s-4 3-9 3-9-1.34-9-3 4-3 9-3z" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 2c5 0 9 1.34 9 3s-4 3-9 3-9-1.34-9-3 4-3 9-3z" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Loan-or-core-banking-system" x="1014.0" y="285.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Loan or core banking system</text>
 <text id="Checks-the-loan-application" x="1014.0" y="304.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Checks the loan application ID; pulls approval and disbursement status</text>
 <g id="chip-Proposed">
-<rect x="1782.6" y="277.0" width="81.4" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="1796.6" cy="288.0" r="4.0" fill="#2F6FDB"/>
-<text id="Proposed" x="1806.6" y="292.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Proposed</text>
+<rect x="1782.6" y="277.0" width="81.4" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="1796.6" cy="288.0" r="4.0" fill="#2E5FA8"/>
+<text id="Proposed" x="1806.6" y="292.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Proposed</text>
 </g>
-<rect x="960.0" y="330.0" width="40.0" height="40.0" rx="10" fill="#1A2330"/>
+<rect x="960.0" y="330.0" width="40.0" height="40.0" rx="10" fill="#20262E"/>
 <g id="icon-idcard" transform="translate(970.0 340.0) scale(0.8333)">
-<path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 9a2 2 0 1 0 0 4 2 2 0 1 0 0-4z" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M5 16.5c.6-1.5 1.7-2.2 3-2.2s2.4.7 3 2.2" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M14 10h5" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M14 14h3" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 9a2 2 0 1 0 0 4 2 2 0 1 0 0-4z" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 16.5c.6-1.5 1.7-2.2 3-2.2s2.4.7 3 2.2" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 10h5" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 14h3" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="NIRA-ID-verification" x="1014.0" y="347.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">NIRA ID verification</text>
 <text id="NIN-name-and-photo-match-at" x="1014.0" y="366.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">NIN, name and photo match at KYC (via an approved NIRA gateway)</text>
 <g id="chip-Proposed-2">
-<rect x="1782.6" y="339.0" width="81.4" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="1796.6" cy="350.0" r="4.0" fill="#2F6FDB"/>
-<text id="Proposed-2" x="1806.6" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Proposed</text>
+<rect x="1782.6" y="339.0" width="81.4" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="1796.6" cy="350.0" r="4.0" fill="#2E5FA8"/>
+<text id="Proposed-2" x="1806.6" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Proposed</text>
 </g>
-<rect x="960.0" y="392.0" width="40.0" height="40.0" rx="10" fill="#1A2330"/>
+<rect x="960.0" y="392.0" width="40.0" height="40.0" rx="10" fill="#20262E"/>
 <g id="icon-shield-2" transform="translate(970.0 402.0) scale(0.8333)">
-<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 12l2 2 4-4" fill="none" stroke="#6192E4" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 12l2 2 4-4" fill="none" stroke="#86A9DE" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Credit-reference-bureau-CRB" x="1014.0" y="409.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#CBCCE7">Credit reference bureau (CRB)</text>
 <text id="Credit-check-with-the-client" x="1014.0" y="428.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9396AA">Credit check with the client's signed consent</text>
 <g id="chip-Proposed-3">
-<rect x="1782.6" y="401.0" width="81.4" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="1796.6" cy="412.0" r="4.0" fill="#2F6FDB"/>
-<text id="Proposed-3" x="1806.6" y="416.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Proposed</text>
+<rect x="1782.6" y="401.0" width="81.4" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="1796.6" cy="412.0" r="4.0" fill="#2E5FA8"/>
+<text id="Proposed-3" x="1806.6" y="416.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Proposed</text>
 </g>
 <rect x="960.0" y="454.0" width="40.0" height="40.0" rx="10" fill="#222F29"/>
 <g id="icon-message-3" transform="translate(970.0 464.0) scale(0.8333)">

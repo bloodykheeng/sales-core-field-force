@@ -24,17 +24,17 @@
 </g>
 <g id="funnel-step">
 <g id="chip-Prospect">
-<rect x="16.0" y="92.0" width="85.3" height="26.0" rx="13.0" fill="#1F1B2F"/>
+<rect x="16.0" y="92.0" width="85.3" height="26.0" rx="13.0" fill="#1B2532"/>
 <g id="icon-check" transform="translate(26.0 98.0) scale(0.5833)">
-<path d="M20 6L9 17l-5-5" fill="none" stroke="#8A79CD" stroke-width="3.43" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#7BA3DB" stroke-width="3.43" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Prospect" x="46.0" y="109.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#8A79CD">Prospect</text>
+<text id="Prospect" x="46.0" y="109.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7BA3DB">Prospect</text>
 </g>
 <g id="icon-chevright" transform="translate(105.3 97.0) scale(0.6667)">
 <path d="M9 18l6-6-6-6" fill="none" stroke="#AAACC0" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="chip-Lead">
-<rect x="125.3" y="92.0" width="44.7" height="26.0" rx="13.0" fill="#2F6FDB"/>
+<rect x="125.3" y="92.0" width="44.7" height="26.0" rx="13.0" fill="#13827F"/>
 <text id="Lead" x="135.3" y="109.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Lead</text>
 </g>
 <g id="icon-chevright-2" transform="translate(174.0 97.0) scale(0.6667)">
@@ -101,7 +101,7 @@
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#1D1E27"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#282932" stroke-width="1"/>
 <g id="button-Save-lead">
-<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#2F6FDB"/>
+<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#13827F"/>
 <g id="icon-check-3" transform="translate(137.0 745.0) scale(0.7500)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>

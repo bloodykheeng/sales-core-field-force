@@ -61,14 +61,14 @@
 <text id="History" x="280.5" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2A4A">History</text>
 </g>
 <g id="story-1">
-<circle cx="30.0" cy="308.0" r="12.0" fill="#7056D6"/>
+<circle cx="30.0" cy="308.0" r="12.0" fill="#3A7BD5"/>
 <text id="1" x="26.7" y="312.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">1</text>
 <line x1="30.0" y1="322.0" x2="30.0" y2="342.0" stroke="#E4E5EF" stroke-width="1"/>
 <text id="Captured-as-Prospect" x="52.0" y="306.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Captured as Prospect</text>
 <text id="Sarah-Namuli-Tue-22-Sep-10" x="52.0" y="324.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">Sarah Namuli · Tue 22 Sep 10:18 · Kiwatule market</text>
 </g>
 <g id="story-2">
-<circle cx="30.0" cy="360.0" r="12.0" fill="#2F6FDB"/>
+<circle cx="30.0" cy="360.0" r="12.0" fill="#2E5FA8"/>
 <text id="2" x="26.7" y="364.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">2</text>
 <line x1="30.0" y1="374.0" x2="30.0" y2="394.0" stroke="#E4E5EF" stroke-width="1"/>
 <text id="Prospect-Lead" x="52.0" y="358.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Prospect → Lead</text>
@@ -96,7 +96,7 @@
 <text id="Joel-today-11-24-4-of-4" x="52.0" y="532.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">Joel · today 11:24 · 4 of 4 checks</text>
 </g>
 <g id="story-6">
-<circle cx="30.0" cy="568.0" r="12.0" fill="#7056D6"/>
+<circle cx="30.0" cy="568.0" r="12.0" fill="#3A7BD5"/>
 <text id="6" x="26.7" y="572.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">6</text>
 <line x1="30.0" y1="582.0" x2="30.0" y2="602.0" stroke="#E4E5EF" stroke-width="1"/>
 <text id="Loan-application-submitted" x="52.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Loan application submitted</text>

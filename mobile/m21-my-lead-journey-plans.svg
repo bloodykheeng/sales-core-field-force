@@ -59,9 +59,9 @@
 <rect x="16.0" y="268.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Bukoto-Kyanja-leads" x="30.0" y="294.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Bukoto &amp; Kyanja leads</text>
 <g id="chip-Scheduled">
-<rect x="244.2" y="280.0" width="85.8" height="22.0" rx="11.0" fill="#E6EEFB"/>
-<circle cx="258.2" cy="291.0" r="4.0" fill="#2F6FDB"/>
-<text id="Scheduled" x="268.2" y="295.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#2962C1">Scheduled</text>
+<rect x="244.2" y="280.0" width="85.8" height="22.0" rx="11.0" fill="#E6ECF5"/>
+<circle cx="258.2" cy="291.0" r="4.0" fill="#2E5FA8"/>
+<text id="Scheduled" x="268.2" y="295.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#285494">Scheduled</text>
 </g>
 <g id="icon-calendar-2" transform="translate(30.0 304.0) scale(0.5833)">
 <path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="none" stroke="#4B4D6B" stroke-width="3.43" stroke-linecap="round" stroke-linejoin="round"/>

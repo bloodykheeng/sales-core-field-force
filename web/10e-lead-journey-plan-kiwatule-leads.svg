@@ -241,10 +241,10 @@
 </g>
 <g id="kpi-Leads-in-plan">
 <rect id="bg" x="296.0" y="236.0" width="305.6" height="140.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
-<rect id="icon-bg" x="316.0" y="256.0" width="38.0" height="38.0" rx="9" fill="#E4ECFA"/>
+<rect id="icon-bg" x="316.0" y="256.0" width="38.0" height="38.0" rx="9" fill="#E0EFEE"/>
 <g id="icon-flag-2" transform="translate(325.0 265.0) scale(0.8333)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#2A64C5" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#2A64C5" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#117572" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#117572" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Leads-in-plan" x="366.0" y="272.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Leads in plan</text>
 <text id="value" x="316.0" y="334.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1B1C3A">12</text>

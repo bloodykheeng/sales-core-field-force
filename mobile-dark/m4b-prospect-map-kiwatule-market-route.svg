@@ -25,14 +25,14 @@
 </g>
 <g id="summary-chips">
 <g id="chip-32-prospects">
-<rect x="16.0" y="92.0" width="103.3" height="28.0" rx="14.0" fill="#1F1B2F"/>
-<circle cx="30.0" cy="106.0" r="4.0" fill="#7056D6"/>
-<text id="32-prospects" x="40.0" y="110.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#8A79CD">32 prospects</text>
+<rect x="16.0" y="92.0" width="103.3" height="28.0" rx="14.0" fill="#1B2532"/>
+<circle cx="30.0" cy="106.0" r="4.0" fill="#3A7BD5"/>
+<text id="32-prospects" x="40.0" y="110.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#7BA3DB">32 prospects</text>
 </g>
 <g id="chip-3-leads">
-<rect x="127.3" y="92.0" width="72.1" height="28.0" rx="14.0" fill="#1A2433"/>
-<circle cx="141.3" cy="106.0" r="4.0" fill="#2F6FDB"/>
-<text id="3-leads" x="151.3" y="110.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#769FE2">3 leads</text>
+<rect x="127.3" y="92.0" width="72.1" height="28.0" rx="14.0" fill="#273333"/>
+<circle cx="141.3" cy="106.0" r="4.0" fill="#13827F"/>
+<text id="3-leads" x="151.3" y="110.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#A4F1F0">3 leads</text>
 </g>
 </g>
 <g id="street-map">
@@ -81,57 +81,57 @@
 </g>
 <rect x="16.0" y="130.0" width="328.0" height="330.0" rx="14" fill="none" stroke="#282932" stroke-width="1"/>
 <g id="prospects">
-<circle cx="183.7" cy="322.0" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="253.7" cy="284.3" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="261.3" cy="277.4" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="207.8" cy="334.6" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="238.1" cy="327.2" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="109.3" cy="346.8" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="211.3" cy="337.5" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="249.8" cy="313.8" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="98.2" cy="375.4" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="241.5" cy="304.9" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="133.5" cy="335.1" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="250.5" cy="310.1" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="257.3" cy="277.5" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="179.1" cy="331.9" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="263.6" cy="276.5" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="111.9" cy="377.1" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="112.4" cy="335.9" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="190.0" cy="325.6" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="209.0" cy="332.1" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="177.4" cy="316.8" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="204.1" cy="342.9" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="270.3" cy="261.6" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="209.3" cy="333.6" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="306.5" cy="239.8" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="254.4" cy="313.1" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="206.8" cy="335.4" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="236.7" cy="334.3" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="96.6" cy="384.2" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="214.0" cy="337.4" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="291.5" cy="239.3" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="253.0" cy="300.0" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
-<circle cx="128.8" cy="341.6" r="4.5" fill="#7056D6" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="183.7" cy="322.0" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="253.7" cy="284.3" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="261.3" cy="277.4" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="207.8" cy="334.6" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="238.1" cy="327.2" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="109.3" cy="346.8" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="211.3" cy="337.5" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="249.8" cy="313.8" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="98.2" cy="375.4" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="241.5" cy="304.9" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="133.5" cy="335.1" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="250.5" cy="310.1" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="257.3" cy="277.5" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="179.1" cy="331.9" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="263.6" cy="276.5" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="111.9" cy="377.1" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="112.4" cy="335.9" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="190.0" cy="325.6" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="209.0" cy="332.1" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="177.4" cy="316.8" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="204.1" cy="342.9" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="270.3" cy="261.6" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="209.3" cy="333.6" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="306.5" cy="239.8" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="254.4" cy="313.1" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="206.8" cy="335.4" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="236.7" cy="334.3" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="96.6" cy="384.2" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="214.0" cy="337.4" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="291.5" cy="239.3" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="253.0" cy="300.0" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
+<circle cx="128.8" cy="341.6" r="4.5" fill="#3A7BD5" stroke="#FFFFFF" stroke-width="1.4"/>
 </g>
 <g id="lead">
-<path d="M134.1 328.0 C130.9 321.6 124.5 318.4 124.5 311.2 A9.6 9.6 0 1 1 143.7 311.2 C143.7 318.4 137.3 321.6 134.1 328.0 Z" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.1 328.0 C130.9 321.6 124.5 318.4 124.5 311.2 A9.6 9.6 0 1 1 143.7 311.2 C143.7 318.4 137.3 321.6 134.1 328.0 Z" fill="#13827F" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="134.1" cy="311.2" r="3.4" fill="#FFFFFF"/>
 </g>
 <g id="lead-2">
-<path d="M212.8 361.0 C209.6 354.6 203.2 351.4 203.2 344.2 A9.6 9.6 0 1 1 222.4 344.2 C222.4 351.4 216.0 354.6 212.8 361.0 Z" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.8 361.0 C209.6 354.6 203.2 351.4 203.2 344.2 A9.6 9.6 0 1 1 222.4 344.2 C222.4 351.4 216.0 354.6 212.8 361.0 Z" fill="#13827F" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="212.8" cy="344.2" r="3.4" fill="#FFFFFF"/>
 </g>
 <g id="lead-3">
-<path d="M245.6 295.0 C242.4 288.6 236.0 285.4 236.0 278.2 A9.6 9.6 0 1 1 255.2 278.2 C255.2 285.4 248.8 288.6 245.6 295.0 Z" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.6 295.0 C242.4 288.6 236.0 285.4 236.0 278.2 A9.6 9.6 0 1 1 255.2 278.2 C255.2 285.4 248.8 288.6 245.6 295.0 Z" fill="#13827F" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="245.6" cy="278.2" r="3.4" fill="#FFFFFF"/>
 </g>
 <circle cx="219.4" cy="334.6" r="16.0" fill="#3D5F99" fill-opacity="0.18"/>
 <circle id="you-are-here" cx="219.4" cy="334.6" r="8.0" fill="#3D5F99" stroke="#FFFFFF" stroke-width="2.5"/>
 <g id="legend">
-<circle cx="32.0" cy="476.0" r="5.0" fill="#7056D6"/>
+<circle cx="32.0" cy="476.0" r="5.0" fill="#3A7BD5"/>
 <text id="Prospect" x="42.0" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">Prospect</text>
-<circle cx="106.0" cy="476.0" r="5.0" fill="#2F6FDB"/>
+<circle cx="106.0" cy="476.0" r="5.0" fill="#13827F"/>
 <text id="Lead" x="116.0" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">Lead</text>
 <circle cx="160.1" cy="476.0" r="5.0" fill="#3D5F99"/>
 <text id="You" x="170.1" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">You</text>
@@ -141,7 +141,7 @@
 <text id="All-32" x="311.8" y="512.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#C0CDE8">All 32</text>
 <g id="prospect-Joseph-Kiggundu">
 <rect x="16.0" y="524.0" width="328.0" height="54.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<circle cx="38.0" cy="551.0" r="5.0" fill="#7056D6"/>
+<circle cx="38.0" cy="551.0" r="5.0" fill="#3A7BD5"/>
 <text id="Joseph-Kiggundu" x="54.0" y="547.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">Joseph Kiggundu</text>
 <text id="10-52-0701-552" x="54.0" y="565.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">10:52 · 0701 552 ···</text>
 <g id="icon-chevright" transform="translate(314.0 541.0) scale(0.8333)">
@@ -150,7 +150,7 @@
 </g>
 <g id="prospect-Mariam-Nakalema">
 <rect x="16.0" y="584.0" width="328.0" height="54.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<circle cx="38.0" cy="611.0" r="5.0" fill="#7056D6"/>
+<circle cx="38.0" cy="611.0" r="5.0" fill="#3A7BD5"/>
 <text id="Mariam-Nakalema" x="54.0" y="607.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#CBCCE7">Mariam Nakalema</text>
 <text id="10-41-0783-120" x="54.0" y="625.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">10:41 · 0783 120 ···</text>
 <g id="icon-chevright-2" transform="translate(314.0 601.0) scale(0.8333)">

@@ -291,8 +291,8 @@
 <g id="donut">
 <path id="Affordability" d="M1491.72 326.01 A84 84 0 0 1 1548.93 470.51 L1530.90 451.78 A58 58 0 0 0 1491.39 352.00 Z" fill="#D14343"/>
 <path id="Incomplete-KYC" d="M1547.40 471.95 A84 84 0 0 1 1446.55 481.48 L1460.20 459.36 A58 58 0 0 0 1529.84 452.77 Z" fill="#E39A0B"/>
-<path id="CRB" d="M1444.77 480.36 A84 84 0 0 1 1406.77 405.77 L1432.74 407.08 A58 58 0 0 0 1458.98 458.58 Z" fill="#7056D6"/>
-<path id="Collateral" d="M1406.90 403.68 A84 84 0 0 1 1436.32 345.95 L1453.14 365.78 A58 58 0 0 0 1432.83 405.63 Z" fill="#2F6FDB"/>
+<path id="CRB" d="M1444.77 480.36 A84 84 0 0 1 1406.77 405.77 L1432.74 407.08 A58 58 0 0 0 1458.98 458.58 Z" fill="#3A7BD5"/>
+<path id="Collateral" d="M1406.90 403.68 A84 84 0 0 1 1436.32 345.95 L1453.14 365.78 A58 58 0 0 0 1432.83 405.63 Z" fill="#2E5FA8"/>
 <path id="Employer" d="M1437.94 344.61 A84 84 0 0 1 1489.62 326.01 L1489.94 352.00 A58 58 0 0 0 1454.26 364.85 Z" fill="#13827F"/>
 </g>
 <text id="166" x="1468.2" y="408.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#1B1C3A">166</text>
@@ -303,10 +303,10 @@
 <rect x="1602.7" y="340.0" width="12.0" height="12.0" rx="3" fill="#E39A0B"/>
 <text id="KYC-incomplete-or-unclear" x="1622.7" y="350.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4B4D6B">KYC incomplete or unclear</text>
 <text id="21" x="1838.8" y="350.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1B1C3A">21%</text>
-<rect x="1602.7" y="370.0" width="12.0" height="12.0" rx="3" fill="#7056D6"/>
+<rect x="1602.7" y="370.0" width="12.0" height="12.0" rx="3" fill="#3A7BD5"/>
 <text id="Negative-CRB-record" x="1622.7" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4B4D6B">Negative CRB record</text>
 <text id="17" x="1838.8" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1B1C3A">17%</text>
-<rect x="1602.7" y="400.0" width="12.0" height="12.0" rx="3" fill="#2F6FDB"/>
+<rect x="1602.7" y="400.0" width="12.0" height="12.0" rx="3" fill="#2E5FA8"/>
 <text id="Collateral-not-enough" x="1622.7" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4B4D6B">Collateral not enough</text>
 <text id="13" x="1838.8" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1B1C3A">13%</text>
 <rect x="1602.7" y="430.0" width="12.0" height="12.0" rx="3" fill="#13827F"/>
@@ -392,8 +392,8 @@
 <text id="She-wants-the-business-loan" x="1216.0" y="786.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#1B1C3A">“She wants the business loan but the husband must agree first. Follow-up Friday.”</text>
 <text id="Ruth-Achieng-Naalya" x="1216.0" y="807.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Ruth Achieng · Naalya</text>
 <g id="chip-Spouse">
-<rect x="1791.8" y="778.0" width="56.2" height="22.0" rx="11.0" fill="#E6EEFB"/>
-<text id="Spouse" x="1801.8" y="793.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#2962C1">Spouse</text>
+<rect x="1791.8" y="778.0" width="56.2" height="22.0" rx="11.0" fill="#E6ECF5"/>
+<text id="Spouse" x="1801.8" y="793.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#285494">Spouse</text>
 </g>
 </g>
 <g id="note-Took-loan">

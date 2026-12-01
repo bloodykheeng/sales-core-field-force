@@ -46,10 +46,10 @@
 </g>
 <text id="Rank-3-of-62" x="261.6" y="171.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9CF1CB">Rank 3 of 62</text>
 </g>
-<rect x="32.0" y="190.0" width="4.0" height="38.0" rx="2" fill="#7056D6"/>
+<rect x="32.0" y="190.0" width="4.0" height="38.0" rx="2" fill="#3A7BD5"/>
 <text id="1-486" x="44.0" y="214.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#CBCCE7">1,486</text>
 <text id="Prospects" x="44.0" y="230.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">Prospects</text>
-<rect x="130.7" y="190.0" width="4.0" height="38.0" rx="2" fill="#2F6FDB"/>
+<rect x="130.7" y="190.0" width="4.0" height="38.0" rx="2" fill="#13827F"/>
 <text id="286" x="142.7" y="214.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#CBCCE7">286</text>
 <text id="Leads" x="142.7" y="230.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">Leads</text>
 <rect x="229.3" y="190.0" width="4.0" height="38.0" rx="2" fill="#15925A"/>
@@ -64,7 +64,7 @@
 <text id="131-of-230" x="263.2" y="334.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">131 of 230</text>
 <g id="progress">
 <rect x="32.0" y="343.0" width="296.0" height="5.0" rx="2.5" fill="#202129"/>
-<rect x="32.0" y="343.0" width="168.6" height="5.0" rx="2.5" fill="#7056D6"/>
+<rect x="32.0" y="343.0" width="168.6" height="5.0" rx="2.5" fill="#3A7BD5"/>
 </g>
 <text id="Leads-generated" x="32.0" y="378.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#B0B1C7">Leads generated</text>
 <text id="15" x="313.0" y="378.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBCCE7">15</text>

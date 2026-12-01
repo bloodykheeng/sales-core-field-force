@@ -42,32 +42,32 @@
 <g id="hero">
 <rect id="hero-bg" x="16.0" y="108.0" width="328.0" height="164.0" rx="24" fill="url(#heroGrad)"/>
 <path id="facet" d="M216.0 272.0 L344.0 144.0 L344.0 248.0 L320.0 272.0 Z" fill="#FFFFFF" fill-opacity="0.22"/>
-<text id="TODAY-S-TARGET" x="36.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#6B5A1E" letter-spacing="1">TODAY'S TARGET</text>
-<text id="32" x="36.0" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#231F0F">32</text>
-<text id="50" x="90.9" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#6B5A1E">/50</text>
-<text id="prospects-18-to-go" x="36.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#6B5A1E">prospects · 18 to go</text>
+<text id="TODAY-S-TARGET" x="36.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D" letter-spacing="1">TODAY'S TARGET</text>
+<text id="32" x="36.0" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#0B2A1A">32</text>
+<text id="50" x="90.9" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#14532D">/50</text>
+<text id="prospects-18-to-go" x="36.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#14532D">prospects · 18 to go</text>
 <g id="mini-chart">
-<text id="Prospects-day" x="208.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#6B5A1E">Prospects / day</text>
-<rect x="219.3" y="150.0" width="16.0" height="44.0" rx="2.5" fill="#231F0F" fill-opacity="0.22"/>
-<rect x="258.0" y="154.2" width="16.0" height="39.8" rx="2.5" fill="#231F0F" fill-opacity="0.22"/>
-<rect x="296.7" y="166.9" width="16.0" height="27.1" rx="2.5" fill="#231F0F" fill-opacity="1"/>
-<text id="target-50-a-day" x="208.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0D5A34">target 50 a day</text>
+<text id="Prospects-day" x="208.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D">Prospects / day</text>
+<rect x="219.3" y="150.0" width="16.0" height="44.0" rx="2.5" fill="#0B2A1A" fill-opacity="0.22"/>
+<rect x="258.0" y="154.2" width="16.0" height="39.8" rx="2.5" fill="#0B2A1A" fill-opacity="0.22"/>
+<rect x="296.7" y="166.9" width="16.0" height="27.1" rx="2.5" fill="#0B2A1A" fill-opacity="1"/>
+<text id="target-50-a-day" x="208.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0B2A1A">target 50 a day</text>
 </g>
 <rect x="36.0" y="230.0" width="288.0" height="6.0" rx="3" fill="#FFFFFF" fill-opacity="0.55"/>
-<rect x="36.0" y="230.0" width="184.3" height="6.0" rx="3" fill="#231F0F"/>
-<text id="64-of-today-s-target" x="36.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#231F0F">64% of today's target</text>
-<text id="3-leads-today" x="249.1" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#231F0F">3 leads today</text>
+<rect x="36.0" y="230.0" width="184.3" height="6.0" rx="3" fill="#0B2A1A"/>
+<text id="64-of-today-s-target" x="36.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B2A1A">64% of today's target</text>
+<text id="3-leads-today" x="249.1" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B2A1A">3 leads today</text>
 </g>
 <text id="This-week" x="16.0" y="300.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#CBCCE7">This week</text>
 <text id="prospects-leads-KYC" x="226.0" y="300.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">prospects · leads · KYC</text>
 <g id="stats">
 <rect x="16.0" y="312.0" width="104.0" height="84.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
-<circle cx="34.0" cy="332.0" r="4.0" fill="#7056D6"/>
+<circle cx="34.0" cy="332.0" r="4.0" fill="#3A7BD5"/>
 <text id="Prospects" x="44.0" y="336.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Prospects</text>
 <text id="131" x="30.0" y="367.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#CBCCE7">131</text>
 <text id="32-today" x="30.0" y="385.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9396AA">32 today</text>
 <rect x="128.0" y="312.0" width="104.0" height="84.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
-<circle cx="146.0" cy="332.0" r="4.0" fill="#2F6FDB"/>
+<circle cx="146.0" cy="332.0" r="4.0" fill="#13827F"/>
 <text id="Leads" x="156.0" y="336.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#9396AA">Leads</text>
 <text id="14" x="142.0" y="367.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#CBCCE7">14</text>
 <text id="3-today" x="142.0" y="385.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#A9F3D2">3 today</text>
@@ -113,8 +113,8 @@
 <text id="All-6" x="318.7" y="554.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#C0CDE8">All 6</text>
 <rect x="16.0" y="566.0" width="328.0" height="64.0" rx="18" fill="#1D1E27" filter="url(#soft)"/>
 <g id="avatar-AN">
-<circle cx="50.0" cy="598.0" r="19.0" fill="#221E34"/>
-<text id="AN" x="39.0" y="604.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.200000000000001" font-weight="600" fill="#8774CF">AN</text>
+<circle cx="50.0" cy="598.0" r="19.0" fill="#1F2A37"/>
+<text id="AN" x="39.0" y="604.8" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15.200000000000001" font-weight="600" fill="#78A1DA">AN</text>
 </g>
 <text id="Aisha-Nalubega" x="78.0" y="594.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#CBCCE7">Aisha Nalubega</text>
 <text id="Prospect-since-Mon-Kiwatul" x="78.0" y="613.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">Prospect since Mon · Kiwatule market</text>

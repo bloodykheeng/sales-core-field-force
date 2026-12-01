@@ -31,7 +31,7 @@
 <text id="57" x="301.8" y="120.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#9A6300">57%</text>
 <g id="progress">
 <rect x="32.0" y="168.0" width="296.0" height="7.0" rx="3.5" fill="#EFF0F6"/>
-<rect x="32.0" y="168.0" width="168.6" height="7.0" rx="3.5" fill="#7056D6"/>
+<rect x="32.0" y="168.0" width="168.6" height="7.0" rx="3.5" fill="#3A7BD5"/>
 </g>
 </g>
 <text id="Routes-by-day" x="16.0" y="222.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Routes by day</text>
@@ -59,7 +59,7 @@
 <text id="Kiwatule-market-route" x="86.0" y="340.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kiwatule market route</text>
 <g id="progress-3">
 <rect x="86.0" y="354.0" width="150.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="86.0" y="354.0" width="141.0" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="86.0" y="354.0" width="141.0" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 <text id="47-of-50" x="86.0" y="374.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9A6300">47 of 50</text>
 <g id="icon-clock" transform="translate(310.0 337.0) scale(0.8333)">
@@ -75,7 +75,7 @@
 <text id="Kiwatule-market-route-2" x="86.0" y="418.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kiwatule market route</text>
 <g id="progress-4">
 <rect x="86.0" y="432.0" width="150.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
-<rect x="86.0" y="432.0" width="96.0" height="6.0" rx="3.0" fill="#7056D6"/>
+<rect x="86.0" y="432.0" width="96.0" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
 <text id="In-progress-32-of-50" x="86.0" y="452.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">In progress · 32 of 50</text>
 <g id="button-Map">

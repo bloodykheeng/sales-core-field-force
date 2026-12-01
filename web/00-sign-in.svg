@@ -97,7 +97,7 @@
 <circle cx="1500.0" cy="608.4" r="3.4" fill="#FFFFFF"/>
 </g>
 <g id="pin-3">
-<path d="M1565.1 593.3 C1561.9 586.9 1555.5 583.7 1555.5 576.5 A9.6 9.6 0 1 1 1574.7 576.5 C1574.7 583.7 1568.3 586.9 1565.1 593.3 Z" fill="#2F6FDB" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1565.1 593.3 C1561.9 586.9 1555.5 583.7 1555.5 576.5 A9.6 9.6 0 1 1 1574.7 576.5 C1574.7 583.7 1568.3 586.9 1565.1 593.3 Z" fill="#2E5FA8" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="1565.1" cy="576.5" r="3.4" fill="#FFFFFF"/>
 </g>
 <g id="agent">

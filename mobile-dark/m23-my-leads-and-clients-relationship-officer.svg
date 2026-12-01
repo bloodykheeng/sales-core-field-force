@@ -63,12 +63,12 @@
 </g>
 <g id="client-Ivan-Kasozi">
 <rect x="16.0" y="324.0" width="328.0" height="84.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect x="16.0" y="336.0" width="4.0" height="60.0" rx="2" fill="#2F6FDB"/>
+<rect x="16.0" y="336.0" width="4.0" height="60.0" rx="2" fill="#13827F"/>
 <text id="Ivan-Kasozi" x="34.0" y="350.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Ivan Kasozi</text>
 <g id="chip-Lead">
-<rect x="274.4" y="336.0" width="57.6" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="288.4" cy="347.0" r="4.0" fill="#2F6FDB"/>
-<text id="Lead" x="298.4" y="351.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Lead</text>
+<rect x="274.4" y="336.0" width="57.6" height="22.0" rx="11.0" fill="#273333"/>
+<circle cx="288.4" cy="347.0" r="4.0" fill="#13827F"/>
+<text id="Lead" x="298.4" y="351.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#A4F1F0">Lead</text>
 </g>
 <text id="UGX-3M-from-Sarah" x="34.0" y="371.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">UGX 3M · from Sarah</text>
 <g id="icon-clock-3" transform="translate(34.0 382.0) scale(0.5833)">
@@ -79,12 +79,12 @@
 </g>
 <g id="client-Kenneth-Lubega">
 <rect x="16.0" y="416.0" width="328.0" height="84.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect x="16.0" y="428.0" width="4.0" height="60.0" rx="2" fill="#2F6FDB"/>
+<rect x="16.0" y="428.0" width="4.0" height="60.0" rx="2" fill="#2E5FA8"/>
 <text id="Kenneth-Lubega" x="34.0" y="442.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Kenneth Lubega</text>
 <g id="chip-Follow-up">
-<rect x="247.8" y="428.0" width="84.2" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="261.8" cy="439.0" r="4.0" fill="#2F6FDB"/>
-<text id="Follow-up" x="271.8" y="443.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Follow-up</text>
+<rect x="247.8" y="428.0" width="84.2" height="22.0" rx="11.0" fill="#212831"/>
+<circle cx="261.8" cy="439.0" r="4.0" fill="#2E5FA8"/>
+<text id="Follow-up" x="271.8" y="443.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#92B2E2">Follow-up</text>
 </g>
 <text id="UGX-4M-from-Peter" x="34.0" y="463.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">UGX 4M · from Peter</text>
 <g id="icon-clock-4" transform="translate(34.0 474.0) scale(0.5833)">
@@ -95,12 +95,12 @@
 </g>
 <g id="client-Charles-Ssempijja">
 <rect x="16.0" y="508.0" width="328.0" height="84.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
-<rect x="16.0" y="520.0" width="4.0" height="60.0" rx="2" fill="#2F6FDB"/>
+<rect x="16.0" y="520.0" width="4.0" height="60.0" rx="2" fill="#13827F"/>
 <text id="Charles-Ssempijja" x="34.0" y="534.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBCCE7">Charles Ssempijja</text>
 <g id="chip-Lead-2">
-<rect x="274.4" y="520.0" width="57.6" height="22.0" rx="11.0" fill="#1A2433"/>
-<circle cx="288.4" cy="531.0" r="4.0" fill="#2F6FDB"/>
-<text id="Lead-2" x="298.4" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#769FE2">Lead</text>
+<rect x="274.4" y="520.0" width="57.6" height="22.0" rx="11.0" fill="#273333"/>
+<circle cx="288.4" cy="531.0" r="4.0" fill="#13827F"/>
+<text id="Lead-2" x="298.4" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#A4F1F0">Lead</text>
 </g>
 <text id="UGX-3M-from-Peter" x="34.0" y="555.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#9396AA">UGX 3M · from Peter</text>
 <g id="icon-clock-5" transform="translate(34.0 566.0) scale(0.5833)">
