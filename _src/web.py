@@ -447,7 +447,7 @@ def w01_overview():
     with s.g("pace line"):
         py = cy0 + ch_ - ch_ * (TARGET_Q / 13) / cmax
         s.line(cx0, py, cx0 + cw_, py, INK2, 1.6, dash="5 4")
-        s.text(cx0 + cw_ - 4, py - 6, f"{TARGET_Q / 13:.0f} KYC / week", 11, 600, INK2, anchor="end")
+        s.text(cx0 + cw_ * 0.5, py - 6, f"{TARGET_Q / 13:.0f} KYC / week", 11, 600, INK2, anchor="middle")
     with s.g("client line"):
         pts = [(cx0 + i * colw + colw / 2, cy0 + ch_ - ch_ * v / cmax) for i, v in enumerate(WEEK_CONV)]
         s.poly(pts, stroke=GREEN, sw=2.6, closed=False)

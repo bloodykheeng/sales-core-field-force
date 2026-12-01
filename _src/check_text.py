@@ -16,6 +16,8 @@ sys.path.insert(0, HERE)
 
 import kit  # noqa: E402
 
+sys.stdout.reconfigure(encoding="utf-8")  # screen text holds ✓ and · (Windows consoles default to cp1252)
+
 _records: list = []
 _boxes: list = []
 _orig_text = kit.SVG.text
@@ -60,6 +62,16 @@ def check(fns) -> list[str]:
                     box = min(inside, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
                     if right > box[2] + 1:
                         problems.append(f"{title}: out of its box by {right - box[2]:.0f}px at y={y:.0f}: {s[:60]!r}")
+                        continue
+                # Running into a small box it does not start in (a button, a chip): seen 1 Dec 2026, a visit
+                # line ran under the Check out button.
+                for b in _boxes:
+                    small = (b[2] - b[0]) < 400
+                    starts_in = b[0] <= left + 1 and b[2] > left + 1
+                    same_band = b[1] < y - 2 and b[3] > y - size * 0.6
+                    if small and not starts_in and same_band and b[0] > left and right - b[0] > 3:
+                        problems.append(f"{title}: runs {right - b[0]:.0f}px into a box at y={y:.0f}: {s[:60]!r}")
+                        break
             rows = sorted(_records, key=lambda r: (round(r[2]), r[0]))
             for i, a in enumerate(rows):
                 for b in rows[i + 1:]:

@@ -734,7 +734,7 @@ def client_hub(title, tab, during, applied=None, kyc_done=None):
             s.rect(PAD, y, MW - 2 * PAD, 44, fill=tint(GREEN, 0.1), rx=14)
             s.circle(PAD + 18, y + 22, 5, fill=GREEN)
             s.text(PAD + 32, y + 20, "Visit in progress", 13, 700, GREEN_D)
-            s.text(PAD + 32, y + 36, "Checked in 11:14 · 9 m from her location ✓", 11, 400, GREEN_D)
+            s.text(PAD + 32, y + 36, "Checked in 11:14 · 9 m away ✓", 11, 400, GREEN_D)
             s.rect(MW - PAD - 104, y + 8, 92, 28, fill=CARD, rx=10, stroke=tint(GREEN, 0.6), shadow=False)
             s.icon("logout", MW - PAD - 94, y + 14, 15, GREEN_D, 2.2)
             s.text(MW - PAD - 74, y + 26.5, "Check out", 12, 700, GREEN_D)

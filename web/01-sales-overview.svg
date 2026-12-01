@@ -390,7 +390,7 @@
 </g>
 <g id="pace-line">
 <line x1="366.0" y1="585.4" x2="1246.0" y2="585.4" stroke="#4B4D6B" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text id="111-KYC-week" x="1169.7" y="579.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#4B4D6B">111 KYC / week</text>
+<text id="111-KYC-week" x="769.9" y="579.4" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#4B4D6B">111 KYC / week</text>
 </g>
 <g id="client-line">
 <path d="M399.8 588.5 L467.5 603.8 L535.2 633.7 L602.9 642.6 L670.6 644.5 L738.3 645.8 L806.0 643.3 L873.7 641.4 L941.4 636.3 L1009.1 622.3 L1076.8 573.9 L1144.5 521.7 L1212.2 461.3" fill="none" stroke="#15925A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
