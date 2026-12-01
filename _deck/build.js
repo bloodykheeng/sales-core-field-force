@@ -47,6 +47,15 @@ pres.defineSlideMaster({
   ],
   slideNumber: { x: W - M - 1.1, y: H - 0.55, w: 0.6, h: 0.3, fontSize: 10, color: HEX.slate, align: "right" },
 });
+// The cover: its title box holds the wordmark, so no empty "Title" box shows while editing.
+pres.defineSlideMaster({
+  title: "COVER",
+  background: { color: HEX.deep },
+  objects: [
+    { placeholder: { options: { name: "title", type: "title", x: M + 1.15, y: 1.5, w: 6, h: 1.05, fontSize: 60,
+      bold: true, color: HEX.white, valign: "middle", align: "left", margin: 0 }, text: "SalesCore" } },
+  ],
+});
 pres.defineSlideMaster({
   title: "DARK",
   background: { color: HEX.deep },
@@ -78,12 +87,12 @@ function phone(slide, file, x, y, h, alt) {
 
 // ---------------------------------------------------------------- 1 cover
 pres.addSection({ title: "Opening" });
-let s = pres.addSlide({ masterName: "DARK", sectionTitle: "Opening" });
+let s = pres.addSlide({ masterName: "COVER", sectionTitle: "Opening" });
 s.addShape(pres.shapes.OVAL, { x: 8.3, y: -2.2, w: 7.2, h: 7.2, fill: { color: "063A72" }, line: { color: "063A72" } });
 s.addShape(pres.shapes.OVAL, { x: 10.9, y: 4.6, w: 4.4, h: 4.4, fill: { color: "053466" }, line: { color: "053466" } });
 s.addImage({ path: img("mark.png"), x: M, y: 1.55, w: 0.95, h: 0.95, altText: "SalesCore mark" });
 s.addText([{ text: "Sales", options: { color: HEX.white } }, { text: "Core", options: { color: HEX.green } }],
-  T({ x: M + 1.15, y: 1.5, w: 6, h: 1.05, fontSize: 60, bold: true, valign: "middle" }));
+  { placeholder: "title" });
 s.addText("Field Force", T({ x: M, y: 2.85, w: 6.8, h: 0.6, fontSize: 28, color: HEX.mist }));
 s.addText("Plan, verify and measure every field visit: an offline app for field teams and live dashboards for managers.",
   T({ x: M, y: 3.6, w: 6.6, h: 1.0, fontSize: 18, color: HEX.mist }));
