@@ -50,5 +50,6 @@ python check_text.py         # text past the screen edge, out of its box, or int
 ## Where things stand
 
 See the newest `.claude/handoffs/` note. In short (1 Dec 2026): rebranded and live, with the **industry switch**
-(Lending in full; Distribution and NGO: four screens each, `_src/sectors.py`). Next: a **new deck** for Nexa AI built
-from the prototype's screens ([docs/brainstorm.md](docs/brainstorm.md) §5).
+(Lending in full; Distribution and NGO: four screens each, `_src/sectors.py`). The **pitch deck** for Nexa AI is built
+from the prototype's screens: `_deck/build.js` writes `D:\coding\new wave\sales core field force\deck\SalesCore Field Force - Nexa AI.pptx`
+([_deck/README.md](_deck/README.md); rebuild it when the screens change).
