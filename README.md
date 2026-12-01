@@ -5,7 +5,9 @@ The pitch prototype of **SalesCore**, the field force platform Nexa AI sells to 
 managers, built on the architecture of the Letshego Field Sales system (internal: see CLAUDE.md).
 
 - **Live:** https://sales-core-field-force.vercel.app (Vercel, static, no build step; redeploys on every push). `vercel.json` serves `prototype.html` at `/` (no redirect, no flash); there is no `index.html` because Vercel serves an existing file before a rewrite.
-- **Screens:** 23 web (1920 x 1080) and 40 Android (360 x 800), light and dark mode, with clickable hotspots.
+- **Screens:** 71: lending, the full worked example (23 web, 40 Android), plus Distribution and NGO (4 each:
+  manager's overview, field home, a record, the capture form). Light and dark mode, clickable hotspots. The viewer's
+  **Sector** selector (Lending, Distribution, NGO) keeps the arrows, the list and the Web / App buttons in one sector.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
 - **Brand:** SalesCore in Nexa AI's colours (from the Nexa AI deck's theme): navy `#1B2A4A`, green `#2DBE6C`, teal
@@ -40,6 +42,8 @@ rewrite `prototype.html`: run the full build before committing.
 | `_src/web.py`, `_src/web2.py` | The web console: shell and screens 00 to 13 |
 | `_src/mobile.py` | The phone: shell and screens M1 to M24 |
 | `_src/theme.py` | Dark mode by remapping colours (brand greens and teal kept) |
+| `_src/sectors.py` | The industry switch: Distribution (`d..`) and NGO (`n..`) screens drawn from one description per sector (`SECTORS`); a new sector is mostly words and numbers |
+| `_src/check_text.py` | Measures every text on every screen: past the edge, out of its box, or into another text. `build.py` runs it |
 | `_src/build.py` | Builds every screen and `prototype.html` (its `PROTO` template holds the viewer) |
 | `_src/og.html` | Source of `og-image.png`, the link preview (1200 x 630) |
 | `web/`, `mobile/`, `web-dark/`, `mobile-dark/`, `prototype.html` | **Generated**: never edit by hand |

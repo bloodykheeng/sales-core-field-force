@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800">
+<title>N4 NGO: follow-up survey</title>
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
+<rect id="screen-background" x="0.0" y="0.0" width="360.0" height="800.0" fill="#F5F6FA"/>
+<g id="status-bar">
+<text id="11-05" x="16.0" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B1C3A">11:05</text>
+<rect id="battery" x="322.0" y="8.0" width="20.0" height="10.0" rx="2" fill="none" stroke="#1B1C3A" stroke-width="1.2"/>
+<rect x="324.0" y="10.0" width="13.0" height="6.0" rx="1" fill="#1B1C3A"/>
+<rect x="342.5" y="11.0" width="2.0" height="4.0" rx="1" fill="#1B1C3A"/>
+<rect id="signal-bar" x="292.0" y="14.0" width="3.0" height="3.0" rx="0.8" fill="#1B1C3A" fill-opacity="1"/>
+<rect id="signal-bar-2" x="297.0" y="11.8" width="3.0" height="5.2" rx="0.8" fill="#1B1C3A" fill-opacity="1"/>
+<rect id="signal-bar-3" x="302.0" y="9.6" width="3.0" height="7.4" rx="0.8" fill="#1B1C3A" fill-opacity="1"/>
+<rect id="signal-bar-4" x="307.0" y="7.4" width="3.0" height="9.6" rx="0.8" fill="#1B1C3A" fill-opacity="0.3"/>
+<text id="network" x="270.5" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B1C3A">4G</text>
+</g>
+<g id="app-bar">
+<rect id="app-bar-bg" x="0.0" y="24.0" width="360.0" height="56.0" fill="#FFFFFE"/>
+<line x1="0.0" y1="80.0" x2="360.0" y2="80.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="icon-arrowleft" transform="translate(16.0 40.0) scale(1.0000)">
+<path d="M19 12H5" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 19l-7-7 7-7" fill="none" stroke="#1B1C3A" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Follow-up-survey" x="56.0" y="48.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1B1C3A">Follow-up survey</text>
+<text id="Namusoke-household-checked" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Namusoke household · checked in 11 m away</text>
+</g>
+<g id="verified">
+<rect x="16.0" y="92.0" width="328.0" height="40.0" rx="12" fill="#E3F2EB"/>
+<g id="icon-check" transform="translate(28.0 102.0) scale(0.8333)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#0E6B41" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Visit-verified-by-GPS-save" x="56.0" y="117.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0E6B41">Visit verified by GPS · saved on the phone</text>
+</g>
+<text id="Meals-eaten-yesterday-by-the" x="16.0" y="150.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Meals eaten yesterday by the children</text>
+<rect x="16.0" y="162.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="radio">
+<circle cx="36.0" cy="180.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
+</g>
+<text id="1" x="54.0" y="185.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">1</text>
+<rect x="16.0" y="204.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="radio-2">
+<circle cx="36.0" cy="222.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
+</g>
+<text id="2" x="54.0" y="227.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">2</text>
+<rect x="16.0" y="246.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<g id="radio-3">
+<circle cx="36.0" cy="264.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
+<circle cx="36.0" cy="264.0" r="4.5" fill="#1B2A4A"/>
+</g>
+<text id="3-or-more" x="54.0" y="269.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">3 or more</text>
+<text id="Anyone-sick-in-the-last-two" x="16.0" y="304.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Anyone sick in the last two weeks?</text>
+<rect x="16.0" y="316.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<g id="radio-4">
+<circle cx="36.0" cy="334.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
+<circle cx="36.0" cy="334.0" r="4.5" fill="#1B2A4A"/>
+</g>
+<text id="No" x="54.0" y="339.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">No</text>
+<rect x="16.0" y="358.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="radio-5">
+<circle cx="36.0" cy="376.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
+</g>
+<text id="Yes-treated" x="54.0" y="381.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Yes, treated</text>
+<rect x="16.0" y="400.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="radio-6">
+<circle cx="36.0" cy="418.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
+</g>
+<text id="Yes-not-treated" x="54.0" y="423.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Yes, not treated</text>
+<text id="Received-this-month-s-suppor" x="16.0" y="458.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Received this month's support pack?</text>
+<rect x="16.0" y="470.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<g id="radio-7">
+<circle cx="36.0" cy="488.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
+<circle cx="36.0" cy="488.0" r="4.5" fill="#1B2A4A"/>
+</g>
+<text id="Yes" x="54.0" y="493.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Yes</text>
+<rect x="16.0" y="512.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
+<g id="radio-8">
+<circle cx="36.0" cy="530.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
+</g>
+<text id="No-2" x="54.0" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">No</text>
+<rect x="16.0" y="570.0" width="328.0" height="52.0" rx="12" fill="#FFFFFE" filter="url(#soft)" stroke-dasharray="5 4"/>
+<g id="icon-camera" transform="translate(30.0 586.0) scale(0.8333)">
+<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 10a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Photo-of-the-support-pack" x="60.0" y="601.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B2A4A">Photo of the support pack</text>
+<g id="checkbox">
+<rect x="18.0" y="634.0" width="18.0" height="18.0" rx="4" fill="#1B2A4A"/>
+<g id="icon-check-2" transform="translate(20.0 636.0) scale(0.5833)">
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text id="Household-head-agreed-to-thi" x="46.0" y="648.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4B4D6B">Household head agreed to this visit</text>
+<g id="footer">
+<rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
+<line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
+<g id="button-Draft">
+<rect x="16.0" y="730.0" width="100.0" height="48.0" rx="12" fill="#FFFFFE" stroke="#E4E5EF" stroke-width="1"/>
+<text id="Draft" x="49.7" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Draft</text>
+</g>
+<g id="button-Submit-survey">
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<g id="icon-send" transform="translate(177.7 745.0) scale(0.7500)">
+<path d="M22 2l-7 20-4-9-9-4z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 2L11 13" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="Submit-survey" x="203.7" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Submit survey</text>
+</g>
+</g>
+<rect id="gesture-bar" x="126.0" y="792.0" width="108.0" height="4.0" rx="2" fill="#1B1C3A" fill-opacity="0.45"/>
+</svg>

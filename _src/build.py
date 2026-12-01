@@ -14,6 +14,7 @@ OUT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import mobile  # noqa: E402
+import sectors  # noqa: E402
 import theme  # noqa: E402
 import web  # noqa: E402
 import web2  # noqa: E402
@@ -92,6 +93,7 @@ PROTO = r"""<!doctype html>
 <div id="rotate">Turn your phone sideways for the web screens</div>
 <div id="bar">
   <button id="prev" title="Previous (←)">&#8592;</button>
+  <select id="sector" title="Sector: the same SalesCore core, set up for each kind of client"><option value="lending">Lending</option><option value="distribution">Distribution</option><option value="ngo">NGO</option></select>
   <select id="pick"></select>
   <button id="next" title="Next (→)">&#8594;</button>
   <button id="web">Web<span class="long"> console</span></button><button id="mob">Agent<span class="long"> app (Android)</span></button>
@@ -103,7 +105,18 @@ PROTO = r"""<!doctype html>
 <script>
 const SCREENS = __DATA__;
 const AUTO = { m01: ['m02', 1800] };  // splash moves on by itself
-const order = SCREENS.map(s => s.key);
+let order = [];
+// The sector switch: the arrows, the screen list and the Web / App buttons stay inside one sector.
+const START = { lending: ['w00', 'm01'], distribution: ['d01', 'd02'], ngo: ['n01', 'n02'] };
+let sector = null;
+function setSector(sec) {
+  if (sec === sector) return;
+  sector = sec; document.getElementById('sector').value = sec;
+  order = SCREENS.filter(s => s.sector === sec).map(s => s.key);
+  pick.innerHTML = '';
+  SCREENS.filter(s => s.sector === sec).forEach(s => { const o = document.createElement('option');
+    o.value = s.key; o.textContent = s.title; pick.appendChild(o); });
+}
 const byKey = Object.fromEntries(SCREENS.map(s => [s.key, s]));
 // Download every screen up front so the walkthrough keeps working if the connection drops.
 let theme = 'light';
@@ -122,7 +135,6 @@ function preload() {
 preload();
 const img = document.getElementById('img'), frame = document.getElementById('frame'), pick = document.getElementById('pick');
 let cur = null, showAll = location.search.includes('show');
-SCREENS.forEach(s => { const o = document.createElement('option'); o.value = s.key; o.textContent = s.title; pick.appendChild(o); });
 function fit() {
   if (!cur) return;
   const s = byKey[cur], st = document.getElementById('stage');
@@ -137,7 +149,8 @@ function fit() {
 const hist = [];   // screens visited, so app back arrows return to where you came from
 function back(fallback) { const prev = hist.pop(); go(prev && byKey[prev] ? prev : fallback, true, false); }
 function go(key, push = true, record = true) {
-  if (!byKey[key]) key = order[0];
+  if (!byKey[key]) key = order[0] || 'w00';
+  setSector(byKey[key].sector);
   if (record && cur && cur !== key) { hist.push(cur); if (hist.length > 60) hist.shift(); }
   cur = key; const s = byKey[key];
   frame.className = s.mobile ? 'mobile' : ''; if (showAll) frame.classList.add('show');
@@ -171,8 +184,9 @@ frame.addEventListener('click', () => { frame.classList.add('flash'); setTimeout
 function step(d) { const i = order.indexOf(cur); go(order[(i + d + order.length) % order.length]); }
 document.getElementById('prev').onclick = () => step(-1);
 document.getElementById('next').onclick = () => step(1);
-document.getElementById('web').onclick = () => go('w00');
-document.getElementById('mob').onclick = () => go('m01');
+document.getElementById('web').onclick = () => go(START[sector][0]);
+document.getElementById('mob').onclick = () => go(START[sector][1]);
+document.getElementById('sector').onchange = e => go(START[e.target.value][innerWidth <= 760 ? 1 : 0]);
 pick.onchange = () => go(pick.value);
 addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
@@ -205,8 +219,10 @@ go(location.hash.slice(1) || (innerWidth <= 760 ? 'm01' : 'w00'), false);
 
 def write_prototype(built):
     import json
+    sector_of = {"d": "distribution", "n": "ngo"}
     data = [{"key": key, "title": title, "src": f"{folder}/{name}.svg", "w": w, "h": h, "mobile": folder == "mobile",
-             "links": links} for folder, name, w, h, path, key, title, links in built]
+             "sector": sector_of.get(key[0], "lending"), "links": links}
+            for folder, name, w, h, path, key, title, links in built]
     with open(os.path.join(OUT, "prototype.html"), "w", encoding="utf-8") as f:
         f.write(PROTO.replace("__DATA__", json.dumps(data)))
     print("prototype.html", sum(len(d["links"]) for d in data), "hotspots")
@@ -216,7 +232,9 @@ def main():
     png = "--png" in sys.argv
     only = [a for a in sys.argv[1:] if not a.startswith("--")]
     built = []
-    for folder, fns in (("web", sorted(web.SCREENS + web2.SCREENS, key=_order)), ("mobile", mobile.SCREENS)):
+    # Lending (the worked example) first, then each sector's screens (sectors.py: d.. Distribution, n.. NGO).
+    for folder, fns in (("web", sorted(web.SCREENS + web2.SCREENS, key=_order) + sectors.WEB_SCREENS),
+                        ("mobile", mobile.SCREENS + sectors.MOBILE_SCREENS)):
         os.makedirs(os.path.join(OUT, folder), exist_ok=True)
         for fn in fns:
             if only and not any(o in fn.__name__ for o in only):

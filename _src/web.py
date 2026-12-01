@@ -37,7 +37,14 @@ SB_TEXT = "#D6E4EC"
 SB_MUTED = "#8FA3BF"
 
 
-def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter"):
+def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter", nav=None, nav_target=None,
+          badges=None, search="Search prospects, leads, agents…", app_who="Sales agents · relationship officers",
+          app_link="m02", home_target=None):
+    """The console frame. A sector screen passes its own menu (nav, nav_target, badges), search hint and field
+    app line; lending screens use the defaults."""
+    nav = nav or NAV
+    nav_target = nav_target or NAV_TARGET
+    badges = BADGES if badges is None else badges
     s = SVG(W, H, title)
     s.soft = True
     s.rect(0, 0, W, H, fill="#F6F7F9", name="page background")
@@ -48,7 +55,7 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
         wordmark(s, 26, 50, 23, INK)
         s.text(26, 72, "Field Force · by Nexa AI", 12, 400, MUTED, name="product sub")
         y = 110
-        for group, items in NAV:
+        for group, items in nav:
             s.text(28, y, group, 10.5, 600, FAINT, spacing=1.2, name=f"nav group {group}")
             y += 14
             for label, ic in items:
@@ -59,14 +66,14 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
                     s.icon(ic, 30, y + 10, 20, BRAND if on else "#8A8DA6", 1.9)
                     s.text(62, y + 25, label, 14, 600 if on else 400, BRAND if on else INK2,
                            name="label")
-                    if label in BADGES:
-                        b, col = BADGES[label]
+                    if label in badges:
+                        b, col = badges[label]
                         bw = tw(b, 11, 700) + 14
                         s.rect(SB - 30 - bw, y + 11, bw, 18, fill=col, rx=9, name="badge")
                         s.text(SB - 30 - bw / 2, y + 24, b, 11, 700, BRAND_D if col == YELLOW else "#FFFFFF",
                                anchor="middle", name="badge n")
-                tgt = NAV_TARGET.get(label)
-                if label == "Overview" and user == SUPERVISOR:
+                tgt = nav_target.get(label)
+                if label == "Overview" and user == SUPERVISOR and nav is NAV:
                     tgt = "w01b"
                 s.link(14, y, SB - 28, 40, tgt)
                 y += 42
@@ -76,11 +83,11 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
             s.rect(30, H - 166, 30, 30, fill=YELLOW, rx=9)
             s.icon("phone", 36, H - 160, 18, BRAND_D, 2)
             s.text(70, H - 146, "Field app", 13, 700, INK)
-            s.text(30, H - 120, "Sales agents · relationship officers", 12, 400, INK2)
+            s.text(30, H - 120, app_who, 12, 400, INK2, maxw=SB - 60)
             s.text(30, H - 102, "Android · offline · GPS · open it →", 12, 600, YELLOW_D)
-        s.link(16, H - 180, SB - 32, 88, "m02")
+        s.link(16, H - 180, SB - 32, 88, app_link)
         # demo shortcut: click the name to switch between head office and the branch manager's view
-        s.link(0, H - 76, SB - 56, 76, "w01b" if user == MGMT else "w01")
+        s.link(0, H - 76, SB - 56, 76, home_target or ("w01b" if user == MGMT else "w01"))
         s.link(SB - 52, H - 60, 40, 44, "w00")
         with s.g("sidebar user"):
             s.line(16, H - 76, SB - 16, H - 76, LINE)
@@ -119,7 +126,7 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
         with s.g("search"):
             s.rect(rx, 16, 266, 36, fill="#F4F5FA", rx=8, stroke=LINE)
             s.icon("search", rx + 12, 25, 18, MUTED)
-            s.text(rx + 40, 39, "Search prospects, leads, agents…", 13, 400, FAINT)
+            s.text(rx + 40, 39, search, 13, 400, FAINT, maxw=226)
         pw = seg_width(["Day", "Week", "Quarter", "Year"])
         rx -= pw + 20
         seg(s, rx, 16, ["Day", "Week", "Quarter", "Year"], period, h=36)
