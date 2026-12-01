@@ -41,17 +41,17 @@
 <circle cx="36.0" cy="222.0" r="9.0" fill="#FFFFFE" stroke="#C4C7D6" stroke-width="1.8"/>
 </g>
 <text id="2" x="54.0" y="227.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">2</text>
-<rect x="16.0" y="246.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<rect x="16.0" y="246.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
 <g id="radio-3">
-<circle cx="36.0" cy="264.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
-<circle cx="36.0" cy="264.0" r="4.5" fill="#1B2A4A"/>
+<circle cx="36.0" cy="264.0" r="9.0" fill="#FFFFFE" stroke="#044994" stroke-width="1.8"/>
+<circle cx="36.0" cy="264.0" r="4.5" fill="#044994"/>
 </g>
 <text id="3-or-more" x="54.0" y="269.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">3 or more</text>
 <text id="Anyone-sick-in-the-last-two" x="16.0" y="304.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Anyone sick in the last two weeks?</text>
-<rect x="16.0" y="316.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<rect x="16.0" y="316.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
 <g id="radio-4">
-<circle cx="36.0" cy="334.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
-<circle cx="36.0" cy="334.0" r="4.5" fill="#1B2A4A"/>
+<circle cx="36.0" cy="334.0" r="9.0" fill="#FFFFFE" stroke="#044994" stroke-width="1.8"/>
+<circle cx="36.0" cy="334.0" r="4.5" fill="#044994"/>
 </g>
 <text id="No" x="54.0" y="339.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">No</text>
 <rect x="16.0" y="358.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
@@ -65,10 +65,10 @@
 </g>
 <text id="Yes-not-treated" x="54.0" y="423.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Yes, not treated</text>
 <text id="Received-this-month-s-suppor" x="16.0" y="458.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Received this month's support pack?</text>
-<rect x="16.0" y="470.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1"/>
+<rect x="16.0" y="470.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" stroke="#044994" stroke-width="1"/>
 <g id="radio-7">
-<circle cx="36.0" cy="488.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
-<circle cx="36.0" cy="488.0" r="4.5" fill="#1B2A4A"/>
+<circle cx="36.0" cy="488.0" r="9.0" fill="#FFFFFE" stroke="#044994" stroke-width="1.8"/>
+<circle cx="36.0" cy="488.0" r="4.5" fill="#044994"/>
 </g>
 <text id="Yes" x="54.0" y="493.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Yes</text>
 <rect x="16.0" y="512.0" width="328.0" height="36.0" rx="10" fill="#FFFFFE" filter="url(#soft)"/>
@@ -78,12 +78,12 @@
 <text id="No-2" x="54.0" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">No</text>
 <rect x="16.0" y="570.0" width="328.0" height="52.0" rx="12" fill="#FFFFFE" filter="url(#soft)" stroke-dasharray="5 4"/>
 <g id="icon-camera" transform="translate(30.0 586.0) scale(0.8333)">
-<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 10a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 10a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Photo-of-the-support-pack" x="60.0" y="601.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B2A4A">Photo of the support pack</text>
+<text id="Photo-of-the-support-pack" x="60.0" y="601.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#044994">Photo of the support pack</text>
 <g id="checkbox">
-<rect x="18.0" y="634.0" width="18.0" height="18.0" rx="4" fill="#1B2A4A"/>
+<rect x="18.0" y="634.0" width="18.0" height="18.0" rx="4" fill="#044994"/>
 <g id="icon-check-2" transform="translate(20.0 636.0) scale(0.5833)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -97,7 +97,7 @@
 <text id="Draft" x="49.7" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Draft</text>
 </g>
 <g id="button-Submit-survey">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-send" transform="translate(177.7 745.0) scale(0.7500)">
 <path d="M22 2l-7 20-4-9-9-4z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 2L11 13" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

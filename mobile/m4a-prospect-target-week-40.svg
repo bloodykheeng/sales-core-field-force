@@ -68,8 +68,8 @@
 </g>
 </g>
 <g id="day-Wed-30">
-<rect x="16.0" y="390.0" width="328.0" height="70.0" rx="14" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="2"/>
-<rect x="28.0" y="402.0" width="46.0" height="46.0" rx="12" fill="#1B2A4A"/>
+<rect x="16.0" y="390.0" width="328.0" height="70.0" rx="14" fill="#FFFFFE" stroke="#044994" stroke-width="2"/>
+<rect x="28.0" y="402.0" width="46.0" height="46.0" rx="12" fill="#044994"/>
 <text id="Wed" x="39.6" y="421.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Wed</text>
 <text id="30" x="41.8" y="440.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">30</text>
 <text id="Kiwatule-market-route-2" x="86.0" y="418.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kiwatule market route</text>
@@ -77,15 +77,15 @@
 <rect x="86.0" y="432.0" width="150.0" height="6.0" rx="3.0" fill="#EFF0F6"/>
 <rect x="86.0" y="432.0" width="96.0" height="6.0" rx="3.0" fill="#3A7BD5"/>
 </g>
-<text id="In-progress-32-of-50" x="86.0" y="452.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">In progress · 32 of 50</text>
+<text id="In-progress-32-of-50" x="86.0" y="452.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#044994">In progress · 32 of 50</text>
 <g id="button-Map">
-<rect x="249.4" y="409.0" width="82.6" height="32.0" rx="12" fill="#E8EAED"/>
+<rect x="249.4" y="409.0" width="82.6" height="32.0" rx="12" fill="#E6EDF4"/>
 <g id="icon-map" transform="translate(265.4 416.0) scale(0.7500)">
-<path d="M14.1 5.55a2 2 0 0 0 1.8 0l3.65-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.55 2.27a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.65 1.83A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.55-2.27a2 2 0 0 1 1.8 0z" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M15 5.76v15" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3.24v15" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.1 5.55a2 2 0 0 0 1.8 0l3.65-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.55 2.27a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.65 1.83A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.55-2.27a2 2 0 0 1 1.8 0z" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15 5.76v15" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3.24v15" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Map" x="291.4" y="429.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#1A2846">Map</text>
+<text id="Map" x="291.4" y="429.3" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#04458D">Map</text>
 </g>
 </g>
 <g id="day-Thu-1">
@@ -117,12 +117,12 @@
 <g id="bottom-navigation">
 <rect id="nav-bg" x="12.0" y="716.0" width="336.0" height="64.0" rx="24" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="tab-Home">
-<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-home" transform="translate(43.0 729.0) scale(0.9167)">
-<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 22V12h6v10" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 22V12h6v10" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Home</text>
+<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Home</text>
 </g>
 <g id="tab-Prospects">
 <g id="icon-users" transform="translate(127.0 729.0) scale(0.9167)">

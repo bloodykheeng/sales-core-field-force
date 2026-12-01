@@ -70,8 +70,8 @@
 <g id="next-step-note">
 <rect x="16.0" y="426.0" width="328.0" height="58.0" rx="12" fill="#F5F5FB"/>
 <g id="icon-flag" transform="translate(30.0 445.0) scale(0.8333)">
-<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 22v-7" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 22v-7" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="para-Wants-a-loan-Make-h">
 <text id="line" x="62.0" y="451.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#4B4D6B">Wants a loan? Make him a lead later from My</text>
@@ -86,7 +86,7 @@
 <text id="Next" x="44.1" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">+ Next</text>
 </g>
 <g id="button-Save-prospect">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-check-2" transform="translate(178.7 745.0) scale(0.7500)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>

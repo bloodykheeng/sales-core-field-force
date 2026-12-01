@@ -126,19 +126,19 @@
 <path d="M245.6 295.0 C242.4 288.6 236.0 285.4 236.0 278.2 A9.6 9.6 0 1 1 255.2 278.2 C255.2 285.4 248.8 288.6 245.6 295.0 Z" fill="#13827F" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="245.6" cy="278.2" r="3.4" fill="#FFFFFF"/>
 </g>
-<circle cx="219.4" cy="334.6" r="16.0" fill="#3D5F99" fill-opacity="0.18"/>
-<circle id="you-are-here" cx="219.4" cy="334.6" r="8.0" fill="#3D5F99" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="219.4" cy="334.6" r="16.0" fill="#2F6DB8" fill-opacity="0.18"/>
+<circle id="you-are-here" cx="219.4" cy="334.6" r="8.0" fill="#2F6DB8" stroke="#FFFFFF" stroke-width="2.5"/>
 <g id="legend">
 <circle cx="32.0" cy="476.0" r="5.0" fill="#3A7BD5"/>
 <text id="Prospect" x="42.0" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">Prospect</text>
 <circle cx="106.0" cy="476.0" r="5.0" fill="#13827F"/>
 <text id="Lead" x="116.0" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">Lead</text>
-<circle cx="160.1" cy="476.0" r="5.0" fill="#3D5F99"/>
+<circle cx="160.1" cy="476.0" r="5.0" fill="#2F6DB8"/>
 <text id="You" x="170.1" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#B0B1C7">You</text>
 <text id="saved-GPS-points" x="202.7" y="480.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9396AA">· saved GPS points</text>
 </g>
 <text id="Latest-prospects" x="16.0" y="512.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#CBCCE7">Latest prospects</text>
-<text id="All-32" x="311.8" y="512.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#C0CDE8">All 32</text>
+<text id="All-32" x="311.8" y="512.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#99C3F0">All 32</text>
 <g id="prospect-Joseph-Kiggundu">
 <rect x="16.0" y="524.0" width="328.0" height="54.0" rx="12" fill="#1D1E27" filter="url(#soft)"/>
 <circle cx="38.0" cy="551.0" r="5.0" fill="#3A7BD5"/>
@@ -158,7 +158,7 @@
 </g>
 </g>
 <g id="floating-Add-prospect">
-<rect x="202.8" y="660.0" width="141.2" height="46.0" rx="23" fill="#3D5F99" filter="url(#soft)"/>
+<rect x="202.8" y="660.0" width="141.2" height="46.0" rx="23" fill="#2F6DB8" filter="url(#soft)"/>
 <g id="icon-plus" transform="translate(218.8 673.0) scale(0.8333)">
 <path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="3.12" stroke-linecap="round" stroke-linejoin="round"/>
@@ -175,14 +175,14 @@
 <text id="Home" x="39.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#898CA5">Home</text>
 </g>
 <g id="tab-Prospects">
-<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#2A2B2E"/>
+<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#222A31"/>
 <g id="icon-users" transform="translate(127.0 729.0) scale(0.9167)">
-<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#C0CDE8" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#C0CDE8" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#C0CDE8" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#C0CDE8" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#99C3F0" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Prospects" x="113.1" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#C0CDE8">Prospects</text>
+<text id="Prospects" x="113.1" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#99C3F0">Prospects</text>
 </g>
 <g id="tab-Leads">
 <g id="icon-flag" transform="translate(211.0 729.0) scale(0.9167)">

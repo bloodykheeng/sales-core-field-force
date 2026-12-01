@@ -28,10 +28,10 @@
 </g>
 </g>
 <g id="kyc-steps">
-<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#1B2A4A"/>
+<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#044994"/>
 <text id="1-Details" x="18.0" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4B4D6B">1 Details</text>
-<rect x="127.3" y="92.0" width="105.3" height="4.0" rx="2" fill="#1B2A4A"/>
-<text id="2-ID-photos" x="127.3" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">2 ID &amp; photos</text>
+<rect x="127.3" y="92.0" width="105.3" height="4.0" rx="2" fill="#044994"/>
+<text id="2-ID-photos" x="127.3" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#044994">2 ID &amp; photos</text>
 <rect x="236.7" y="92.0" width="105.3" height="4.0" rx="2" fill="#E4E5EF"/>
 <text id="3-Checks" x="236.7" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#AAACC0">3 Checks</text>
 </g>
@@ -108,7 +108,7 @@
 <rect x="16.0" y="514.0" width="104.0" height="96.0" rx="8" fill="#EEF0F6" stroke="#E4E5EF" stroke-width="1"/>
 <rect x="24.0" y="522.0" width="88.0" height="56.0" rx="6" fill="#BFD7EA"/>
 <rect x="32.8" y="538.8" width="70.4" height="39.2" fill="#E9D8B4"/>
-<rect x="29.3" y="534.3" width="77.4" height="7.8" fill="#2E4470"/>
+<rect x="29.3" y="534.3" width="77.4" height="7.8" fill="#2C68B0"/>
 <rect x="36.3" y="547.8" width="12.3" height="30.2" fill="#D84F6F"/>
 <rect x="53.0" y="547.8" width="12.3" height="30.2" fill="#3F8FD2"/>
 <rect x="69.8" y="547.8" width="12.3" height="30.2" fill="#F2B705"/>
@@ -160,7 +160,7 @@
 <text id="Back" x="51.2" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Back</text>
 </g>
 <g id="button-Next-checks">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-arrowright" transform="translate(183.2 745.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

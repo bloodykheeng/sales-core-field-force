@@ -24,12 +24,12 @@
 </g>
 </g>
 <rect x="16.0" y="96.0" width="328.0" height="62.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="28.0" y="109.0" width="36.0" height="36.0" rx="11" fill="#EDEEF1"/>
+<rect x="28.0" y="109.0" width="36.0" height="36.0" rx="11" fill="#EBF0F6"/>
 <g id="icon-store" transform="translate(36.0 117.0) scale(0.8333)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Kato-Supermarket" x="76.0" y="123.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kato Supermarket</text>
 <text id="Visited-today-ordered-UGX" x="76.0" y="141.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Visited today · ordered UGX 640,000</text>
@@ -39,12 +39,12 @@
 <text id="Visited" x="296.5" y="121.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#12804F">Visited</text>
 </g>
 <rect x="16.0" y="166.0" width="328.0" height="62.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="28.0" y="179.0" width="36.0" height="36.0" rx="11" fill="#EDEEF1"/>
+<rect x="28.0" y="179.0" width="36.0" height="36.0" rx="11" fill="#EBF0F6"/>
 <g id="icon-store-2" transform="translate(36.0 187.0) scale(0.8333)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Mama-Rose-Shop" x="76.0" y="193.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Mama Rose Shop</text>
 <text id="Last-order-9-days-ago-0-4" x="76.0" y="211.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Last order 9 days ago · 0.4 km</text>
@@ -54,12 +54,12 @@
 <text id="Due-today" x="278.0" y="191.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C8880A">Due today</text>
 </g>
 <rect x="16.0" y="236.0" width="328.0" height="62.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="28.0" y="249.0" width="36.0" height="36.0" rx="11" fill="#EDEEF1"/>
+<rect x="28.0" y="249.0" width="36.0" height="36.0" rx="11" fill="#EBF0F6"/>
 <g id="icon-store-3" transform="translate(36.0 257.0) scale(0.8333)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Nsimbi-Wholesale" x="76.0" y="263.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Nsimbi Wholesale</text>
 <text id="Not-visited-in-12-days-1-1" x="76.0" y="281.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Not visited in 12 days · 1.1 km</text>
@@ -69,12 +69,12 @@
 <text id="Overdue" x="287.5" y="261.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B83B3B">Overdue</text>
 </g>
 <rect x="16.0" y="306.0" width="328.0" height="62.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="28.0" y="319.0" width="36.0" height="36.0" rx="11" fill="#EDEEF1"/>
+<rect x="28.0" y="319.0" width="36.0" height="36.0" rx="11" fill="#EBF0F6"/>
 <g id="icon-store-4" transform="translate(36.0 327.0) scale(0.8333)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Kireka-Corner-Shop" x="76.0" y="333.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kireka Corner Shop</text>
 <text id="Planned-1-6-km" x="76.0" y="351.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Planned · 1.6 km</text>
@@ -84,12 +84,12 @@
 <text id="Planned" x="289.8" y="331.1" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6E7187">Planned</text>
 </g>
 <rect x="16.0" y="376.0" width="328.0" height="62.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="28.0" y="389.0" width="36.0" height="36.0" rx="11" fill="#EDEEF1"/>
+<rect x="28.0" y="389.0" width="36.0" height="36.0" rx="11" fill="#EBF0F6"/>
 <g id="icon-store-5" transform="translate(36.0 397.0) scale(0.8333)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Bukasa-Mini-Mart" x="76.0" y="403.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Bukasa Mini Mart</text>
 <text id="Planned-2-0-km" x="76.0" y="421.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">Planned · 2.0 km</text>
@@ -108,14 +108,14 @@
 <text id="Home" x="39.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Home</text>
 </g>
 <g id="tab-Outlets">
-<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-store-6" transform="translate(127.0 729.0) scale(0.9167)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Outlets-2" x="119.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Outlets</text>
+<text id="Outlets-2" x="119.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Outlets</text>
 </g>
 <g id="tab-Orders">
 <g id="icon-listcheck" transform="translate(211.0 729.0) scale(0.9167)">

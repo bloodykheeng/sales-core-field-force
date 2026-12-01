@@ -20,7 +20,7 @@
 <text id="61-KYC-completed-46-custom" x="16.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">61 KYC completed · 46 customers this quarter</text>
 </g>
 <g id="filter-chips">
-<rect x="16.0" y="94.0" width="56.3" height="32.0" rx="16" fill="#1B2A4A"/>
+<rect x="16.0" y="94.0" width="56.3" height="32.0" rx="16" fill="#044994"/>
 <text id="All-18" x="29.0" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">All 18</text>
 <rect x="80.3" y="94.0" width="68.6" height="32.0" rx="16" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="Leads-9" x="93.3" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Leads 9</text>
@@ -143,14 +143,14 @@
 <text id="Plan" x="127.7" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Plan</text>
 </g>
 <g id="tab-Clients">
-<rect id="indicator" x="198.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="198.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-users" transform="translate(211.0 729.0) scale(0.9167)">
-<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Clients" x="204.6" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Clients</text>
+<text id="Clients" x="204.6" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Clients</text>
 </g>
 <g id="tab-Me">
 <g id="icon-user" transform="translate(295.0 729.0) scale(0.9167)">

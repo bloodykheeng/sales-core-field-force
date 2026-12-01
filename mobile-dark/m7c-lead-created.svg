@@ -30,8 +30,8 @@
 <text id="A-relationship-officer-visit" x="158.3" y="464.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#CBCCE7">A relationship officer visits</text>
 </g>
 <g id="this-week">
-<rect x="16.0" y="502.0" width="328.0" height="104.0" rx="14" fill="#284133"/>
-<text id="THIS-WEEK" x="32.0" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#157A43" letter-spacing="0.8">THIS WEEK</text>
+<rect x="16.0" y="502.0" width="328.0" height="104.0" rx="14" fill="#46331E"/>
+<text id="THIS-WEEK" x="32.0" y="528.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#EFC192" letter-spacing="0.8">THIS WEEK</text>
 <text id="131" x="32.0" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#CBCCE7">131</text>
 <text id="Prospects" x="32.0" y="588.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#B0B1C7">Prospects</text>
 <text id="15" x="130.7" y="566.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#CBCCE7">15</text>
@@ -41,13 +41,13 @@
 <text id="KYC-completed" x="229.3" y="588.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#B0B1C7">KYC completed</text>
 </g>
 <g id="button-Back-to-my-prospects">
-<rect x="16.0" y="660.0" width="328.0" height="48.0" rx="12" fill="#3D5F99"/>
+<rect x="16.0" y="660.0" width="328.0" height="48.0" rx="12" fill="#2F6DB8"/>
 <g id="icon-arrowleft" transform="translate(99.2 675.0) scale(0.7500)">
 <path d="M19 12H5" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 19l-7-7 7-7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Back-to-my-prospects" x="125.2" y="689.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Back to my prospects</text>
 </g>
-<text id="Home" x="162.1" y="736.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#C0CDE8">Home</text>
+<text id="Home" x="162.1" y="736.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#99C3F0">Home</text>
 <rect id="gesture-bar" x="126.0" y="792.0" width="108.0" height="4.0" rx="2" fill="#1B1C3A" fill-opacity="0.45"/>
 </svg>

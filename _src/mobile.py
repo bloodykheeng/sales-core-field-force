@@ -961,11 +961,11 @@ NAV_ITEMS = {
 }
 
 def hero_card(s, y, label, big, of, sub, frac, foot_l, foot_r, bars, bars_label, bars_note):
-    HI, HM = "#0B2A1A", "#14532D"   # dark greens on the green hero card
+    HI, HM = "#FFFFFF", "#D3E2F4"   # white and pale blue on the blue hero card; orange marks the latest
     with s.g("hero"):
         s.rect(PAD, y, MW - 2 * PAD, 164, fill="url(#heroGrad)", rx=24, name="hero bg")
         s.poly([(MW - PAD - 128, y + 164), (MW - PAD, y + 36), (MW - PAD, y + 140), (MW - PAD - 24, y + 164)],
-               fill="#FFFFFF", op=0.22, name="facet")
+               fill="#FFFFFF", op=0.07, name="facet")
         s.text(PAD + 20, y + 30, label, 10.5, 700, HM, spacing=1, maxw=190)
         s.text(PAD + 20, y + 80, big, 46, 700, HI)
         s.text(PAD + 22 + tw(big, 46, 700), y + 80, of, 18, 600, HM)
@@ -979,16 +979,18 @@ def hero_card(s, y, label, big, of, sub, frac, foot_l, foot_r, bars, bars_label,
             for i, (v, lab) in enumerate(bars):
                 h_ = 44 * v / mx
                 b = min(bw - 6, 16)
-                s.rect(x0 + i * bw + (bw - b) / 2, base - h_, b, h_, fill=HI, rx=2.5, op=1 if i == n - 1 else 0.22)
-            s.text(x0, y + 104, bars_note, 10.5, 700, "#0B2A1A")
-        s.rect(PAD + 20, y + 122, MW - 2 * PAD - 40, 6, fill="#FFFFFF", rx=3, op=0.55)
-        s.rect(PAD + 20, y + 122, (MW - 2 * PAD - 40) * frac, 6, fill=HI, rx=3)
+                last = i == n - 1
+                s.rect(x0 + i * bw + (bw - b) / 2, base - h_, b, h_, fill=YELLOW if last else HI, rx=2.5,
+                       op=1 if last else 0.3)
+            s.text(x0, y + 104, bars_note, 10.5, 700, HI)
+        s.rect(PAD + 20, y + 122, MW - 2 * PAD - 40, 6, fill="#FFFFFF", rx=3, op=0.25)
+        s.rect(PAD + 20, y + 122, (MW - 2 * PAD - 40) * frac, 6, fill=YELLOW, rx=3)
         s.text(PAD + 20, y + 150, foot_l, 12, 700, HI)
         s.text(MW - PAD - 20, y + 150, foot_r, 12, 700, HI, anchor="end")
 
 def home_top(s, ini, name, col=YELLOW):
     s.raw('<defs><linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">'
-          '<stop offset="0" stop-color="#5FDE97"/><stop offset="1" stop-color="#2DBE6C"/></linearGradient></defs>')
+          '<stop offset="0" stop-color="#2C68B0"/><stop offset="1" stop-color="#044994"/></linearGradient></defs>')
     with s.g("top"):
         s.circle(PAD + 22, 70, 22, fill=col)
         s.text(PAD + 22, 76, ini, 15, 700, BRAND_D, anchor="middle")

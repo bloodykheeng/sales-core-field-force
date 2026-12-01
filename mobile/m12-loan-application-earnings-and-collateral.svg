@@ -29,10 +29,10 @@
 </g>
 </g>
 <g id="kyc-steps">
-<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#1B2A4A"/>
+<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#044994"/>
 <text id="1-Loan" x="18.0" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4B4D6B">1 Loan</text>
-<rect x="127.3" y="92.0" width="105.3" height="4.0" rx="2" fill="#1B2A4A"/>
-<text id="2-Earnings" x="127.3" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">2 Earnings</text>
+<rect x="127.3" y="92.0" width="105.3" height="4.0" rx="2" fill="#044994"/>
+<text id="2-Earnings" x="127.3" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#044994">2 Earnings</text>
 <rect x="236.7" y="92.0" width="105.3" height="4.0" rx="2" fill="#E4E5EF"/>
 <text id="3-Submit" x="236.7" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#AAACC0">3 Submit</text>
 </g>
@@ -61,11 +61,11 @@
 </g>
 <text id="Other-loans-now" x="16.0" y="300.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Other loans now</text>
 <g id="pill-None">
-<rect x="16.0" y="310.0" width="69.0" height="32.0" rx="16.0" fill="#E8EAED" stroke="#1B2A4A" stroke-width="1"/>
+<rect x="16.0" y="310.0" width="69.0" height="32.0" rx="16.0" fill="#E6EDF4" stroke="#044994" stroke-width="1"/>
 <g id="icon-check" transform="translate(27.0 319.0) scale(0.5833)">
-<path d="M20 6L9 17l-5-5" fill="none" stroke="#1B2A4A" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#044994" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="None" x="45.0" y="330.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1B2A4A">None</text>
+<text id="None" x="45.0" y="330.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#044994">None</text>
 </g>
 <g id="pill-Bank">
 <rect x="93.0" y="310.0" width="53.9" height="32.0" rx="16.0" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
@@ -82,10 +82,10 @@
 <text id="Collateral" x="16.0" y="364.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Collateral</text>
 <g id="collateral-Motorcycle-UBF-412K">
 <rect x="16.0" y="376.0" width="328.0" height="58.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="26.0" y="385.0" width="40.0" height="40.0" rx="8" fill="#E8EAED"/>
+<rect x="26.0" y="385.0" width="40.0" height="40.0" rx="8" fill="#E6EDF4"/>
 <g id="icon-briefcase" transform="translate(36.0 395.0) scale(0.8333)">
-<path d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Motorcycle-UBF-412K" x="78.0" y="401.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1B1C3A">Motorcycle · UBF 412K</text>
 <text id="Photo-logbook" x="78.0" y="419.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#0E6B41">Photo ✓ · logbook ✓</text>
@@ -93,20 +93,20 @@
 </g>
 <g id="collateral-Sewing-machines-3">
 <rect x="16.0" y="450.0" width="328.0" height="58.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="26.0" y="459.0" width="40.0" height="40.0" rx="8" fill="#E8EAED"/>
+<rect x="26.0" y="459.0" width="40.0" height="40.0" rx="8" fill="#E6EDF4"/>
 <g id="icon-briefcase-2" transform="translate(36.0 469.0) scale(0.8333)">
-<path d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Sewing-machines-3" x="78.0" y="475.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1B1C3A">Sewing machines (3)</text>
 <text id="Photos-receipts" x="78.0" y="493.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#0E6B41">Photos ✓ · receipts ✓</text>
 <text id="UGX-1-8M" x="266.0" y="484.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">UGX 1.8M</text>
 </g>
-<text id="Add-collateral" x="16.0" y="532.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1B2A4A">+ Add collateral</text>
+<text id="Add-collateral" x="16.0" y="532.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#044994">+ Add collateral</text>
 <g id="consent">
 <rect x="16.0" y="552.0" width="328.0" height="58.0" rx="12" fill="#F5F5FB"/>
 <g id="checkbox">
-<rect x="30.0" y="564.0" width="18.0" height="18.0" rx="4" fill="#1B2A4A"/>
+<rect x="30.0" y="564.0" width="18.0" height="18.0" rx="4" fill="#044994"/>
 <g id="icon-check-2" transform="translate(32.0 566.0) scale(0.5833)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -122,7 +122,7 @@
 <text id="Back" x="51.2" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Back</text>
 </g>
 <g id="button-Next-submit">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-arrowright" transform="translate(182.4 745.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

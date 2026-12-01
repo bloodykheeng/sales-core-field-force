@@ -24,7 +24,7 @@
 <text id="Set-by-your-branch-manager" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Set by your branch manager, Moses Okello</text>
 </g>
 <g id="filter-chips">
-<rect x="16.0" y="94.0" width="51.3" height="32.0" rx="16" fill="#1B2A4A"/>
+<rect x="16.0" y="94.0" width="51.3" height="32.0" rx="16" fill="#044994"/>
 <text id="All-3" x="29.0" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">All 3</text>
 <rect x="75.3" y="94.0" width="69.4" height="32.0" rx="16" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="Active-1" x="88.3" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Active 1</text>
@@ -34,7 +34,7 @@
 <text id="Done-1" x="235.2" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Done 1</text>
 </g>
 <g id="plan-Kiwatule-leads">
-<rect x="16.0" y="140.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="2"/>
+<rect x="16.0" y="140.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" stroke="#044994" stroke-width="2"/>
 <text id="Kiwatule-leads" x="30.0" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Kiwatule leads</text>
 <g id="chip-Active">
 <rect x="265.2" y="152.0" width="64.8" height="22.0" rx="11.0" fill="#E3F2EB"/>
@@ -100,11 +100,11 @@
 </g>
 <g id="also-assigned">
 <text id="ALSO-ASSIGNED-TO-YOU" x="16.0" y="536.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7D8099" letter-spacing="0.8">ALSO ASSIGNED TO YOU</text>
-<rect x="16.0" y="546.0" width="328.0" height="52.0" rx="12" fill="#F1F2F4"/>
+<rect x="16.0" y="546.0" width="328.0" height="52.0" rx="12" fill="#F0F4F9"/>
 <g id="icon-route" transform="translate(30.0 562.0) scale(0.8333)">
-<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Prospect-target-Fri-2-Oct" x="60.0" y="568.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B1C3A">Prospect target · Fri 2 Oct</text>
 <text id="Kigoowa-estates-route-30-p" x="60.0" y="585.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">Kigoowa estates route · 30 prospects</text>
@@ -119,13 +119,13 @@
 <text id="Home" x="39.3" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Home</text>
 </g>
 <g id="tab-Plan">
-<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="114.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-route-2" transform="translate(127.0 729.0) scale(0.9167)">
-<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Plan" x="126.8" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Plan</text>
+<text id="Plan" x="126.8" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Plan</text>
 </g>
 <g id="tab-Clients">
 <g id="icon-users" transform="translate(211.0 729.0) scale(0.9167)">

@@ -14,14 +14,14 @@
 <text id="network" x="270.5" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B1C3A">4G</text>
 </g>
 <g id="header">
-<circle cx="48.0" cy="88.0" r="30.0" fill="#2DBE6C"/>
-<text id="SN" x="34.5" y="97.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#111B33">SN</text>
+<circle cx="48.0" cy="88.0" r="30.0" fill="#F18514"/>
+<text id="SN" x="34.5" y="97.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#022B5A">SN</text>
 <text id="Sarah-Namuli" x="92.0" y="80.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">Sarah Namuli</text>
 <text id="Staff-ID-LU-0877" x="92.0" y="100.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Staff ID LU-0877</text>
 <g id="chip-Sales-Agent">
-<rect x="92.0" y="110.0" width="92.5" height="22.0" rx="11.0" fill="#E4E5E9"/>
-<circle cx="106.0" cy="121.0" r="4.0" fill="#1B2A4A"/>
-<text id="Sales-Agent" x="116.0" y="125.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#182541">Sales Agent</text>
+<rect x="92.0" y="110.0" width="92.5" height="22.0" rx="11.0" fill="#E1E9F2"/>
+<circle cx="106.0" cy="121.0" r="4.0" fill="#044994"/>
+<text id="Sales-Agent" x="116.0" y="125.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#044082">Sales Agent</text>
 </g>
 </g>
 <g id="theme-switch">
@@ -74,31 +74,31 @@
 <rect x="16.0" y="442.0" width="328.0" height="172.0" rx="16" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="WHERE-YOU-WORK" x="32.0" y="466.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7D8099" letter-spacing="0.8">WHERE YOU WORK</text>
 <line x1="48.0" y1="510.0" x2="48.0" y2="524.0" stroke="#E4E5EF" stroke-width="2"/>
-<rect x="32.0" y="478.0" width="32.0" height="32.0" rx="10" fill="#EDEEF1"/>
+<rect x="32.0" y="478.0" width="32.0" height="32.0" rx="10" fill="#EBF0F6"/>
 <g id="icon-store" transform="translate(39.0 485.0) scale(0.7500)">
-<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4 9v11h16V9" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 20v-5h4v5" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l1.5-5h15L21 9" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 9v11h16V9" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 20v-5h4v5" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="BRANCH" x="74.0" y="491.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#AAACC0" letter-spacing="0.6">BRANCH</text>
 <text id="Kampala-East" x="74.0" y="508.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Kampala East</text>
 <text id="Manager-Moses-Okello" x="208.3" y="508.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">Manager: Moses Okello</text>
 <line x1="48.0" y1="556.0" x2="48.0" y2="570.0" stroke="#E4E5EF" stroke-width="2"/>
-<rect x="32.0" y="524.0" width="32.0" height="32.0" rx="10" fill="#EDEEF1"/>
+<rect x="32.0" y="524.0" width="32.0" height="32.0" rx="10" fill="#EBF0F6"/>
 <g id="icon-layers" transform="translate(39.0 531.0) scale(0.7500)">
-<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 17.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 17.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="TERRITORY" x="74.0" y="537.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#AAACC0" letter-spacing="0.6">TERRITORY</text>
 <text id="Ntinda-Kiwatule" x="74.0" y="554.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">Ntinda · Kiwatule</text>
 <text id="212-customers" x="254.1" y="554.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">212 customers</text>
-<rect x="32.0" y="570.0" width="32.0" height="32.0" rx="10" fill="#EDEEF1"/>
+<rect x="32.0" y="570.0" width="32.0" height="32.0" rx="10" fill="#EBF0F6"/>
 <g id="icon-route" transform="translate(39.0 577.0) scale(0.7500)">
-<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 16a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 2a3 3 0 1 0 0 6 3 3 0 1 0 0-6z" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="ROUTES" x="74.0" y="583.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#AAACC0" letter-spacing="0.6">ROUTES</text>
 <text id="6-routes" x="74.0" y="600.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1B1C3A">6 routes</text>
@@ -140,12 +140,12 @@
 <text id="Leads-2" x="208.2" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#8A8DA6">Leads</text>
 </g>
 <g id="tab-Me">
-<rect id="indicator" x="282.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="282.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-user" transform="translate(295.0 729.0) scale(0.9167)">
-<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 3a5 5 0 1 0 0 10 5 5 0 1 0 0-10z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 21a8 8 0 0 0-16 0" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Me" x="297.8" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Me</text>
+<text id="Me" x="297.8" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Me</text>
 </g>
 </g>
 <rect id="gesture-bar" x="126.0" y="792.0" width="108.0" height="4.0" rx="2" fill="#1B1C3A" fill-opacity="0.3"/>

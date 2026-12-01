@@ -39,9 +39,9 @@ delivered in about a month. This note records the reasoning and what we settled.
 | Client tailoring | about 5% | Their words for things, their fields and stages, approval rules, branding, reports | Collected at requirements, built as real tables and columns (no "custom field" JSON) |
 
 - **Pitch** with a prototype that has an **industry switch** (the same app and dashboard read "Leads, KYC, Loan" for a
-  lender, "Outlets, Orders, Delivered" for a distributor, "Households, Survey, Enrolled" for an NGO) and the two-week
-  proof of concept the Nexa AI deck already offers.
-- **Deliver** a client in an existing pack in about a month (the deck says 4 to 6 weeks after the POC); a new pack takes
+  lender, "Outlets, Orders, Delivered" for a distributor, "Households, Survey, Enrolled" for an NGO) and a live demo on
+  the client's own phones before they sign (1 Dec 2026: this replaced the two-week proof of concept).
+- **Deliver** a client in an existing pack in about a month (week one learning their process, then fitting, testing and training); a new pack takes
   longer the first time, then it is ready for the next client.
 - **Build** by copying the Letshego base into a SalesCore base the way Letshego came from GiftNest: brand, terms and
   modules switchable. One deployment per client at first.

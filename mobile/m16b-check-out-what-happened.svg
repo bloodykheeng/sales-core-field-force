@@ -77,15 +77,15 @@
 <rect x="16.0" y="504.0" width="328.0" height="52.0" rx="12" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="Wants-the-money-before-the-J" x="28.0" y="535.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#1B1C3A">Wants the money before the January term.</text>
 <g id="icon-mic" transform="translate(312.0 520.0) scale(0.7500)">
-<path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M19 10v2a7 7 0 0 1-14 0v-2" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 19v3" fill="none" stroke="#1B2A4A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3z" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 10v2a7 7 0 0 1-14 0v-2" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 19v3" fill="none" stroke="#044994" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="footer">
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
 <g id="button-Check-out">
-<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-logout" transform="translate(135.2 745.0) scale(0.7500)">
 <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M16 17l5-5-5-5" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

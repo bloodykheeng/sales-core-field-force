@@ -113,7 +113,7 @@
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
 <g id="button-New-order">
-<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-plus" transform="translate(133.5 745.0) scale(0.7500)">
 <path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

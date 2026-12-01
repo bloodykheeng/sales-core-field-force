@@ -61,19 +61,21 @@ LINE2 = "#EFF0F6"
 BG = "#F5F6FA"
 CARD = "#FFFFFE"   # not #FFFFFF, so dark mode can tell cards from white text
 
-BRAND = "#1B2A4A"      # Nexa navy
-BRAND_D = "#111B33"
-BRAND_M = "#2E4470"
-YELLOW = "#2DBE6C"     # Nexa green (the accent; the old name kept so every screen follows)
-YELLOW_D = "#157A43"   # readable text on green tints
+# SalesCore's own brand (salescoresuite.com and its logo, sent by Eisah 1 Dec 2026).
+BRAND = "#044994"      # SalesCore blue
+BRAND_D = "#022B5A"    # text and icons on orange
+BRAND_M = "#2C68B0"
+YELLOW = "#F18514"     # SalesCore orange (the accent; the old name kept so every screen follows)
+ORANGE = YELLOW
+YELLOW_D = "#A65400"   # readable text on orange tints
 GREEN = "#15925A"      # success / conversion
 GREEN_D = "#0E6B41"
 AMBER = "#E39A0B"
 AMBER_D = "#9A6300"
 RED = "#D14343"
 BLUE = "#2E5FA8"       # a deeper blue, apart from the Nexa blue
-VIOLET = "#3A7BD5"     # Nexa blue (the prototype's violet role)
-TEAL = "#13827F"       # Nexa teal
+VIOLET = "#3A7BD5"     # a lighter blue (the prototype's violet role: Prospect)
+TEAL = "#13827F"       # Lead
 
 # Client journey funnel, as Letshego described it after the first demo (2 Oct 2026). Order matters.
 # Prospect: name, phone and location captured by a sales agent in the field.
@@ -626,27 +628,31 @@ def table(s: SVG, x, y, cols, rows, row_h=52, head_h=40, zebra=False, name="tabl
 
 
 def triangle(s: SVG, x, y, size=36, name="salescore mark"):
-    """The SalesCore mark: a white ring and core on a green disc, with a teal point (a field visit at its core).
-    Kept under the old name so every screen that drew Letshego's triangle draws this instead."""
+    """The SalesCore mark as vectors (their logo is a blue S with a rising chart line and an orange arrow):
+    a blue tile, a white chart line with three points, an orange arrow climbing past it. Vectors, never the PNG,
+    so it stays sharp at any size. Kept under the old name so every screen that drew a mark draws this."""
     k = size / 36
-    cx, cy, r = x + 18 * k, y + 18 * k, 17 * k
+    P = lambda px, py: (x + px * k, y + py * k)
     with s.g(name):
-        s.circle(cx, cy, r, fill="#2DBE6C")
-        s.circle(cx, cy, r * 0.62, fill="none", stroke="#FFFFFF", sw=3.2 * k)
-        s.circle(cx, cy, r * 0.26, fill="#FFFFFF")
-        s.circle(cx + r * 0.62, cy - r * 0.62, r * 0.2, fill="#13827F", stroke="#FFFFFF", sw=1.4 * k)
+        s.rect(x, y, size, size, fill=BRAND, rx=9 * k)
+        pts = [P(7, 28), P(13.5, 21.5), P(20.5, 24.5), P(28, 16)]
+        s.poly(pts, stroke="#FFFFFF", sw=2.2 * k, closed=False)
+        for cx, cy in pts[:3]:
+            s.circle(cx, cy, 2.5 * k, fill="#FFFFFF")
+        (ax, ay), (qx, qy), (bx, by) = P(5, 18), P(16, 15.5), P(25.5, 8.5)
+        s.path(f"M{ax:.2f} {ay:.2f} Q{qx:.2f} {qy:.2f} {bx:.2f} {by:.2f}", stroke=YELLOW, sw=3.2 * k)
+        s.poly([P(31, 4.5), P(22.5, 6), P(29.5, 12.5)], fill=YELLOW)
 
 
 def logo_mark(s: SVG, x, y, size=36, bg=BRAND):
-    """App icon: the mark on a navy tile."""
-    k = size / 36
+    """App icon: the mark (its own blue tile)."""
     with s.g("logo mark"):
-        s.rect(x, y, size, size, fill=bg, rx=9 * k)
-        triangle(s, x + 6 * k, y + 6 * k, 24 * k)
+        triangle(s, x, y, size)
 
 
-def wordmark(s: SVG, x, y, size=24, color=INK, anchor="start", mark=True):
-    """Mark + 'SalesCore' ('Sales' in the given colour, 'Core' in green). y is the baseline. Returns the width."""
+def wordmark(s: SVG, x, y, size=24, color=BRAND, anchor="start", mark=True):
+    """Mark + 'SalesCore' ('Sales' in blue or the given colour, 'Core' in orange, as their logo). y is the
+    baseline. Returns the width."""
     gap = size * 0.32
     mw = size * 1.1 if mark else 0
     w1 = tw("Sales", size, 800)
@@ -660,7 +666,7 @@ def wordmark(s: SVG, x, y, size=24, color=INK, anchor="start", mark=True):
             triangle(s, x, y - size * 0.95, mw)
         tx = x + mw + (gap if mark else 0)
         s.text(tx, y, "Sales", size, 800, color, name="Sales")
-        s.text(tx + w1, y, "Core", size, 800, "#2DBE6C", name="Core")
+        s.text(tx + w1, y, "Core", size, 800, YELLOW, name="Core")
     return w
 
 

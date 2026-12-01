@@ -24,7 +24,7 @@
 <text id="Set-by-your-branch-manager" x="56.0" y="67.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Set by your branch manager, Moses Okello</text>
 </g>
 <g id="filter-chips">
-<rect x="16.0" y="94.0" width="51.3" height="32.0" rx="16" fill="#1B2A4A"/>
+<rect x="16.0" y="94.0" width="51.3" height="32.0" rx="16" fill="#044994"/>
 <text id="All-3" x="29.0" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">All 3</text>
 <rect x="75.3" y="94.0" width="69.4" height="32.0" rx="16" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="Active-1" x="88.3" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Active 1</text>
@@ -34,7 +34,7 @@
 <text id="Done-1" x="235.2" y="114.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4B4D6B">Done 1</text>
 </g>
 <g id="plan-Week-40">
-<rect x="16.0" y="140.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="2"/>
+<rect x="16.0" y="140.0" width="328.0" height="118.0" rx="14" fill="#FFFFFE" stroke="#044994" stroke-width="2"/>
 <text id="Week-40" x="30.0" y="166.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Week 40</text>
 <g id="chip-Active">
 <rect x="265.2" y="152.0" width="64.8" height="22.0" rx="11.0" fill="#E3F2EB"/>
@@ -101,12 +101,12 @@
 <g id="bottom-navigation">
 <rect id="nav-bg" x="12.0" y="716.0" width="336.0" height="64.0" rx="24" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="tab-Home">
-<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-home" transform="translate(43.0 729.0) scale(0.9167)">
-<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 22V12h6v10" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 22V12h6v10" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Home</text>
+<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Home</text>
 </g>
 <g id="tab-Prospects">
 <g id="icon-users" transform="translate(127.0 729.0) scale(0.9167)">

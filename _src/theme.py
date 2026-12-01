@@ -11,15 +11,15 @@ import re
 
 KEEP = {
     "#FFFFFF",                                       # white text on coloured buttons
-    "#111B33",                                       # BRAND_D: text and icons on green
-    "#2DBE6C", "#13827F", "#157A43",                 # SalesCore greens and teal (Nexa AI)
-    "#0B2A1A", "#14532D",                            # ink colours used on the green hero card
+    "#022B5A",                                       # BRAND_D: text and icons on orange
+    "#F18514", "#13827F",                            # SalesCore orange; the Lead teal
+    "#D3E2F4",                                       # light text on the blue hero card
 }
 SURFACE = {
     "#FFFFFE": "#1D1E27",   # CARD: cards sit a step above the page
     "#F5F6FA": "#121319",   # BG (app)
     "#F6F7F9": "#121319",   # web page
-    "#1B2A4A": "#3D5F99",   # BRAND (navy) as a fill: lift it so buttons read on dark
+    "#044994": "#2F6DB8",   # BRAND (SalesCore blue) as a fill: lift it so buttons read on dark
 }
 
 _TAG = re.compile(r"<(text|rect|circle|path|line|stop)\b[^>]*>")

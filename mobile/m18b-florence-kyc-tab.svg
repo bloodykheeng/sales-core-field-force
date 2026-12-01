@@ -39,8 +39,8 @@
 <text id="KYC-completed" x="106.0" y="151.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#12804F">KYC completed</text>
 </g>
 <g id="chip-UGX-6M">
-<rect x="197.9" y="136.0" width="61.6" height="22.0" rx="11.0" fill="#E4E5E9"/>
-<text id="UGX-6M" x="207.9" y="151.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#182541">UGX 6M</text>
+<rect x="197.9" y="136.0" width="61.6" height="22.0" rx="11.0" fill="#E1E9F2"/>
+<text id="UGX-6M" x="207.9" y="151.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#044082">UGX 6M</text>
 </g>
 </g>
 <g id="visit-bar">
@@ -56,7 +56,7 @@
 <g id="tabs">
 <text id="Overview" x="30.5" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B4D6B">Overview</text>
 <rect x="100.0" y="244.0" width="78.0" height="34.0" rx="12" fill="#FFFFFE" filter="url(#soft)"/>
-<text id="KYC" x="126.9" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2A4A">KYC</text>
+<text id="KYC" x="126.9" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#044994">KYC</text>
 <text id="Loan" x="207.1" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B4D6B">Loan</text>
 <text id="History" x="282.6" y="266.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B4D6B">History</text>
 </g>
@@ -104,7 +104,7 @@
 <rect x="0.0" y="716.0" width="360.0" height="84.0" fill="#FFFFFE"/>
 <line x1="0.0" y1="716.0" x2="360.0" y2="716.0" stroke="#E4E5EF" stroke-width="1"/>
 <g id="button-Update-KYC">
-<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="16.0" y="730.0" width="328.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-idcard" transform="translate(129.4 745.0) scale(0.7500)">
 <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M8 9a2 2 0 1 0 0 4 2 2 0 1 0 0-4z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

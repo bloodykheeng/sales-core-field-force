@@ -12,8 +12,8 @@ managers, built on the architecture of the Letshego Field Sales system (internal
   **Sector** selector (Lending, Distribution, NGO) keeps the arrows, the list and the Web / App buttons in one sector.
 - **Data is sample data.** Names, figures and places are illustrative. The worked example is a lender (the Letshego
   flow: prospect, lead, KYC, loan application, approval, disbursement); other sectors follow (see `docs/`).
-- **Brand:** SalesCore in Nexa AI's colours (from the Nexa AI deck's theme): navy `#1B2A4A`, green `#2DBE6C`, teal
-  `#13827F`. The mark is a white ring and core on a green disc with a teal point (`_src/kit.py`, `favicon.svg`).
+- **Brand:** SalesCore's own colours (salescoresuite.com): blue `#044994` and orange `#F18514`. The mark redraws
+  their logo as vectors: a blue tile, a white rising chart line and an orange arrow (`_src/kit.py`, `favicon.svg`).
 
 Why this exists, what was decided and what comes next: **[docs/](docs/)** (start with
 [docs/decisions.md](docs/decisions.md)).
@@ -43,7 +43,7 @@ rewrite `prototype.html`: run the full build before committing.
 | `_src/data.py` | Shared sample data so every screen agrees |
 | `_src/web.py`, `_src/web2.py` | The web console: shell and screens 00 to 13 |
 | `_src/mobile.py` | The phone: shell and screens M1 to M24 |
-| `_src/theme.py` | Dark mode by remapping colours (brand greens and teal kept) |
+| `_src/theme.py` | Dark mode by remapping colours (brand orange kept) |
 | `_src/sectors.py` | The industry switch: Distribution (`d..`) and NGO (`n..`) screens drawn from one description per sector (`SECTORS`); a new sector is mostly words and numbers |
 | `_src/check_text.py` | Measures every text on every screen: past the edge, out of its box, or into another text. `build.py` runs it |
 | `_src/build.py` | Builds every screen and `prototype.html` (its `PROTO` template holds the viewer) |

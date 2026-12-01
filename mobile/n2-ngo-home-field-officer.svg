@@ -13,10 +13,10 @@
 <rect id="signal-bar-4" x="307.0" y="7.4" width="3.0" height="9.6" rx="0.8" fill="#1B1C3A" fill-opacity="0.3"/>
 <text id="network" x="270.5" y="18.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B1C3A">4G</text>
 </g>
-<defs><linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5FDE97"/><stop offset="1" stop-color="#2DBE6C"/></linearGradient></defs>
+<defs><linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C68B0"/><stop offset="1" stop-color="#044994"/></linearGradient></defs>
 <g id="top">
-<circle cx="38.0" cy="70.0" r="22.0" fill="#2DBE6C"/>
-<text id="GN" x="26.7" y="76.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#111B33">GN</text>
+<circle cx="38.0" cy="70.0" r="22.0" fill="#F18514"/>
+<text id="GN" x="26.7" y="76.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#022B5A">GN</text>
 <text id="Good-morning" x="70.0" y="63.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#7D8099">Good morning</text>
 <text id="Grace-Nakato" x="70.0" y="84.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">Grace Nakato</text>
 <circle cx="324.0" cy="70.0" r="20.0" fill="#FFFFFE" filter="url(#soft)"/>
@@ -41,22 +41,22 @@
 </g>
 <g id="hero">
 <rect id="hero-bg" x="16.0" y="108.0" width="328.0" height="164.0" rx="24" fill="url(#heroGrad)"/>
-<path id="facet" d="M216.0 272.0 L344.0 144.0 L344.0 248.0 L320.0 272.0 Z" fill="#FFFFFF" fill-opacity="0.22"/>
-<text id="TODAY-S-VISITS" x="36.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D" letter-spacing="1">TODAY'S VISITS</text>
-<text id="6" x="36.0" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#0B2A1A">6</text>
-<text id="10" x="64.5" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#14532D">/10</text>
-<text id="households-4-to-go" x="36.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#14532D">households · 4 to go</text>
+<path id="facet" d="M216.0 272.0 L344.0 144.0 L344.0 248.0 L320.0 272.0 Z" fill="#FFFFFF" fill-opacity="0.07"/>
+<text id="TODAY-S-VISITS" x="36.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D3E2F4" letter-spacing="1">TODAY'S VISITS</text>
+<text id="6" x="36.0" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">6</text>
+<text id="10" x="64.5" y="188.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600" fill="#D3E2F4">/10</text>
+<text id="households-4-to-go" x="36.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#D3E2F4">households · 4 to go</text>
 <g id="mini-chart">
-<text id="Visits-day" x="208.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#14532D">Visits / day</text>
-<rect x="219.3" y="158.0" width="16.0" height="36.0" rx="2.5" fill="#0B2A1A" fill-opacity="0.22"/>
-<rect x="258.0" y="150.0" width="16.0" height="44.0" rx="2.5" fill="#0B2A1A" fill-opacity="0.22"/>
-<rect x="296.7" y="170.0" width="16.0" height="24.0" rx="2.5" fill="#0B2A1A" fill-opacity="1"/>
-<text id="target-10-a-day" x="208.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0B2A1A">target 10 a day</text>
+<text id="Visits-day" x="208.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D3E2F4">Visits / day</text>
+<rect x="219.3" y="158.0" width="16.0" height="36.0" rx="2.5" fill="#FFFFFF" fill-opacity="0.3"/>
+<rect x="258.0" y="150.0" width="16.0" height="44.0" rx="2.5" fill="#FFFFFF" fill-opacity="0.3"/>
+<rect x="296.7" y="170.0" width="16.0" height="24.0" rx="2.5" fill="#F18514" fill-opacity="1"/>
+<text id="target-10-a-day" x="208.0" y="212.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">target 10 a day</text>
 </g>
-<rect x="36.0" y="230.0" width="288.0" height="6.0" rx="3" fill="#FFFFFF" fill-opacity="0.55"/>
-<rect x="36.0" y="230.0" width="172.8" height="6.0" rx="3" fill="#0B2A1A"/>
-<text id="Mityana-parish-2" x="36.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B2A1A">Mityana parish 2</text>
-<text id="5-surveys" x="271.4" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B2A1A">5 surveys</text>
+<rect x="36.0" y="230.0" width="288.0" height="6.0" rx="3" fill="#FFFFFF" fill-opacity="0.25"/>
+<rect x="36.0" y="230.0" width="172.8" height="6.0" rx="3" fill="#F18514"/>
+<text id="Mityana-parish-2" x="36.0" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Mityana parish 2</text>
+<text id="5-surveys" x="271.4" y="258.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">5 surveys</text>
 </g>
 <text id="This-week" x="16.0" y="300.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">This week</text>
 <g id="stats">
@@ -79,15 +79,15 @@
 <g id="next">
 <text id="Next-household" x="16.0" y="418.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B1C3A">Next household</text>
 <rect x="16.0" y="430.0" width="328.0" height="112.0" rx="20" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="30.0" y="444.0" width="36.0" height="36.0" rx="11" fill="#E8EAED"/>
+<rect x="30.0" y="444.0" width="36.0" height="36.0" rx="11" fill="#E6EDF4"/>
 <g id="icon-home" transform="translate(38.0 452.0) scale(0.8333)">
-<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 22V12h6v10" fill="none" stroke="#1B2A4A" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 22V12h6v10" fill="none" stroke="#044994" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="Namusoke-household" x="78.0" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">Namusoke household</text>
 <text id="Mityana-parish-2-0-7-km" x="78.0" y="478.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#0E6B41">Mityana parish 2 · 0.7 km · follow-up due</text>
 <g id="button-New-survey">
-<rect x="30.0" y="494.0" width="145.0" height="36.0" rx="12" fill="#1B2A4A"/>
+<rect x="30.0" y="494.0" width="145.0" height="36.0" rx="12" fill="#044994"/>
 <g id="icon-plus" transform="translate(55.1 503.0) scale(0.7500)">
 <path d="M12 5v14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
@@ -95,14 +95,14 @@
 <text id="New-survey" x="81.1" y="516.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">New survey</text>
 </g>
 <g id="button-Register">
-<rect x="185.0" y="494.0" width="145.0" height="36.0" rx="12" fill="#E8EAED"/>
+<rect x="185.0" y="494.0" width="145.0" height="36.0" rx="12" fill="#E6EDF4"/>
 <g id="icon-userplus" transform="translate(220.6 503.0) scale(0.7500)">
-<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M19 8v6" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M22 11h-6" fill="none" stroke="#1A2846" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8z" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 8v6" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 11h-6" fill="none" stroke="#04458D" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Register" x="246.6" y="516.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1A2846">Register</text>
+<text id="Register" x="246.6" y="516.7" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#04458D">Register</text>
 </g>
 </g>
 <g id="today">
@@ -135,12 +135,12 @@
 <g id="bottom-navigation">
 <rect id="nav-bg" x="12.0" y="716.0" width="336.0" height="64.0" rx="24" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="tab-Home">
-<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E8EAED"/>
+<rect id="indicator" x="30.0" y="725.0" width="48.0" height="30.0" rx="15" fill="#E6EDF4"/>
 <g id="icon-home-2" transform="translate(43.0 729.0) scale(0.9167)">
-<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M9 22V12h6v10" fill="none" stroke="#1B2A4A" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 22V12h6v10" fill="none" stroke="#044994" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#1B2A4A">Home</text>
+<text id="Home" x="38.4" y="769.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#044994">Home</text>
 </g>
 <g id="tab-Households">
 <g id="icon-home-3" transform="translate(127.0 729.0) scale(0.9167)">

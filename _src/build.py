@@ -37,7 +37,7 @@ PROTO = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SalesCore Field Force · Prototype</title>
 <meta name="description" content="Clickable prototype of SalesCore, the field force platform from Nexa AI (sample data): the Android field app (prospects, leads, KYC with NIRA ID) and the web console for branch managers and head office.">
-<meta name="theme-color" content="#1B2A4A">
+<meta name="theme-color" content="#044994">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,7 +52,7 @@ PROTO = r"""<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sales-core-field-force.vercel.app/og-image.png">
 <style>
-  :root { --bg:#0F1726; --bar:#16233D; --ink:#EAF2F5; --muted:#9FB0C4; --accent:#2DBE6C; }
+  :root { --bg:#08182E; --bar:#0B2547; --ink:#EAF2F5; --muted:#9FB0C4; --accent:#F18514; }
   html, body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:14px "Segoe UI", system-ui, sans-serif; overflow:hidden; }
   body.fs #stage { inset:0; }
   body.fs #bar { transform:translateY(100%); transition:transform .25s; }

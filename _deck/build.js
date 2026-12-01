@@ -9,18 +9,20 @@ const IMG = path.join(__dirname, "img");
 const img = (n) => path.join(IMG, n);
 
 const THEME = {
-  name: "SalesCore Nexa",
+  name: "SalesCore",
   headFontFace: "Calibri",
   bodyFontFace: "Calibri",
   colors: {
-    dk1: "1B2A4A", lt1: "FFFFFF", dk2: "0F1A30", lt2: "F2F6F8",
-    accent1: "2DBE6C", accent2: "13827F", accent3: "3A7BD5", accent4: "F2A541", accent5: "D9534F", accent6: "5B6B82",
-    hlink: "13827F", folHlink: "5B6B82",
+    dk1: "13233F", lt1: "FFFFFF", dk2: "032B57", lt2: "F3F6FA",
+    accent1: "044994", accent2: "F18514", accent3: "3A7BD5", accent4: "2C68B0", accent5: "D9534F", accent6: "5B6B82",
+    hlink: "044994", folHlink: "5B6B82",
   },
 };
-const HEX = { navy: "1B2A4A", ink: "1B2A4A", deep: "0F1A30", light: "F2F6F8", green: "2DBE6C", teal: "13827F",
-  blue: "3A7BD5", amber: "F2A541", red: "D9534F", slate: "5B6B82", mist: "BFD3E0", line: "DDE5EC", white: "FFFFFF",
-  greenDark: "157A43" };
+// SalesCore's own brand (salescoresuite.com, sent by Eisah 1 Dec 2026): blue 044994, orange F18514.
+// The old key names (green, teal, greenDark) are kept so every slide follows: green = orange accent.
+const HEX = { navy: "044994", ink: "13233F", deep: "032B57", light: "F3F6FA", green: "F18514", orange: "F18514",
+  teal: "2C68B0", blue: "3A7BD5", amber: "F2A541", red: "D9534F", slate: "5B6B82", mist: "C9D8EA", line: "DDE5EC",
+  white: "FFFFFF", greenDark: "B35C00" };
 
 const pres = new pptxgen();
 pres.layout = "LAYOUT_WIDE"; // 13.333 x 7.5 in
@@ -47,7 +49,7 @@ pres.defineSlideMaster({
 });
 pres.defineSlideMaster({
   title: "DARK",
-  background: { color: HEX.navy },
+  background: { color: HEX.deep },
   objects: [
     { placeholder: { options: { name: "title", type: "title", x: M, y: 0.45, w: W - 2 * M, h: 0.9, fontSize: 32,
       bold: true, color: HEX.white, valign: "middle", align: "left", margin: 0 }, text: "Title" } },
@@ -77,8 +79,8 @@ function phone(slide, file, x, y, h, alt) {
 // ---------------------------------------------------------------- 1 cover
 pres.addSection({ title: "Opening" });
 let s = pres.addSlide({ masterName: "DARK", sectionTitle: "Opening" });
-s.addShape(pres.shapes.OVAL, { x: 8.3, y: -2.2, w: 7.2, h: 7.2, fill: { color: "22365C" }, line: { color: "22365C" } });
-s.addShape(pres.shapes.OVAL, { x: 10.9, y: 4.6, w: 4.4, h: 4.4, fill: { color: "1F3254" }, line: { color: "1F3254" } });
+s.addShape(pres.shapes.OVAL, { x: 8.3, y: -2.2, w: 7.2, h: 7.2, fill: { color: "063A72" }, line: { color: "063A72" } });
+s.addShape(pres.shapes.OVAL, { x: 10.9, y: 4.6, w: 4.4, h: 4.4, fill: { color: "053466" }, line: { color: "053466" } });
 s.addImage({ path: img("mark.png"), x: M, y: 1.55, w: 0.95, h: 0.95, altText: "SalesCore mark" });
 s.addText([{ text: "Sales", options: { color: HEX.white } }, { text: "Core", options: { color: HEX.green } }],
   T({ x: M + 1.15, y: 1.5, w: 6, h: 1.05, fontSize: 60, bold: true, valign: "middle" }));
@@ -91,7 +93,7 @@ s.addText("Field force management · digital onboarding · insights", T({ x: M, 
 phone(s, "app-home.png", 9.35, 0.85, 5.8, "SalesCore field app: the sales agent's home screen");
 s.addNotes("Thank the team. Nexa AI brings SalesCore to organisations with staff in the field: lenders, SACCOs, insurers, " +
   "distributors and NGOs. Today: the field visibility problem, how SalesCore solves it, the app and the dashboard you can " +
-  "click through yourselves, and a low-risk two-week proof of concept.");
+  "click through yourselves, all working today, and how we fit it to you and go live in about a month.");
 
 // ---------------------------------------------------------------- 2 the problem
 s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Opening" });
@@ -150,7 +152,7 @@ const steps = [
 ];
 steps.forEach(([t, d], i) => {
   const y = 1.6 + i * 0.98;
-  badge(s, M, y + 0.05, String(i + 1), i === 1 ? HEX.green : HEX.navy);
+  badge(s, M, y + 0.05, String(i + 1), i === 1 ? HEX.green : HEX.navy, i === 1 ? HEX.deep : HEX.white);
   s.addText(t, T({ x: M + 0.7, y, w: 2.2, h: 0.55, fontSize: 20, bold: true, valign: "middle" }));
   s.addText(d, T({ x: M + 2.6, y, w: 5.6, h: 0.8, fontSize: 15, color: HEX.slate, valign: "top" }));
 });
@@ -172,7 +174,7 @@ apps.forEach(([f, t, d], i) => {
   s.addText(d, T({ x: x - 0.8, y: 6.4, w: pw + 1.6, h: 0.4, fontSize: 13, color: HEX.slate, align: "center" }));
 });
 s.addNotes("Offer a live demo on a phone, or click through the prototype link. Forms are set up for each client's own " +
-  "products, programmes and processes during the proof of concept.");
+  "products, programmes and processes in the first month.");
 
 // ---------------------------------------------------------------- 6 the dashboard
 s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "The product" });
@@ -189,7 +191,7 @@ dash.forEach(([t, d], i) => {
   s.addText(t, T({ x: 10.1, y, w: 2.7, h: 0.45, fontSize: 18, bold: true, valign: "middle" }));
   s.addText(d, T({ x: 10.1, y: y + 0.5, w: 2.7, h: 0.9, fontSize: 14, color: HEX.slate, valign: "top" }));
 });
-s.addNotes("Numbers on this screen are sample data. In the proof of concept the dashboard runs on the client's own " +
+s.addNotes("Numbers on this screen are sample data. Once live, the dashboard runs on the client's own " +
   "branches, teams and products.");
 
 // ---------------------------------------------------------------- 7 built for the field (dark)
@@ -202,7 +204,7 @@ const bad = [["Fully offline", "Work all day without network; everything is sent
 const bw = (W - 2 * M - 3 * 0.3) / 4;
 bad.forEach(([t, d], i) => {
   const x = M + i * (bw + 0.3), y = 1.9;
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: bw, h: 3.9, fill: { color: "22365C" }, line: { color: "2E4470" },
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: bw, h: 3.9, fill: { color: "0A3B70" }, line: { color: "1C4F8C" },
     rectRadius: 0.12 });
   s.addShape(pres.shapes.OVAL, { x: x + 0.35, y: y + 0.4, w: 0.42, h: 0.42, fill: { color: HEX.green }, line: { color: HEX.green } });
   s.addText(t, T({ x: x + 0.35, y: y + 1.1, w: bw - 0.7, h: 0.9, fontSize: 22, bold: true, color: HEX.white, valign: "top" }));
@@ -264,11 +266,11 @@ chg.forEach(([a, b], i) => {
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y, w: colW, h: 0.7, fill: { color: "E7ECF1" }, line: { color: "E7ECF1" },
     rectRadius: 0.1 });
   s.addText(a, T({ x: M + 0.25, y, w: colW - 0.5, h: 0.7, fontSize: 16, color: HEX.slate, valign: "middle" }));
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M + colW + 0.5, y, w: colW, h: 0.7, fill: { color: "DDF3E6" },
-    line: { color: "DDF3E6" }, rectRadius: 0.1 });
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M + colW + 0.5, y, w: colW, h: 0.7, fill: { color: "FDEEDD" },
+    line: { color: "FDEEDD" }, rectRadius: 0.1 });
   s.addText(b, T({ x: M + colW + 0.75, y, w: colW - 0.5, h: 0.7, fontSize: 16, bold: true, color: HEX.ink, valign: "middle" }));
 });
-s.addNotes("These are the changes the proof of concept is designed to prove on the client's own teams in two weeks.");
+s.addNotes("These changes come with the product as it stands today; the first month fits them to the client's own teams.");
 
 // ---------------------------------------------------------------- 11 control + on request
 pres.addSection({ title: "Delivery" });
@@ -285,7 +287,7 @@ const ctrl = ["Roles and access for field staff, supervisors, managers and admin
 s.addText(ctrl.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < ctrl.length - 1 } })),
   T({ x: M + 0.4, y: 2.45, w: lw - 0.8, h: 3.9, fontSize: 16, color: HEX.ink, paraSpaceAfter: 10, valign: "top" }));
 const rx = M + lw + 0.4, rw = W - M - rx;
-card(s, rx, 1.55, rw, 5.0, "E9F4F2");
+card(s, rx, 1.55, rw, 5.0, "E6EEF7");
 s.addText("Tailored on request", T({ x: rx + 0.4, y: 1.8, w: rw - 0.8, h: 0.5, fontSize: 20, bold: true, color: HEX.teal }));
 s.addText("Added after we assess your needs, so you pay only for what you use.",
   T({ x: rx + 0.4, y: 2.3, w: rw - 0.8, h: 0.5, fontSize: 14, color: HEX.slate }));
@@ -294,37 +296,76 @@ const extra = ["AI insights and recommendations", "Mobile money", "Core banking,
 extra.forEach((t, i) => {
   const x = rx + 0.4 + (i % 2) * ((rw - 0.8) / 2), y = 3.05 + Math.floor(i / 2) * 1.05;
   const pw = (rw - 0.8) / 2 - 0.2;
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: pw, h: 0.8, fill: { color: HEX.white }, line: { color: "BFE0DB" },
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: pw, h: 0.8, fill: { color: HEX.white }, line: { color: "C9D8EA" },
     rectRadius: 0.1 });
   s.addText(t, T({ x: x + 0.2, y, w: pw - 0.4, h: 0.8, fontSize: 14, bold: true, color: HEX.ink, valign: "middle" }));
 });
 s.addNotes("Left: what every client gets. Right: what we add for clients who need it, after an assessment. Not every " +
   "client needs e-signatures or face verification; integrations are scoped per client.");
 
-// ---------------------------------------------------------------- 12 timeline
+// ---------------------------------------------------------------- 12 ready today, fitted to you
 s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Delivery" });
-s.addText("Live in about eight weeks, starting with a proof of concept", { placeholder: "title" });
-const phases = [["POC", "2 weeks", "Prove the use cases on real users and your own reports", HEX.green],
-  ["Discovery", "Week 1", "Confirm processes, forms, roles, integrations", HEX.navy],
-  ["Set up", "Weeks 1 to 3", "Forms, places, dashboards, approvals", HEX.navy],
-  ["Test", "Weeks 3 to 4", "Business, IT and pilot users sign off", HEX.navy],
-  ["Train", "Weeks 4 to 5", "Admins, supervisors and field users", HEX.navy],
-  ["Go live", "Weeks 5 to 6", "Launch, daily issue tracking, settling in", HEX.teal]];
-const pw6 = (W - 2 * M - 5 * 0.2) / 6;
-phases.forEach(([t, when, d, col], i) => {
-  const x = M + i * (pw6 + 0.2), y = 2.0;
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: pw6, h: 0.75, fill: { color: col }, line: { color: col }, rectRadius: 0.1 });
-  s.addText(t, T({ x: x + 0.15, y, w: pw6 - 0.3, h: 0.75, fontSize: 18, bold: true, color: HEX.white, align: "center",
-    valign: "middle" }));
-  s.addText(when, T({ x, y: y + 0.95, w: pw6, h: 0.4, fontSize: 15, bold: true, color: HEX.ink, align: "center" }));
-  s.addText(d, T({ x: x + 0.1, y: y + 1.4, w: pw6 - 0.2, h: 1.6, fontSize: 14, color: HEX.slate, align: "center", valign: "top" }));
+s.addText("Ready today, fitted to you", { placeholder: "title" });
+const half = (W - 2 * M - 0.5) / 2;
+const sides = [
+  ["Built and working today", "What every client gets on day one", HEX.navy, "E6EEF7", [
+    "Field app for Android, working offline", "Visits checked by GPS at the customer’s location",
+    "Targets, visit plans and follow-ups", "Customer records, forms and photos",
+    "Approvals with limits by role and branch", "Live dashboards, reports and exports",
+    "Roles, access and a full audit trail"]],
+  ["Fitted to you in the first month", "Set up from what we learn in week one", HEX.orange, "FDEEDD", [
+    "Your products, services or programmes", "Your forms, fields and the words your teams use",
+    "Your approval rules and limits", "Your branches, regions, routes and teams",
+    "Your reports and targets", "Your logo and colours",
+    "Links to your other systems, where agreed"]],
+];
+sides.forEach(([t, sub, col, tint, items], i) => {
+  const x = M + i * (half + 0.5), y = 1.5;
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: half, h: 4.55, fill: { color: tint }, line: { color: tint },
+    rectRadius: 0.12, objectName: i === 0 ? "built card" : "fitted card" });
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: half, h: 0.12, fill: { color: col }, line: { color: col },
+    rectRadius: 0.06 });
+  s.addText(t, T({ x: x + 0.4, y: y + 0.3, w: half - 0.8, h: 0.5, fontSize: 21, bold: true, color: col }));
+  s.addText(sub, T({ x: x + 0.4, y: y + 0.8, w: half - 0.8, h: 0.4, fontSize: 14, color: HEX.slate }));
+  items.forEach((it, j) => {
+    const yy = y + 1.35 + j * 0.44;
+    s.addShape(pres.shapes.OVAL, { x: x + 0.42, y: yy + 0.1, w: 0.2, h: 0.2, fill: { color: col }, line: { color: col } });
+    s.addText(it, T({ x: x + 0.8, y: yy, w: half - 1.2, h: 0.4, fontSize: 15, color: HEX.ink, valign: "middle" }));
+  });
 });
-s.addText("Full rollout four to six weeks after the proof of concept and sign-off. The exact time depends on the " +
-  "workflow changes, reports and integrations agreed.", T({ x: M, y: 4.85, w: W - 2 * M, h: 0.7, fontSize: 15, color: HEX.slate }));
-s.addNotes("The proof of concept lowers the risk: the client sees SalesCore working with their own people before " +
-  "committing to the full rollout.");
+s.addText([{ text: "You see it working before you sign. ", options: { bold: true, color: HEX.navy } },
+  { text: "The interviews are only to fit it to how you already work.", options: { color: HEX.ink } }],
+  T({ x: M, y: 6.25, w: W - 2 * M, h: 0.5, fontSize: 17, valign: "middle" }));
+s.addNotes("This is the confidence slide. The left column exists and works today; offer to show any item live. " +
+  "The right column is settings and set-up from the first week's interviews, not new software. Anything bigger, " +
+  "such as links to a core banking system, is agreed and priced before signing.");
 
-// ---------------------------------------------------------------- 13 pricing
+// ---------------------------------------------------------------- 13 timeline
+s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Delivery" });
+s.addText("From yes to live in about a month", { placeholder: "title" });
+const phases = [["Learn", "Week 1", "We spend time with your field staff, managers and operations, and map how you work today", HEX.navy],
+  ["Fit", "Weeks 2 and 3", "Your products, forms, approval rules, reports, places and branding set up; you review it each week", HEX.navy],
+  ["Test and train", "Week 4", "Your team tries it on real work; admins, supervisors and field staff trained", HEX.navy],
+  ["Go live", "End of month 1", "Your teams use it daily; we stay close as it settles in", HEX.green]];
+const pw4 = (W - 2 * M - 3 * 0.3) / 4;
+phases.forEach(([t, when, d, col], i) => {
+  const x = M + i * (pw4 + 0.3), y = 1.75;
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: pw4, h: 0.8, fill: { color: col }, line: { color: col }, rectRadius: 0.1 });
+  s.addText(t, T({ x: x + 0.2, y, w: pw4 - 0.4, h: 0.8, fontSize: 20, bold: true, color: col === HEX.green ? HEX.deep : HEX.white, align: "center",
+    valign: "middle" }));
+  s.addText(when, T({ x, y: y + 1.0, w: pw4, h: 0.4, fontSize: 16, bold: true, color: HEX.ink, align: "center" }));
+  s.addText(d, T({ x: x + 0.15, y: y + 1.5, w: pw4 - 0.3, h: 1.6, fontSize: 15, color: HEX.slate, align: "center", valign: "top" }));
+});
+s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y: 5.15, w: W - 2 * M, h: 0.95, fill: { color: "E6EEF7" },
+  line: { color: "E6EEF7" }, rectRadius: 0.1 });
+s.addText([{ text: "Nothing is built from scratch. ", options: { bold: true, color: HEX.navy } },
+  { text: "The platform already works; the month is spent fitting it to the way your teams already work.",
+    options: { color: HEX.ink } }], T({ x: M + 0.3, y: 5.15, w: W - 2 * M - 0.6, h: 0.95, fontSize: 17, valign: "middle" }));
+s.addNotes("Stress that the software exists and works: the client has just seen it. The first week is not discovery " +
+  "for a new build: it is listening, so the system fits their products, approvals and reports exactly. Integrations " +
+  "with other systems, if any, are agreed in that first week and may add time.");
+
+// ---------------------------------------------------------------- 14 pricing
 s = pres.addSlide({ masterName: "LIGHT", sectionTitle: "Delivery" });
 s.addText("Pricing that grows with your team", { placeholder: "title" });
 const tiers = [["Starter", "Up to 50 users", "USD 15 to 20"], ["Growth", "51 to 250 users", "USD 10 to 15"],
@@ -332,26 +373,26 @@ const tiers = [["Starter", "Up to 50 users", "USD 15 to 20"], ["Growth", "51 to 
 const tw3 = (W - 2 * M - 2 * 0.4) / 3;
 tiers.forEach(([t, u, p], i) => {
   const x = M + i * (tw3 + 0.4), y = 1.65;
-  card(s, x, y, tw3, 3.1, i === 1 ? "E9F4F2" : HEX.white);
-  s.addText(t, T({ x: x + 0.4, y: y + 0.35, w: tw3 - 0.8, h: 0.5, fontSize: 22, bold: true, color: i === 1 ? HEX.teal : HEX.ink }));
+  card(s, x, y, tw3, 3.1, i === 1 ? "E6EEF7" : HEX.white);
+  s.addText(t, T({ x: x + 0.4, y: y + 0.35, w: tw3 - 0.8, h: 0.5, fontSize: 22, bold: true, color: i === 1 ? HEX.navy : HEX.ink }));
   s.addText(u, T({ x: x + 0.4, y: y + 0.9, w: tw3 - 0.8, h: 0.4, fontSize: 15, color: HEX.slate }));
   s.addText(p, T({ x: x + 0.4, y: y + 1.55, w: tw3 - 0.8, h: 0.75, fontSize: 34, bold: true }));
   s.addText("per active user, per month", T({ x: x + 0.4, y: y + 2.3, w: tw3 - 0.8, h: 0.4, fontSize: 14, color: HEX.slate }));
 });
 s.addText([{ text: "Plus a one-time setup for your tailoring and integrations: ", options: { color: HEX.slate } },
-  { text: "[setup fee, agreed after the proof of concept]", options: { bold: true, color: HEX.ink } }],
+  { text: "[setup fee, agreed at signing]", options: { bold: true, color: HEX.ink } }],
   T({ x: M, y: 5.05, w: W - 2 * M, h: 0.45, fontSize: 16 }));
-s.addText("Pay only for active users · two-week proof of concept before you commit · your rate fixed in the agreement.",
+s.addText("Pay only for active users · see it on your own phones before you sign · your rate fixed in the agreement.",
   T({ x: M, y: 5.55, w: W - 2 * M, h: 0.45, fontSize: 15, color: HEX.slate }));
-s.addNotes("Confirm the number of active users and the scope during the proof of concept, then fix the per-user rate " +
-  "in the agreement. The setup fee covers each client's tailoring and any integrations.");
+s.addNotes("Confirm the number of active users at the demo, then fix the per-user rate in the agreement. The setup " +
+  "fee covers fitting SalesCore to the client in the first month, and any integrations.");
 
-// ---------------------------------------------------------------- 14 next steps (dark)
+// ---------------------------------------------------------------- 15 next steps (dark)
 s = pres.addSlide({ masterName: "DARK", sectionTitle: "Delivery" });
 s.addText("Next steps", { placeholder: "title" });
-const next = [["Agree the proof of concept", "Pick a region, a team and two or three priority use cases."],
-  ["Run it for two weeks", "Real users, real visits, your own dashboards."],
-  ["Sign and roll out", "Full rollout four to six weeks after sign-off."]];
+const next = [["See it working with your team", "A live demo on your own phones and laptops, with your managers."],
+  ["Agree and sign", "Users, sectors and any integrations confirmed; your rate fixed."],
+  ["Live in about a month", "Week one with your teams, then fitted, tested, trained and live."]];
 next.forEach(([t, d], i) => {
   const y = 1.75 + i * 1.25;
   badge(s, M, y, String(i + 1), HEX.green, HEX.navy, 0.6);
@@ -363,8 +404,8 @@ s.addText("sales-core-field-force.vercel.app", T({ x: M, y: 6.0, w: 6, h: 0.45, 
   hyperlink: { url: "https://sales-core-field-force.vercel.app" } }));
 s.addText("[Name, title] · Nexa AI · [phone] · [email]", T({ x: M, y: 6.55, w: 8, h: 0.4, fontSize: 15, color: HEX.mist }));
 phone(s, "dist-order.png", 9.6, 1.05, 5.3, "Taking an order in the SalesCore app");
-s.addNotes("Close by asking for a decision on step one: which region and which team will run the proof of concept, " +
-  "and who will sponsor it. Leave the prototype link with them.");
+s.addNotes("Close by booking step one: a demo with their managers and a few field staff, on their own phones. Leave " +
+  "the prototype link with them so they can click through it again.");
 
 pres.writeFile({ fileName: OUT }).then(async () => {
   await applyTheme(OUT, THEME);

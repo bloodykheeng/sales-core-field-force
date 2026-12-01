@@ -79,11 +79,11 @@
 </g>
 <text id="Why-is-she-taking-the-loan" x="16.0" y="434.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#B0B1C7">Why is she taking the loan?</text>
 <g id="pill-Business-equipment">
-<rect x="16.0" y="446.0" width="151.4" height="32.0" rx="16.0" fill="#2A2B2E" stroke="#C0CDE8" stroke-width="1"/>
+<rect x="16.0" y="446.0" width="151.4" height="32.0" rx="16.0" fill="#222A31" stroke="#99C3F0" stroke-width="1"/>
 <g id="icon-check-10" transform="translate(27.0 455.0) scale(0.5833)">
-<path d="M20 6L9 17l-5-5" fill="none" stroke="#C0CDE8" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 6L9 17l-5-5" fill="none" stroke="#99C3F0" stroke-width="4.46" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text id="Business-equipment" x="45.0" y="466.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#C0CDE8">Business equipment</text>
+<text id="Business-equipment" x="45.0" y="466.5" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#99C3F0">Business equipment</text>
 </g>
 <g id="pill-Stock">
 <rect x="175.4" y="446.0" width="56.8" height="32.0" rx="16.0" fill="#1D1E27" stroke="#393B45" stroke-width="1"/>

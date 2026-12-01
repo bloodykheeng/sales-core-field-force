@@ -34,31 +34,31 @@
 <rect x="16.0" y="162.0" width="328.0" height="60.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Soda-500-ml-crate-of-24" x="30.0" y="187.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Soda 500 ml (crate of 24)</text>
 <text id="UGX-21-600" x="30.0" y="206.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">UGX 21,600</text>
-<rect x="232.0" y="176.0" width="100.0" height="32.0" rx="10" fill="#F1F2F4" stroke="#E4E5EF" stroke-width="1"/>
+<rect x="232.0" y="176.0" width="100.0" height="32.0" rx="10" fill="#F0F4F9" stroke="#E4E5EF" stroke-width="1"/>
 <text id="layer" x="244.3" y="197.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#4B4D6B">−</text>
 <text id="6" x="278.0" y="197.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">6</text>
-<text id="layer-2" x="308.3" y="197.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B2A4A">+</text>
+<text id="layer-2" x="308.3" y="197.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#044994">+</text>
 <rect x="16.0" y="230.0" width="328.0" height="60.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Water-1-l-crate-of-12" x="30.0" y="255.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Water 1 l (crate of 12)</text>
 <text id="UGX-14-400" x="30.0" y="274.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">UGX 14,400</text>
-<rect x="232.0" y="244.0" width="100.0" height="32.0" rx="10" fill="#F1F2F4" stroke="#E4E5EF" stroke-width="1"/>
+<rect x="232.0" y="244.0" width="100.0" height="32.0" rx="10" fill="#F0F4F9" stroke="#E4E5EF" stroke-width="1"/>
 <text id="layer-3" x="244.3" y="265.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#4B4D6B">−</text>
 <text id="4" x="278.0" y="265.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">4</text>
-<text id="layer-4" x="308.3" y="265.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B2A4A">+</text>
+<text id="layer-4" x="308.3" y="265.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#044994">+</text>
 <rect x="16.0" y="298.0" width="328.0" height="60.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Juice-300-ml-crate-of-24" x="30.0" y="323.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Juice 300 ml (crate of 24)</text>
 <text id="UGX-19-200" x="30.0" y="342.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">UGX 19,200</text>
-<rect x="232.0" y="312.0" width="100.0" height="32.0" rx="10" fill="#F1F2F4" stroke="#E4E5EF" stroke-width="1"/>
+<rect x="232.0" y="312.0" width="100.0" height="32.0" rx="10" fill="#F0F4F9" stroke="#E4E5EF" stroke-width="1"/>
 <text id="layer-5" x="244.3" y="333.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#4B4D6B">−</text>
 <text id="2" x="278.0" y="333.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">2</text>
-<text id="layer-6" x="308.3" y="333.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B2A4A">+</text>
+<text id="layer-6" x="308.3" y="333.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#044994">+</text>
 <rect x="16.0" y="366.0" width="328.0" height="60.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Energy-drink-250-ml-tray" x="30.0" y="391.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1C3A">Energy drink 250 ml (tray)</text>
 <text id="UGX-31-000" x="30.0" y="410.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#7D8099">UGX 31,000</text>
-<rect x="232.0" y="380.0" width="100.0" height="32.0" rx="10" fill="#F1F2F4" stroke="#E4E5EF" stroke-width="1"/>
+<rect x="232.0" y="380.0" width="100.0" height="32.0" rx="10" fill="#F0F4F9" stroke="#E4E5EF" stroke-width="1"/>
 <text id="layer-7" x="244.3" y="401.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#4B4D6B">−</text>
 <text id="0" x="278.0" y="401.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#AAACC0">0</text>
-<text id="layer-8" x="308.3" y="401.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B2A4A">+</text>
+<text id="layer-8" x="308.3" y="401.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#044994">+</text>
 <rect x="16.0" y="438.0" width="328.0" height="76.0" rx="14" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Total" x="30.0" y="466.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#7D8099">Total</text>
 <text id="UGX-225-600" x="214.3" y="468.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#1B1C3A">UGX 225,600</text>
@@ -76,7 +76,7 @@
 <text id="Draft" x="49.7" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Draft</text>
 </g>
 <g id="button-Submit-order">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-send" transform="translate(181.2 745.0) scale(0.7500)">
 <path d="M22 2l-7 20-4-9-9-4z" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 2L11 13" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

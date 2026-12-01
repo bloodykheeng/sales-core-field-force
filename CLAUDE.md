@@ -34,9 +34,11 @@ python check_text.py         # text past the screen edge, out of its box, or int
 
 ## Rules
 
-- **Brand:** SalesCore in Nexa AI's colours: navy `#1B2A4A` (BRAND), green `#2DBE6C` (the accent, still named YELLOW
-  in the code so every screen follows), teal `#13827F`, Nexa blue `#3A7BD5` (the old VIOLET role). Stages: Prospect
-  blue, Lead teal, KYC completed green. Dark mode is derived in `_src/theme.py`; brand colours are kept there in KEEP.
+- **Brand:** SalesCore's own (salescoresuite.com, from Eisah, 1 Dec 2026): blue `#044994` (BRAND), orange `#F18514`
+  (the accent, still named YELLOW in the code so every screen follows; ORANGE is the same), "Sales" blue and "Core"
+  orange. The mark (`triangle()` in `_src/kit.py`, `favicon.svg`) redraws their logo as vectors; never paste their
+  PNG. Stages: Prospect blue `#3A7BD5`, Lead teal, KYC completed green. Dark mode is derived in `_src/theme.py`;
+  brand colours are kept there in KEEP. Take only the logo and colours from their site, not its words.
 - **No Letshego or New Wave anywhere** in what is built (`grep -i letshego` over the built files must find nothing;
   comments in `_src` may say where code came from).
 - **Show only what can be built in weeks on the Letshego base.** Features not built (AI insights, e-signatures, face

@@ -25,10 +25,10 @@
 </g>
 <text id="Suggested-for-Florence" x="16.0" y="100.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1B1C3A">Suggested for Florence</text>
 <g id="product-MSE-Business-Loan">
-<rect x="16.0" y="112.0" width="328.0" height="60.0" rx="12" fill="#F1F2F4" stroke="#1B2A4A" stroke-width="2"/>
+<rect x="16.0" y="112.0" width="328.0" height="60.0" rx="12" fill="#F0F4F9" stroke="#044994" stroke-width="2"/>
 <g id="radio">
-<circle cx="40.0" cy="142.0" r="9.0" fill="#FFFFFE" stroke="#1B2A4A" stroke-width="1.8"/>
-<circle cx="40.0" cy="142.0" r="4.5" fill="#1B2A4A"/>
+<circle cx="40.0" cy="142.0" r="9.0" fill="#FFFFFE" stroke="#044994" stroke-width="1.8"/>
+<circle cx="40.0" cy="142.0" r="4.5" fill="#044994"/>
 </g>
 <text id="MSE-Business-Loan" x="60.0" y="138.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1B1C3A">MSE Business Loan</text>
 <text id="Best-fit-business-owner-st" x="60.0" y="157.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7D8099">Best fit: business owner, steady sales</text>
@@ -49,8 +49,8 @@
 <text id="Amount" x="16.0" y="268.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Amount</text>
 <text id="UGX-6-000-000" x="233.1" y="268.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#1B1C3A">UGX 6,000,000</text>
 <rect x="16.0" y="282.0" width="328.0" height="10.0" rx="5" fill="#EFF0F6"/>
-<rect x="16.0" y="282.0" width="131.2" height="10.0" rx="5" fill="#2DBE6C"/>
-<circle cx="147.2" cy="287.0" r="11.0" fill="#FFFFFE" stroke="#157A43" stroke-width="2"/>
+<rect x="16.0" y="282.0" width="131.2" height="10.0" rx="5" fill="#F18514"/>
+<circle cx="147.2" cy="287.0" r="11.0" fill="#FFFFFE" stroke="#A65400" stroke-width="2"/>
 <text id="UGX-500K" x="16.0" y="310.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">UGX 500K</text>
 <text id="UGX-15M" x="297.9" y="310.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7D8099">UGX 15M</text>
 <text id="Months-to-repay" x="16.0" y="340.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Months to repay</text>
@@ -58,14 +58,14 @@
 <text id="6" x="50.0" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#4B4D6B">6</text>
 <rect x="100.0" y="350.0" width="76.0" height="40.0" rx="8" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="12" x="129.9" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#4B4D6B">12</text>
-<rect x="184.0" y="350.0" width="76.0" height="40.0" rx="8" fill="#2DBE6C"/>
-<text id="18" x="213.9" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#111B33">18</text>
+<rect x="184.0" y="350.0" width="76.0" height="40.0" rx="8" fill="#F18514"/>
+<text id="18" x="213.9" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#022B5A">18</text>
 <rect x="268.0" y="350.0" width="76.0" height="40.0" rx="8" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="24" x="297.9" y="375.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#4B4D6B">24</text>
-<rect x="16.0" y="404.0" width="328.0" height="76.0" rx="14" fill="#1B2A4A"/>
+<rect x="16.0" y="404.0" width="328.0" height="76.0" rx="14" fill="#044994"/>
 <text id="Monthly-instalment-indicati" x="32.0" y="430.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#BFD3E0">Monthly instalment (indicative)</text>
 <text id="UGX-432-500" x="32.0" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">UGX 432,500</text>
-<text id="35-of-free-income" x="211.4" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#2DBE6C">35% of free income ✓</text>
+<text id="35-of-free-income" x="211.4" y="460.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" fill="#F18514">35% of free income ✓</text>
 </g>
 <text id="Why-this-product-for-the-br" x="16.0" y="506.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Why this product (for the branch manager)</text>
 <rect x="16.0" y="516.0" width="328.0" height="62.0" rx="10" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
@@ -81,7 +81,7 @@
 <text id="Back" x="51.2" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Back</text>
 </g>
 <g id="button-Next-earnings">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-arrowright" transform="translate(177.1 745.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

@@ -52,7 +52,7 @@ def shell(title: str, active: str, crumbs: list[str], user=MGMT, period="Quarter
     with s.g("sidebar"):
         s.rect(0, 0, SB, H, fill=CARD, name="sidebar bg")
         s.line(SB, 0, SB, H, LINE)
-        wordmark(s, 26, 50, 23, INK)
+        wordmark(s, 26, 50, 23)
         s.text(26, 72, "Field Force · by Nexa AI", 12, 400, MUTED, name="product sub")
         y = 110
         for group, items in nav:
@@ -284,16 +284,16 @@ def w00_sign_in():
     s.soft = True
     s.rect(0, 0, W, H, fill="#F6F7F9", name="page background")
     s.raw('<defs>'
-          '<radialGradient id="glowY"><stop offset="0" stop-color="#2DBE6C" stop-opacity="0.3"/>'
-          '<stop offset="1" stop-color="#2DBE6C" stop-opacity="0"/></radialGradient>'
-          '<radialGradient id="glowI"><stop offset="0" stop-color="#13827F" stop-opacity="0.35"/>'
-          '<stop offset="1" stop-color="#13827F" stop-opacity="0"/></radialGradient></defs>')
-    s.circle(260, 180, 520, fill="url(#glowY)", name="green glow")
-    s.circle(1700, 940, 560, fill="url(#glowI)", name="teal glow")
+          '<radialGradient id="glowY"><stop offset="0" stop-color="#F18514" stop-opacity="0.22"/>'
+          '<stop offset="1" stop-color="#F18514" stop-opacity="0"/></radialGradient>'
+          '<radialGradient id="glowI"><stop offset="0" stop-color="#2C68B0" stop-opacity="0.35"/>'
+          '<stop offset="1" stop-color="#2C68B0" stop-opacity="0"/></radialGradient></defs>')
+    s.circle(260, 180, 520, fill="url(#glowY)", name="orange glow")
+    s.circle(1700, 940, 560, fill="url(#glowI)", name="blue glow")
     with s.g("faint mark", opacity=0.05):
         triangle(s, 1380, 60, 420)
 
-    wordmark(s, 64, 78, 26, INK)
+    wordmark(s, 64, 78, 26)
     s.text(66, 102, "Field Force · by Nexa AI", 13, 400, MUTED)
     with s.g("theme switch"):
         s.circle(W - 84, 66, 22, fill=CARD, shadow=True)

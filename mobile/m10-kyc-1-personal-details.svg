@@ -28,8 +28,8 @@
 </g>
 </g>
 <g id="kyc-steps">
-<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#1B2A4A"/>
-<text id="1-Details" x="18.0" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2A4A">1 Details</text>
+<rect x="18.0" y="92.0" width="105.3" height="4.0" rx="2" fill="#044994"/>
+<text id="1-Details" x="18.0" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#044994">1 Details</text>
 <rect x="127.3" y="92.0" width="105.3" height="4.0" rx="2" fill="#E4E5EF"/>
 <text id="2-ID-photos" x="127.3" y="112.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#AAACC0">2 ID &amp; photos</text>
 <rect x="236.7" y="92.0" width="105.3" height="4.0" rx="2" fill="#E4E5EF"/>
@@ -62,7 +62,7 @@
 <g id="gender-and-age">
 <text id="Gender" x="16.0" y="320.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Gender</text>
 <text id="Date-of-birth" x="186.0" y="320.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Date of birth</text>
-<rect x="16.0" y="328.0" width="76.0" height="42.0" rx="8" fill="#1B2A4A"/>
+<rect x="16.0" y="328.0" width="76.0" height="42.0" rx="8" fill="#044994"/>
 <text id="Woman" x="30.2" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Woman</text>
 <rect x="95.0" y="328.0" width="76.0" height="42.0" rx="8" fill="#FFFFFE" stroke="#CDD0DE" stroke-width="1"/>
 <text id="Man" x="119.3" y="354.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4B4D6B">Man</text>
@@ -118,7 +118,7 @@
 <text id="Save" x="51.3" y="759.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">Save</text>
 </g>
 <g id="button-Next-ID-photos">
-<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#1B2A4A"/>
+<rect x="128.0" y="730.0" width="216.0" height="48.0" rx="12" fill="#044994"/>
 <g id="icon-arrowright" transform="translate(166.2 745.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>

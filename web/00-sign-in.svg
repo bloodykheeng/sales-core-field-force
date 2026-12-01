@@ -2,26 +2,32 @@
 <title>00 Sign in</title>
 <defs><filter id="soft" x="-20%" y="-20%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#1B1C3A" flood-opacity="0.07"/></filter></defs>
 <rect id="page-background" x="0.0" y="0.0" width="1920.0" height="1080.0" fill="#F6F7F9"/>
-<defs><radialGradient id="glowY"><stop offset="0" stop-color="#2DBE6C" stop-opacity="0.3"/><stop offset="1" stop-color="#2DBE6C" stop-opacity="0"/></radialGradient><radialGradient id="glowI"><stop offset="0" stop-color="#13827F" stop-opacity="0.35"/><stop offset="1" stop-color="#13827F" stop-opacity="0"/></radialGradient></defs>
-<circle id="green-glow" cx="260.0" cy="180.0" r="520.0" fill="url(#glowY)"/>
-<circle id="teal-glow" cx="1700.0" cy="940.0" r="560.0" fill="url(#glowI)"/>
+<defs><radialGradient id="glowY"><stop offset="0" stop-color="#F18514" stop-opacity="0.22"/><stop offset="1" stop-color="#F18514" stop-opacity="0"/></radialGradient><radialGradient id="glowI"><stop offset="0" stop-color="#2C68B0" stop-opacity="0.35"/><stop offset="1" stop-color="#2C68B0" stop-opacity="0"/></radialGradient></defs>
+<circle id="orange-glow" cx="260.0" cy="180.0" r="520.0" fill="url(#glowY)"/>
+<circle id="blue-glow" cx="1700.0" cy="940.0" r="560.0" fill="url(#glowI)"/>
 <g id="faint-mark" opacity="0.05">
 <g id="salescore-mark">
-<circle cx="1590.0" cy="270.0" r="198.3" fill="#2DBE6C"/>
-<circle cx="1590.0" cy="270.0" r="123.0" fill="none" stroke="#FFFFFF" stroke-width="37.333333333333336"/>
-<circle cx="1590.0" cy="270.0" r="51.6" fill="#FFFFFF"/>
-<circle cx="1713.0" cy="147.0" r="39.7" fill="#13827F" stroke="#FFFFFF" stroke-width="16.333333333333332"/>
+<rect x="1380.0" y="60.0" width="420.0" height="420.0" rx="105.0" fill="#044994"/>
+<path d="M1461.7 386.7 L1537.5 310.8 L1619.2 345.8 L1706.7 246.7" fill="none" stroke="#FFFFFF" stroke-width="25.666666666666668" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1461.7" cy="386.7" r="29.2" fill="#FFFFFF"/>
+<circle cx="1537.5" cy="310.8" r="29.2" fill="#FFFFFF"/>
+<circle cx="1619.2" cy="345.8" r="29.2" fill="#FFFFFF"/>
+<path d="M1438.33 270.00 Q1566.67 240.83 1677.50 159.17" fill="none" stroke="#F18514" stroke-width="37.333333333333336" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1741.7 112.5 L1642.5 130.0 L1724.2 205.8 Z" fill="#F18514"/>
 </g>
 </g>
 <g id="salescore-wordmark">
 <g id="salescore-mark-2">
-<circle cx="78.3" cy="67.6" r="13.5" fill="#2DBE6C"/>
-<circle cx="78.3" cy="67.6" r="8.4" fill="none" stroke="#FFFFFF" stroke-width="2.5422222222222226"/>
-<circle cx="78.3" cy="67.6" r="3.5" fill="#FFFFFF"/>
-<circle cx="86.7" cy="59.2" r="2.7" fill="#13827F" stroke="#FFFFFF" stroke-width="1.1122222222222222"/>
+<rect x="64.0" y="53.3" width="28.6" height="28.6" rx="7.15" fill="#044994"/>
+<path d="M69.6 75.5 L74.7 70.4 L80.3 72.8 L86.2 66.0" fill="none" stroke="#FFFFFF" stroke-width="1.747777777777778" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="69.6" cy="75.5" r="2.0" fill="#FFFFFF"/>
+<circle cx="74.7" cy="70.4" r="2.0" fill="#FFFFFF"/>
+<circle cx="80.3" cy="72.8" r="2.0" fill="#FFFFFF"/>
+<path d="M67.97 67.60 Q76.71 65.61 84.26 60.05" fill="none" stroke="#F18514" stroke-width="2.5422222222222226" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88.6 56.9 L81.9 58.1 L87.4 63.2 Z" fill="#F18514"/>
 </g>
-<text id="Sales" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#1B1C3A">Sales</text>
-<text id="Core" x="165.5" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#2DBE6C">Core</text>
+<text id="Sales" x="100.9" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#044994">Sales</text>
+<text id="Core" x="165.5" y="78.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="800" fill="#F18514">Core</text>
 </g>
 <text id="Field-Force-by-Nexa-AI" x="66.0" y="102.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#7D8099">Field Force · by Nexa AI</text>
 <g id="theme-switch">
@@ -58,7 +64,7 @@
 <rect x="1310.0" y="250.0" width="290.0" height="150.0" rx="20" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="progress-ring">
 <circle cx="1380.0" cy="325.0" r="39.0" fill="none" stroke="#EFF0F6" stroke-width="10"/>
-<path d="M1380.00 286.00 A39.0 39.0 0 1 1 1342.23 315.30" fill="none" stroke="#1B2A4A" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1380.00 286.00 A39.0 39.0 0 1 1 1342.23 315.30" fill="none" stroke="#044994" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <text id="79" x="1361.8" y="332.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1B1C3A">79%</text>
 <text id="Prospect-targets" x="1446.0" y="314.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#7D8099">Prospect targets</text>
@@ -110,12 +116,15 @@
 </g>
 <rect id="sign-in-card" x="720.0" y="200.0" width="480.0" height="640.0" rx="28" fill="#FFFFFE" filter="url(#soft)"/>
 <g id="sign-in-form">
-<rect x="768.0" y="248.0" width="52.0" height="52.0" rx="16" fill="#1B2A4A"/>
+<rect x="768.0" y="248.0" width="52.0" height="52.0" rx="16" fill="#044994"/>
 <g id="salescore-mark-3">
-<circle cx="794.0" cy="272.0" r="13.2" fill="#2DBE6C"/>
-<circle cx="794.0" cy="272.0" r="8.2" fill="none" stroke="#FFFFFF" stroke-width="2.488888888888889"/>
-<circle cx="794.0" cy="272.0" r="3.4" fill="#FFFFFF"/>
-<circle cx="802.2" cy="263.8" r="2.6" fill="#13827F" stroke="#FFFFFF" stroke-width="1.0888888888888888"/>
+<rect x="780.0" y="258.0" width="28.0" height="28.0" rx="7.0" fill="#044994"/>
+<path d="M785.4 279.8 L790.5 274.7 L795.9 277.1 L801.8 270.4" fill="none" stroke="#FFFFFF" stroke-width="1.7111111111111112" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="785.4" cy="279.8" r="1.9" fill="#FFFFFF"/>
+<circle cx="790.5" cy="274.7" r="1.9" fill="#FFFFFF"/>
+<circle cx="795.9" cy="277.1" r="1.9" fill="#FFFFFF"/>
+<path d="M783.89 272.00 Q792.44 270.06 799.83 264.61" fill="none" stroke="#F18514" stroke-width="2.488888888888889" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M804.1 261.5 L797.5 262.7 L802.9 267.7 Z" fill="#F18514"/>
 </g>
 <text id="Welcome-back" x="768.0" y="350.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="30" font-weight="700" fill="#1B1C3A">Welcome back</text>
 <text id="Sign-in-with-your-staff-acco" x="768.0" y="380.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#7D8099">Sign in with your staff account.</text>
@@ -147,16 +156,16 @@
 </g>
 <text id="value-2" x="808.0" y="655.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#1B1C3A">••••••••••••</text>
 </g>
-<text id="Forgot" x="1107.4" y="618.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1B2A4A">Forgot?</text>
+<text id="Forgot" x="1107.4" y="618.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#044994">Forgot?</text>
 <g id="checkbox">
-<rect x="768.0" y="692.0" width="18.0" height="18.0" rx="4" fill="#1B2A4A"/>
+<rect x="768.0" y="692.0" width="18.0" height="18.0" rx="4" fill="#044994"/>
 <g id="icon-check-2" transform="translate(770.0 694.0) scale(0.5833)">
 <path d="M20 6L9 17l-5-5" fill="none" stroke="#FFFFFF" stroke-width="5.14" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
 <text id="Keep-me-signed-in-on-this-co" x="796.0" y="706.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#4B4D6B">Keep me signed in on this computer</text>
 <g id="button-Sign-in">
-<rect x="768.0" y="730.0" width="384.0" height="52.0" rx="12" fill="#1B2A4A"/>
+<rect x="768.0" y="730.0" width="384.0" height="52.0" rx="12" fill="#044994"/>
 <g id="icon-arrowright" transform="translate(923.7 747.0) scale(0.7500)">
 <path d="M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M12 5l7 7-7 7" fill="none" stroke="#FFFFFF" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
@@ -178,17 +187,17 @@
 </g>
 <g id="agent-app-link">
 <rect x="720.0" y="860.0" width="480.0" height="56.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
-<rect x="736.0" y="872.0" width="32.0" height="32.0" rx="10" fill="#2DBE6C"/>
+<rect x="736.0" y="872.0" width="32.0" height="32.0" rx="10" fill="#F18514"/>
 <g id="icon-phone" transform="translate(743.0 879.0) scale(0.7500)">
-<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#111B33" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 18h.01" fill="none" stroke="#111B33" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#022B5A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 18h.01" fill="none" stroke="#022B5A" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <text id="In-the-field-Use-the-Androi" x="782.0" y="894.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#1B1C3A">In the field? Use the Android app</text>
-<text id="Open" x="1132.4" y="894.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2A4A">Open →</text>
+<text id="Open" x="1132.4" y="894.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#044994">Open →</text>
 </g>
 <g id="demo-sector-switch">
 <text id="DEMO-SECTOR" x="915.9" y="940.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#AAACC0" letter-spacing="0.8">DEMO · SECTOR</text>
-<rect x="720.0" y="952.0" width="154.7" height="36.0" rx="18" fill="#1B2A4A"/>
+<rect x="720.0" y="952.0" width="154.7" height="36.0" rx="18" fill="#044994"/>
 <text id="Lending" x="773.6" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Lending</text>
 <rect x="882.7" y="952.0" width="154.7" height="36.0" rx="18" fill="#FFFFFE" filter="url(#soft)"/>
 <text id="Distribution" x="925.0" y="975.0" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#4B4D6B">Distribution</text>
